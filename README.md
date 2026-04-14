@@ -252,6 +252,9 @@ Best features:
 
 Site: https://www.greenhouse.io/
 
+**Open-source tools:**
+- [open-greenhouse-mcp](https://github.com/benmonopoli/open-greenhouse-mcp) — Production-ready MCP server for Greenhouse with 175 tools for recruiting teams. Role-based profiles (full/recruiter/read-only), pipeline views, analytics, candidate search, and bulk operations. `pip install open-greenhouse-mcp`
+
 ### HuntFlow
 
 Huntflow is the #1* recruiting system in Russia that helps you close more vacancies in less time
