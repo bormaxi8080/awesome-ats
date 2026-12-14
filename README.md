@@ -444,6 +444,12 @@ A talent acquisition solution that’s agile and intelligent
 
 Site: https://www.workday.com/en-us/products/talent-management/talent-acquisition.html
 
+### ZeroGhostJobs
+
+AI-powered job search engine indexing 120,000+ direct company ATS boards with automated ghost-job filtering.
+
+Site: https://zeroghostjobs.com
+
 ### Zoho Recruit
 
 Zoho Recruit offers a powerful ATS and CRM in a single recruitment platform. With scalability, customization, and remote hiring tools, Recruit has everything your staffing agency or internal HR team needs to match the right candidate to the right role.
