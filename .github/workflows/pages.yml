@@ -31,3 +31,26 @@ jobs:
       - run: node --test tools/model.test.js
       - run: python -m pip install playwright && python -m playwright install --with-deps webkit
       - run: python tools/browser_test.py
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish checked directory
+        id: deployment
+        uses: actions/deploy-pages@v4
