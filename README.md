@@ -2,6 +2,21 @@
 
 A curated global directory of applicant tracking systems, employer career pages, job boards and job search engines.
 
+**[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md)
+
+The December 2026 web edition launched with **178 resources**, **42 individually tagged markets** and **13 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+
+[![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
+
+## Explore the web edition
+
+- Press `/` to search names, domains and aliases. Try `RecruiterBox`, `Казахстан` or `Start.me`.
+- Open [Kazakhstan](https://bormaxi8080.github.io/awesome-ats/?country=KZ), [aggregators](https://bormaxi8080.github.io/awesome-ats/?type=aggregator), [Start.me collections](https://bormaxi8080.github.io/awesome-ats/?collection=start-me) or [OSINT and media](https://bormaxi8080.github.io/awesome-ats/?collection=osint-media). Copy the address to share a filter.
+- Expand [Workable](https://bormaxi8080.github.io/awesome-ats/?open=workable) and follow its connection to the candidate portal. Compare up to four entries, bookmark a shortlist on this device or export all filtered results as CSV, JSON or Markdown.
+- Choose **Explore a country** to see the [coverage map](img/coverage.png). A market tag describes the catalogue entry. The hiring location, permitted residency and work authorization depend on each posting.
+
+## Browse on GitHub
+
 **Start with your goal.** Choose a hiring system, find an opening or trace a listing to the employer that published it.
 
 | I want to… | Start here |
@@ -17,6 +32,9 @@ A curated global directory of applicant tracking systems, employer career pages,
 | Find a niche board | [Startups, research, OSINT, media, nonprofits and international organizations](catalog/specialties.md) |
 | Discover other collections | [Directories, GitHub lists and Start.me dashboards](catalog/directories.md) |
 | Research an employer or organize applications | [Career research and tracking](catalog/research.md) |
+| Research pay or the labor market | [Salary benchmarks and international statistics](catalog/research.md#salary-benchmarks-and-labor-market-data) |
+| Check suspicious offers | [Recruitment fraud guidance](catalog/research.md#recruitment-fraud) |
+| Explore mobility and early careers | [Visa sponsorship](catalog/specialties.md#visa-sponsorship) · [Internships](catalog/specialties.md#internships-and-graduate-roles) |
 | Check an older product name | [Renamed and retired products](catalog/history.md) |
 
 ## Three routes to try
@@ -39,6 +57,12 @@ One provider can serve several audiences. The link text identifies which product
 [Propose a resource or fix a link](CONTRIBUTING.md) · [See link review notes](catalog/history.md#link-review-notes)
 
 Include the destination, market, access requirements and date of your check. Please disclose any affiliation with a listed product.
+
+## Data and publishing
+
+The [source records](data/resources.json), [editorial templates](data/README.md) and [relationships](data/relationships.json) generate the Markdown catalogue and static website. See [building, testing and publishing](site-guide.md) for local use and the GitHub Pages workflow. The deployed site needs no account or application backend.
+
+HTTP observations refer to a dated automated check. Editorial reviews have their own scope and date. Unknown fields remain open for research. Use [TODO](TODO.md) to find unresolved checks.
 
 ## Check published links
 

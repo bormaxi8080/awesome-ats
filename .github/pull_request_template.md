@@ -19,3 +19,5 @@
 - [ ] Links go directly to the relevant page without referral or tracking codes.
 - [ ] My description is factual and any connection to the resource is disclosed.
 - [ ] I checked the changed links and noted any checks that remain unresolved.
+- [ ] I updated source data and templates and regenerated the Markdown where applicable.
+- [ ] I tested the changed routes and recorded unresolved research in TODO.
