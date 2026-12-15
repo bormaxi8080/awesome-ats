@@ -332,5 +332,20 @@
     "aliases": [
       "Новая Зеландия"
     ]
+  },
+  "SE": {
+    "name": "Sweden",
+    "region": "Europe",
+    "aliases": [
+      "Sverige",
+      "Швеция"
+    ]
+  },
+  "UG": {
+    "name": "Uganda",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Уганда"
+    ]
   }
 }

@@ -3,6 +3,17 @@ const test = require("node:test");
 const { createDirectory } = require("../site/js/model.js");
 const data = require("../_site/catalog.json");
 const model = createDirectory(data);
+test("curated routes include their primary sources", () => {
+  for (const [query, id] of [
+    ["country=UG", "fuzu"],
+    ["country=SE", "platsbanken"],
+    ["collection=start-me", "osintech"],
+    ["collection=graduates", "unicef-internships"],
+    ["collection=visa-sponsorship", "arbeitnow-sponsorship"],
+  ]) {
+    assert.ok(model.filter(model.read(query)).some((r) => r.id === id));
+  }
+});
 const hits = (q, saved) => model.filter(model.read(q), saved).map((r) => r.id);
 test("search, former names and native scripts", () => {
   for (const q of ["Казахстан", "Қазақстан", "KZ", "Kazakhstan"])

@@ -1,0 +1,69 @@
+# Research backlog
+
+Record evidence and date before changing market, language or access fields. Leave unsupported fields unknown. Keep the historical archive intact.
+
+## Open investigations
+
+- [ ] Check the current coverage, filtering claims and privacy terms for ZeroGhostJobs using a small sample of original postings. Preserve the PR attribution. Avoid personal data.
+- [ ] Revisit the historical cautions for E-Staff, SberPodbor and Talantix. Find original sources and dates before changing the wording.
+- [ ] Check the YC company directory and jobs.ac.uk in an interactive browser. Verify useful outbound destinations before inclusion.
+- [ ] Sample outbound job links on each Start.me board. Distinguish sourcing tutorials from vacancy directories. Check curator, date, language and sign-in requirements.
+- [ ] Confirm the difference between free browsing, application accounts and paid plans. Record evidence before tagging hybrid or on-site coverage, sponsored roles and supported languages.
+- [ ] Seek national sources for the Caribbean, Pacific islands, Central Asia and francophone Africa. Review local names and geographic labels with contributors.
+- [ ] Check employer-hosted board patterns and salary sources by market. Investigate additional open-source ATS deployment requirements.
+- [ ] Confirm a public license for original text and metadata before offering third-party reuse terms. Check upstream rights separately.
+
+## Manual link queue
+
+Initial active catalogue pass on 2026-12-15 UTC. Recheck in an ordinary browser. A timeout or access restriction is inconclusive. Mark completed observations with dates. These entries do not assert a closure.
+
+- [ ] `https://duunitori.fi/` — HTTP 403
+- [ ] `https://gijn.org/jobs/` — HTTP 403
+- [ ] `https://glints.com/` — HTTP 403
+- [ ] `https://himalayas.app/jobs` — HTTP 403
+- [ ] `https://hiringcafe.com/` — HTTP 403
+- [ ] `https://jobs.govt.nz/` — connection inconclusive
+- [ ] `https://jooble.org/` — HTTP 403
+- [ ] `https://nationalnonprofits.org/` — HTTP 403
+- [ ] `https://start.me/p/4KYxN5/the-sourcing-content-creator-s-toolbox` — HTTP 403
+- [ ] `https://start.me/p/b5NvQR/freelancer-thingy` — HTTP 403
+- [ ] `https://start.me/p/nRgAej/tech-sourcing-essentials` — HTTP 403
+- [ ] `https://start.me/p/nRz81L/osintech-dashboard` — HTTP 403
+- [ ] `https://start.me/p/w96m85/job-search` — HTTP 403
+- [ ] `https://wellfound.com/jobs` — HTTP 403
+- [ ] `https://weworkremotely.com/` — HTTP 403
+- [ ] `https://workforgood.org/` — HTTP 403
+- [ ] `https://wuzzuf.net/jobs/egypt` — HTTP 403
+- [ ] `https://www.104.com.tw/` — HTTP 403
+- [ ] `https://www.adzuna.co.uk/` — HTTP 403
+- [ ] `https://www.bayt.com/` — HTTP 403
+- [ ] `https://www.charityvillage.com/` — connection inconclusive
+- [ ] `https://www.devex.com/jobs` — HTTP 403
+- [ ] `https://www.flexjobs.com/` — connection inconclusive
+- [ ] `https://www.getwork.com/` — HTTP 403
+- [ ] `https://www.glassdoor.com/Job/` — HTTP 403
+- [ ] `https://www.impactpool.org/` — HTTP 403
+- [ ] `https://www.indeed.com/` — HTTP 401
+- [ ] `https://www.jobbank.gc.ca/home` — connection inconclusive
+- [ ] `https://www.jobillico.com/en` — HTTP 403
+- [ ] `https://www.jobs.cz/` — HTTP 403
+- [ ] `https://www.jobscan.co/` — HTTP 403
+- [ ] `https://www.jobsdb.com/` — HTTP 403
+- [ ] `https://www.jobstreet.com/` — HTTP 403
+- [ ] `https://www.jora.com/` — HTTP 403
+- [ ] `https://www.naukri.com/` — connection inconclusive
+- [ ] `https://www.naukri.com/faq/job-seeker-search` — connection inconclusive
+- [ ] `https://www.naukrigulf.com/` — connection inconclusive
+- [ ] `https://www.personio.com/product/recruiting/` — HTTP 429
+- [ ] `https://www.pracuj.pl/` — HTTP 403
+- [ ] `https://www.remoterocketship.com/` — HTTP 403
+- [ ] `https://www.sap.com/products/hcm/recruiting-software.html` — HTTP 403
+- [ ] `https://www.seek.co.nz/` — HTTP 403
+- [ ] `https://www.seek.com.au/` — HTTP 403
+- [ ] `https://www.stepstone.de/` — HTTP 403
+- [ ] `https://www.tealhq.com/` — HTTP 403
+- [ ] `https://www.upwork.com/freelance-jobs/` — HTTP 403
+- [ ] `https://www.welcometothejungle.com/en/jobs` — HTTP 403
+- [ ] `https://www.work.ua/` — HTTP 403
+- [ ] `https://www.workana.com/` — HTTP 403
+- [ ] `https://www.workingnomads.com/jobs` — connection inconclusive

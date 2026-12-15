@@ -38,3 +38,11 @@
 ## Research and academia
 
 [EURAXESS](https://euraxess.ec.europa.eu/jobs) covers research opportunities and mobility. Distinguish employment contracts from funding and hosting offers.
+
+## Internships and graduate roles
+
+[UNICEF Internships](https://www.unicef.org/careers/internships) — Programme information and application routes for students and recent graduates.
+
+## Visa sponsorship
+
+[Arbeitnow · Visa sponsorship](https://www.arbeitnow.com/visa-sponsorship-jobs) — Search German listings tagged for sponsorship. Confirm the conditions with each employer.

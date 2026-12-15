@@ -65,7 +65,8 @@
       "languages": [],
       "aliases": [],
       "tags": [
-        "osint-media"
+        "osint-media",
+        "start-me"
       ],
       "access": "unknown"
     },
@@ -128,7 +129,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "start-me"
+      ],
       "access": "unknown"
     },
     {
@@ -173,7 +176,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "self-hosted"
+      ],
       "access": "unknown"
     },
     {
@@ -794,7 +799,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "self-hosted"
+      ],
       "access": "unknown",
       "source": "issue-2"
     },
@@ -808,7 +815,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "self-hosted"
+      ],
       "access": "unknown"
     },
     {
@@ -860,7 +869,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "start-me"
+      ],
       "access": "unknown"
     },
     {
@@ -873,7 +884,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "start-me"
+      ],
       "access": "unknown"
     },
     {
@@ -1299,7 +1312,9 @@
       ],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "visa-sponsorship"
+      ],
       "access": "unknown"
     },
     {
@@ -2072,7 +2087,9 @@
       "languages": [],
       "aliases": [],
       "tags": [
-        "remote"
+        "remote",
+        "directories",
+        "employers"
       ],
       "access": "unknown"
     },
@@ -2112,7 +2129,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "start-me"
+      ],
       "access": "unknown"
     },
     {
@@ -2323,7 +2342,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "directories"
+      ],
       "access": "unknown"
     },
     {
@@ -2336,7 +2357,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "directories"
+      ],
       "access": "unknown"
     },
     {
@@ -2349,7 +2372,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "directories"
+      ],
       "access": "unknown"
     },
     {
@@ -2362,7 +2387,9 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "directories"
+      ],
       "access": "unknown"
     },
     {
@@ -2376,7 +2403,8 @@
       "languages": [],
       "aliases": [],
       "tags": [
-        "remote"
+        "remote",
+        "directories"
       ],
       "access": "unknown"
     },
@@ -2457,6 +2485,229 @@
       "aliases": [],
       "tags": [],
       "access": "unknown"
+    },
+    {
+      "id": "platsbanken",
+      "name": "Platsbanken",
+      "url": "https://arbetsformedlingen.se/platsbanken/",
+      "summary": "Search vacancies through the Swedish Public Employment Service.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "SE"
+      ],
+      "languages": [
+        "Swedish"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "jobbnorge",
+      "name": "Jobbnorge",
+      "url": "https://www.jobbnorge.no/",
+      "summary": "Search vacancies with Norwegian employers.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "NO"
+      ],
+      "languages": [
+        "Norwegian"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "careers-gov-sg",
+      "name": "Careers@Gov",
+      "url": "https://www.careers.gov.sg/",
+      "summary": "Recruitment for the Singapore Public Service.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "SG"
+      ],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [
+        "public-sector"
+      ],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "brightermonday-uganda",
+      "name": "BrighterMonday Uganda",
+      "url": "https://www.brightermonday.co.ug/",
+      "summary": "Browse job listings in the Ugandan edition.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "UG"
+      ],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "fuzu",
+      "name": "Fuzu",
+      "url": "https://www.fuzu.com/",
+      "summary": "Choose a country to explore jobs and career resources.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KE",
+        "NG",
+        "UG"
+      ],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "bls-oews",
+      "name": "BLS Occupational Employment and Wage Statistics",
+      "url": "https://www.bls.gov/oes/",
+      "summary": "Compare US employment and wage estimates across occupations and areas. Check the reference period.",
+      "type": "Labor data",
+      "section": "research",
+      "markets": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [
+        "salaries",
+        "labor-data"
+      ],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "ilostat",
+      "name": "ILOSTAT",
+      "url": "https://ilostat.ilo.org/data/",
+      "summary": "Explore International Labour Organization indicators and download country data. Compare definitions and survey years.",
+      "type": "Labor data",
+      "section": "research",
+      "markets": [],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [
+        "labor-data",
+        "international"
+      ],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "ftc-job-scams",
+      "name": "FTC · Job Scams",
+      "url": "https://consumer.ftc.gov/articles/job-scams",
+      "summary": "US consumer guidance on job scams, warning signs and reporting options.",
+      "type": "Safety guide",
+      "section": "research",
+      "markets": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [
+        "fraud-prevention"
+      ],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "arbeitnow-sponsorship",
+      "name": "Arbeitnow · Visa sponsorship",
+      "url": "https://www.arbeitnow.com/visa-sponsorship-jobs",
+      "summary": "Search German listings tagged for sponsorship. Confirm the conditions with each employer.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "DE"
+      ],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [
+        "visa-sponsorship"
+      ],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
+    },
+    {
+      "id": "unicef-internships",
+      "name": "UNICEF Internships",
+      "url": "https://www.unicef.org/careers/internships",
+      "summary": "Programme information and application routes for students and recent graduates.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [
+        "graduates",
+        "international"
+      ],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Public page and topic checked. Application flow and account requirements untested."
+      }
     }
   ],
   "references": [

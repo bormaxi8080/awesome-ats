@@ -30,7 +30,8 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Switzerland | [jobs.ch](https://www.jobs.ch/en/) | Multilingual commercial search. |
 | Denmark | [Jobnet](https://jobnet.dk/) | Public employment portal. |
 | Finland | [Duunitori](https://duunitori.fi/) | Finnish-language job search. |
-| Norway | [FINN Jobb](https://www.finn.no/job/) | Jobs section of a general marketplace. |
+| Norway | [FINN Jobb](https://www.finn.no/job/) · [Jobbnorge](https://www.jobbnorge.no/) | Local vacancy boards. |
+| Sweden | [Platsbanken](https://arbetsformedlingen.se/platsbanken/) | Search vacancies through the Swedish Public Employment Service. |
 | Estonia | [CV.ee](https://www.cv.ee/en) | Local listings with English navigation. |
 | Poland | [Pracuj.pl](https://www.pracuj.pl/) | General job board. |
 | Czechia | [Jobs.cz](https://www.jobs.cz/) | General job board. |
@@ -57,6 +58,8 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Morocco and francophone Africa | [ReKrute](https://www.rekrute.com/) | French-language listings. |
 | Nigeria and Ghana | [Jobberman Nigeria](https://www.jobberman.com/) · [Jobberman Ghana](https://www.jobberman.com.gh/) | Separate national editions. |
 | Kenya | [BrighterMonday](https://www.brightermonday.co.ke/) | Local job marketplace. |
+| Uganda | [BrighterMonday Uganda](https://www.brightermonday.co.ug/) | Browse job listings in the Ugandan edition. |
+| Kenya, Nigeria and Uganda | [Fuzu](https://www.fuzu.com/) | Choose a country to explore jobs and career resources. |
 | South Africa | [Pnet](https://www.pnet.co.za/) | Local vacancies and employer search. |
 | Mauritius | [MyJob.mu](https://myjob.mu/) | Island employment market. |
 | African Union | [AU Careers](https://jobs.au.int/) | One institution’s openings across countries. |
@@ -68,7 +71,7 @@ Choose the market where the employer can hire you. National site coverage and wo
 | India | [National Career Service](https://ncs.gov.in/) · [Naukri](https://www.naukri.com/) | Public portal and private marketplace. See [Naukri search help](https://www.naukri.com/faq/job-seeker-search). |
 | Bangladesh | [Bdjobs](https://bdjobs.com/) | Domestic job board. |
 | Southeast Asia | [Jobstreet](https://www.jobstreet.com/) · [Glints](https://glints.com/) | Jobstreet links to Malaysia, Singapore, Indonesia and the Philippines. |
-| Singapore | [MyCareersFuture](https://www.mycareersfuture.gov.sg/) | National employment portal. Confirm account requirements. |
+| Singapore | [MyCareersFuture](https://www.mycareersfuture.gov.sg/) · [Careers@Gov](https://www.careers.gov.sg/) | National employment portal and government hiring respectively. |
 | Thailand | [JobThai](https://www.jobthai.com/) · [Jobsdb](https://www.jobsdb.com/) | Local and regional job search. |
 | Mainland China | [BOSS直聘](https://www.zhipin.com/) | Chinese-language recruitment marketplace. |
 | Hong Kong | [Jobsdb](https://www.jobsdb.com/) | Choose the local edition. |

@@ -30,7 +30,8 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Switzerland | {{jobs-ch}} | {{jobs-ch:summary}} |
 | Denmark | {{jobnet}} | {{jobnet:summary}} |
 | Finland | {{duunitori}} | {{duunitori:summary}} |
-| Norway | {{finn-jobb}} | {{finn-jobb:summary}} |
+| Norway | {{finn-jobb}} · {{jobbnorge}} | Local vacancy boards. |
+| Sweden | {{platsbanken}} | {{platsbanken:summary}} |
 | Estonia | {{cv-ee}} | {{cv-ee:summary}} |
 | Poland | {{pracuj-pl}} | {{pracuj-pl:summary}} |
 | Czechia | {{jobs-cz}} | {{jobs-cz:summary}} |
@@ -57,6 +58,8 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Morocco and francophone Africa | {{rekrute}} | {{rekrute:summary}} |
 | Nigeria and Ghana | {{jobberman-nigeria}} · {{jobberman-ghana}} | Separate national editions. |
 | Kenya | {{brightermonday}} | {{brightermonday:summary}} |
+| Uganda | {{brightermonday-uganda}} | {{brightermonday-uganda:summary}} |
+| Kenya, Nigeria and Uganda | {{fuzu}} | {{fuzu:summary}} |
 | South Africa | {{pnet}} | {{pnet:summary}} |
 | Mauritius | {{myjob-mu}} | {{myjob-mu:summary}} |
 | African Union | {{au-careers}} | One institution’s openings across countries. |
@@ -68,7 +71,7 @@ Choose the market where the employer can hire you. National site coverage and wo
 | India | {{national-career-service}} · {{naukri}} | Public portal and private marketplace. See [Naukri search help]({{naukri-help:url}}). |
 | Bangladesh | {{bdjobs}} | {{bdjobs:summary}} |
 | Southeast Asia | {{jobstreet}} · {{glints}} | Jobstreet links to Malaysia, Singapore, Indonesia and the Philippines. |
-| Singapore | {{mycareersfuture}} | {{mycareersfuture:summary}} |
+| Singapore | {{mycareersfuture}} · {{careers-gov-sg}} | National employment portal and government hiring respectively. |
 | Thailand | {{jobthai}} · {{jobsdb}} | Local and regional job search. |
 | Mainland China | {{boss-zhipin}} | {{boss-zhipin:summary}} |
 | Hong Kong | {{jobsdb}} | Choose the local edition. |
