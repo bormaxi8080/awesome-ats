@@ -60,3 +60,16 @@ test("work settings and access flags describe recorded features", () => {
   assert.ok(hits("collection=on-site&access=free").includes("hiringcafe"));
   assert.ok(!hits("access=free").includes("zeroghostjobs"));
 });
+
+test("exact public hosting domains only", () => {
+  assert.equal(model.identify("https://JOBS.ASHBYHQ.COM/org/?id=123").id, "ashby");
+  assert.equal(model.identify("jobs.eu.lever.co").id, "lever");
+  for (const raw of [
+    "jobs.lever.co.example.org",
+    "https://other.example@jobs.lever.co",
+    "invalid input",
+    "ftp://jobs.lever.co",
+    "jobs.lever.co:8888",
+  ])
+    assert.equal(model.identify(raw), null);
+});

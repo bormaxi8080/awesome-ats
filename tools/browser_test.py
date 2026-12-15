@@ -50,6 +50,13 @@ def exercise(page, url):
     assert page.locator(".compare-grid article").count() == 4
     page.click('[data-close="comparison"]')
     page.click("#atsClear")
+    page.click('[data-go="trace"]')
+    page.fill("#atsTrace", "https://jobs.ashbyhq.com/example?token=discard")
+    assert "discard" not in page.url
+    page.click('#atsTraceResult [data-related="ashby"]')
+    assert "ashbyhq.com" in page.locator(".address").inner_text()
+    assert page.locator("#atsTrace").count() == 0
+    page.click("#atsClear")
     page.click("#atsNews")
     assert page.locator("#atsPanel article").count() >= 3
     page.click('[data-go="country"]')

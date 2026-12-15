@@ -5,7 +5,7 @@ import re
 from check_links import parse
 from validate_data import ROOT, check, records
 
-TOKEN = re.compile(r"\{\{([a-z0-9-]+)(?::(url|summary))?\}\}")
+TOKEN = re.compile(r"\{\{([a-z0-9-]+)(?::(url|summary|hosts))?\}\}")
 
 
 def markdown(text):
@@ -22,6 +22,8 @@ def render(data):
         seen.add(key)
         if attr == "summary":
             return markdown(item["summary"])
+        if attr == "hosts":
+            return ", ".join(f"`{host}`" for host in item["board_hosts"])
         if attr == "url":
             return item["url"]
         return f"[{markdown(item['name'])}]({item['url']})"

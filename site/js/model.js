@@ -23,6 +23,7 @@ function createDirectory(data) {
         audience,
         ...r.tags,
         ...r.aliases,
+        ...(r.board_hosts || []),
         ...r.languages,
         ...r.markets,
         ...locations.flatMap((c) => [c.name, c.region, ...c.aliases]),
@@ -84,6 +85,17 @@ function createDirectory(data) {
     if (s.sort === "type") list.sort((a, b) => a.type.localeCompare(b.type) || alpha(a, b));
     return list;
   }
-  return { rows, groups, options, markets, read, encode, filter };
+  function identify(input) {
+    const raw = input.trim();
+    if (!raw || /\s|\\/.test(raw)) return null;
+    try {
+      const url = new URL(/^https?:\/\//i.test(raw) ? raw : "https://" + raw);
+      if (url.username || url.password || url.port) return null;
+      return rows.find((r) => r.board_hosts?.includes(url.hostname)) || null;
+    } catch {
+      return null;
+    }
+  }
+  return { rows, groups, options, markets, read, encode, filter, identify };
 }
 if (typeof module !== "undefined") module.exports = { createDirectory };

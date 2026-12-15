@@ -154,6 +154,7 @@
     if (mode === p.dataset.mode && !p.hidden) mode = "";
     p.hidden = !mode;
     p.dataset.mode = mode;
+    p.replaceChildren();
     if (mode === "map") {
       showMap(
         p,
@@ -167,6 +168,23 @@
         },
         state.country,
       );
+    }
+    if (mode === "trace") {
+      p.innerHTML = `<div class="line"><h2>Identify a hosting platform</h2><button class="textlink" data-close="panel">Close</button></div>
+       <p>Use a public listing URL or hostname. The lookup stays on this device. A host match cannot verify a job or employer.</p>
+       <label class="lookup"><input id="atsTrace" type="text" autocomplete="off" spellcheck="false" autocapitalize="none" aria-label="Public job board URL or host" placeholder="jobs.ashbyhq.com" maxlength="2048"></label>
+       <div id="atsTraceResult" class="journeys" aria-live="polite"></div>
+       ${link(repo + "catalog/career-pages.md#identify-a-hosted-board", "Known hosts and examples")}`;
+      const input = el("Trace");
+      input.focus();
+      input.oninput = () => {
+        const result = directory.identify(input.value);
+        el("TraceResult").innerHTML = !input.value.trim()
+          ? ""
+          : result
+            ? `<button data-related="${result.id}">View ${esc(result.name)} →</button>`
+            : "No exact match. Check the employer’s careers page.";
+      };
     }
     if (mode === "news") {
       p.innerHTML =
@@ -192,6 +210,7 @@
  <div class="meta">${esc([r.audience, r.market, ...r.languages, "Access · " + r.access].filter(Boolean).join(" · "))}</div>
  ${r.aliases.length ? "<div>Also indexed as " + esc(r.aliases.join(", ")) + "</div>" : ""}
  ${r.notes ? '<div class="caution">' + esc(r.notes) + "</div>" : ""}
+ ${r.board_hosts ? "<div>Public hosts · " + esc(r.board_hosts.join(", ")) + "</div>" : ""}
  <div class="related">${connection(r)}</div>
  <div class="meta">HTTP · ${observation ? observation + " · " + esc(data.observations.checked_at.slice(0, 10)) + " UTC" : "No recorded check"}</div>
  <div class="meta">${r.review ? esc(r.review.date + " · " + r.review.scope) : "Editorial review date unrecorded"}</div>
@@ -289,6 +308,7 @@
     if (d.close === "panel") return panel("");
     if (b === el("News")) return panel("news");
     if (d.go === "country") return panel("map");
+    if (d.go === "trace") return panel("trace");
     if (d.close === "comparison") comparison.clear();
     else if (d.compare) {
       if (comparison.has(d.compare)) comparison.delete(d.compare);
@@ -310,7 +330,6 @@
         {
           jobs: { audience: "Candidates" },
           ats: { type: "ATS" },
-          trace: { collection: "ats-portals" },
 
           guides: { type: "Directory" },
         }[d.go],

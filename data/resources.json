@@ -15,7 +15,10 @@
       "tags": [
         "ats-portals"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "board_hosts": [
+        "jobs.workable.com"
+      ]
     },
     {
       "id": "jobs-by-workable",
@@ -69,7 +72,11 @@
         "osint-media",
         "start-me"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-15",
+        "scope": "Dashboard sections reviewed in a browser. Individual outbound links may change."
+      }
     },
     {
       "id": "hiringcafe",
@@ -142,7 +149,11 @@
       "tags": [
         "start-me"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-15",
+        "scope": "Dashboard sections reviewed in a browser. Individual outbound links may change."
+      }
     },
     {
       "id": "eures",
@@ -174,7 +185,10 @@
       "tags": [
         "ats-portals"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "board_hosts": [
+        "jobs.ashbyhq.com"
+      ]
     },
     {
       "id": "frappe-hr",
@@ -286,7 +300,11 @@
       "tags": [
         "ats-portals"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "board_hosts": [
+        "boards.greenhouse.io",
+        "job-boards.greenhouse.io"
+      ]
     },
     {
       "id": "hireology",
@@ -368,7 +386,11 @@
       "tags": [
         "ats-portals"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "board_hosts": [
+        "jobs.lever.co",
+        "jobs.eu.lever.co"
+      ]
     },
     {
       "id": "pinpoint",
@@ -396,7 +418,10 @@
       "tags": [
         "ats-portals"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "board_hosts": [
+        "jobs.smartrecruiters.com"
+      ]
     },
     {
       "id": "smartrecruiters-for-sap-successfactors",
@@ -669,7 +694,10 @@
       "tags": [
         "ats-portals"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "board_hosts": [
+        "portal.gupy.io"
+      ]
     },
     {
       "id": "gupy-jobs",
@@ -883,7 +911,11 @@
       "tags": [
         "start-me"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-15",
+        "scope": "Dashboard sections reviewed in a browser. Individual outbound links may change."
+      }
     },
     {
       "id": "sourcing-creator-s-toolbox",
@@ -2150,7 +2182,11 @@
       "tags": [
         "start-me"
       ],
-      "access": "unknown"
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-15",
+        "scope": "Dashboard sections reviewed in a browser. Individual outbound links may change."
+      }
     },
     {
       "id": "wellfound",

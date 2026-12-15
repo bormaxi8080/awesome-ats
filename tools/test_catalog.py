@@ -31,6 +31,11 @@ class CatalogTests(unittest.TestCase):
                 data["resources"][0][field] = value
                 check(data)
 
+    def test_ambiguous_board(self):
+        self.first["board_hosts"] = ["jobs.ashbyhq.com"]
+        with self.assertRaisesRegex(ValueError, "Ambiguous"):
+            check(self.data)
+
     def test_relationships(self):
         self.data["relationships"][0]["to"] = "missing"
         with self.assertRaisesRegex(ValueError, "relationship"):

@@ -40,7 +40,12 @@ def check(data):
         known[key] = item
         urls.add(canonical)
     refs = {r["id"] for r in data["references"]}
+    hosts = set()
     for r in data["resources"]:
+        for host in r.get("board_hosts", []):
+            if host in hosts:
+                raise ValueError(f"Ambiguous board host {host}")
+            hosts.add(host)
         category = data["categories"].get(r["type"])
         if not category or not category.get("group") or not category.get("audience"):
             raise ValueError(f"Unknown category for {r['id']}")

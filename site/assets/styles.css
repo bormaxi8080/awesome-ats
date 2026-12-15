@@ -1124,3 +1124,9 @@ summary {
     align-items: center;
   }
 }
+
+#atsAtlas #atsTraceResult {
+  margin: 12px 0;
+  font-size: 13px;
+  color: var(--sub);
+}
