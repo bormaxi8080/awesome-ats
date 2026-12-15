@@ -41,6 +41,8 @@ Example entry for a regional table
 - **Regional board** — identify local language and any known residence, phone or account requirements. Avoid inferring eligibility from a country domain.
 - **Remote board** — distinguish worldwide roles, country-limited remote work and freelance projects.
 
+Run the [standalone link validator](tools/README.md) before submitting. Review any warnings for changed entries.
+
 Record the date and scope of the check in the PR. A link that loads can still lead to an expired listing, a parked domain or a misleading form. No payment or real application is needed to suggest a resource.
 
 ## Maintenance

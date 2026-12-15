@@ -43,7 +43,7 @@ Choose the market where the employer can hire you. National site coverage and wo
 | --- | --- | --- |
 | Armenia | [staff.am](https://staff.am/) | Jobs and employer profiles. |
 | Azerbaijan | [Boss.az](https://boss.az/) | Local job marketplace. |
-| Georgia | [HR.ge](https://www.hr.ge/) | Local vacancy search. [Previous candidate URL](history.md#links-needing-another-check). |
+| Georgia | [HR.ge](https://www.hr.ge/) · [Jobs.ge](https://www.jobs.ge/) | Local vacancy search. [Access notes](history.md#link-review-notes). |
 | Kazakhstan | [Enbek](https://www.enbek.kz/ru) · [HeadHunter Kazakhstan](https://hh.kz/) | Public exchange and commercial board. Check the city selected on arrival. |
 | Uzbekistan | [HeadHunter Uzbekistan](https://hh.uz/) | Commercial job board. |
 

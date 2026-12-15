@@ -1,0 +1,2 @@
+markdown-it-py[linkify]>=4.0,<5
+certifi>=2025.1.31
