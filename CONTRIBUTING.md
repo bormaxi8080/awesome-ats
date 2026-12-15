@@ -19,6 +19,13 @@ Suggest one resource per pull request. Corrections, translations of local names 
 
 Keep one primary entry per product. Use a cross-reference when the same provider has another audience. For example, [Workable](https://www.workable.com/) sells recruiting software and [Jobs by Workable](https://jobs.workable.com/) lets candidates search vacancies.
 
+## Edit the source
+
+1. Edit [resources.json](data/resources.json) and assign a stable, lowercase identifier. Preserve existing IDs when a brand moves. Cross-link roles in [relationships.json](data/relationships.json). Keep uncertain research in [TODO](TODO.md).
+2. Insert a link in the appropriate [editorial template](data/README.md). Markdown pages under `catalog/` are generated. Change their sources before rebuilding.
+3. Update the snapshot date and add a short entry in [changes.json](data/changes.json) for significant changes. Include a specific check date and scope only for information you have verified.
+4. Run the [build and tests](site-guide.md). Commit sources and regenerated Markdown together. Leave `archive/` and the original migration ledger unchanged.
+
 ## Write a useful entry
 
 1. Search for the product, previous names and domain before adding it.
@@ -27,7 +34,7 @@ Keep one primary entry per product. Use a cross-reference when the same provider
 4. Distinguish public browsing from account creation, paid applications, document uploads and employer contact. Mark unknowns in the PR.
 5. Avoid slogans, unverified coverage figures and undated prices. Attribute any material warning to dated evidence. Keep historical context in the [change index](catalog/history.md) and leave the [snapshot](archive/README.md) intact.
 
-Example entry for a regional table
+Example of a rendered regional entry
 
 | Market | Sources | Distinction |
 | --- | --- | --- |

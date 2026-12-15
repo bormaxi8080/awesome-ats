@@ -11,3 +11,11 @@ The migration ledger records all distinct external destinations by section at co
 Keep the ledger as a historical fixture. Document an intentional retirement or move before adjusting the migration test. Never refresh the fixture just to make a test pass. Reproduce the URL inventory with `python tools/inventory.py`.
 
 The schema reserves stable resource identifiers for links between products. An empty list means the metadata is unknown or unassigned. An unknown market does not imply worldwide availability. Review dates describe an explicit editorial check with a limited scope.
+
+## Field conventions
+
+- Use a portal as its own record when visitors have a different task from visitors to the vendor. Keep supporting help pages, provenance and retirement notices in `references`. Use `source` for a reference to the submission and `review` only for a recorded human check.
+- `access` describes the specified feature. Values are `free`, `paid`, `freemium`, `account` and `unknown`. Record whether this covers browsing, applying or a subscription in `review.scope`. An account or upload for a later step may still be required.
+- Languages indicate observed editions. Topical tags power collections. Use `browse-without-login` for a verified public entry point, `on-site` or `hybrid` for a relevant search route, and `remote` for remote discovery. Validate the role with the employer.
+- The [country map](../site-guide.md#map-provenance) uses [market codes](countries.json). Broad regions remain filterable even without a shape. Check aliases and the missing-geometry test on additions.
+- Update the [web history](changes.json) and [changelog](../CHANGELOG.md) together. Keep machine reports out of source control except for reviewed, compact snapshots.
