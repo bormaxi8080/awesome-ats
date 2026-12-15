@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Awesome ATS · Global hiring directory · OSINTech</title>
+    <meta
+      name="description"
+      content="Browse recruiting platforms, public employment portals, job boards and research directories by market, language and audience."
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script defer src="./js/catalog.js"></script>
+    <script defer src="./js/model.js"></script>
+    <script defer src="./js/app.js"></script>
+  </head>
+  <body>
+    <main id="atsAtlas">
+      <noscript
+        ><a href="https://github.com/bormaxi8080/awesome-ats"
+          >Browse the full directory in Markdown</a
+        ></noscript
+      >
+      <header class="top wrap">
+        <div class="brand">
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 32 32"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            aria-hidden="true"
+          >
+            <circle cx="16" cy="16" r="12" />
+            <circle cx="16" cy="16" r="7" opacity=".62" />
+            <path d="M16 1v5m0 20v5M1 16h5m20 0h5M16 16 27 5" />
+            <circle cx="16" cy="16" r="2" fill="currentColor" stroke="none" />
+            <circle cx="9" cy="21" r="1.65" fill="currentColor" stroke="none" /></svg
+          >OSINTech <em>/</em><small>Directories</small>
+        </div>
+        <nav aria-label="Main">
+          <button id="atsAll" aria-pressed="true">Catalogue</button
+          ><button id="atsFav" aria-pressed="false">
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.7"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z" /></svg
+            >Saved <span class="num" id="atsNSaved">0</span></button
+          ><a class="navlink" href="https://github.com/bormaxi8080/awesome-ats/blob/main/guide.md"
+            >Research guide ↗</a
+          ><a class="navlink" href="https://github.com/bormaxi8080/awesome-ats">GitHub ↗</a>
+        </nav>
+      </header>
+      <div class="wrap">
+        <section class="hero">
+          <div class="intro">
+            <div class="eyebrow">Global hiring directory</div>
+            <h1>Awesome ATS</h1>
+            <p>Explore hiring software, find job boards and trace vacancies back to employers.</p>
+            <div class="capture"><span>@DATE@</span>Catalogue snapshot</div>
+          </div>
+          <div class="overview">
+            <div class="dial" aria-hidden="true">
+              <svg viewBox="0 0 200 200" id="atsWheel"></svg>
+              <div class="dialText"><b id="atsTotal"></b><span class="label">Resources</span></div>
+            </div>
+            <div id="atsLegend" class="legend" role="group" aria-label="Filter by category"></div>
+          </div>
+        </section>
+        <div class="tools">
+          <label class="lookup"
+            ><svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.8"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="10.5" cy="10.5" r="7.25" />
+              <path d="m16 16 5 5" stroke-linecap="round" /></svg
+            ><input
+              id="atsQuery"
+              type="search"
+              autocomplete="off"
+              aria-label="Search the directory"
+              placeholder="Search by name, country, domain or keyword…"
+              maxlength="120"
+            /><kbd>/</kbd></label
+          >
+          <div class="picker">
+            <svg
+              class="sortmark"
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <path d="M7 4v16l-4-4M17 20V4l4 4" /></svg
+            ><select aria-label="Sort results" id="atsSort">
+              <option value="base">Catalogue order</option>
+              <option value="asc">Name A–Z</option>
+              <option value="desc">Name Z–A</option>
+              <option value="type">Resource type</option>
+            </select>
+          </div>
+        </div>
+        <div class="journeys" aria-label="Start with a goal">
+          <button data-go="jobs">Find a job</button><button data-go="ats">Choose an ATS</button
+          ><button data-go="trace">Trace a listing</button
+          ><button data-go="country">Explore a country</button
+          ><button data-go="guides">Discover directories</button>
+        </div>
+        <div class="bodygrid">
+          <aside>
+            <div class="bar line">
+              <h2>Filters</h2>
+              <button class="textlink" id="atsClear">Reset all</button>
+            </div>
+            <div class="facets">
+              <label class="facet"
+                ><span class="label">Market</span
+                ><span class="picker"><select id="atsMarket" aria-label="Market"></select></span
+              ></label>
+              <label class="facet"
+                ><span class="label">Resource type</span
+                ><span class="picker"><select id="atsKind" aria-label="Resource type"></select></span
+              ></label>
+              <label class="facet"
+                ><span class="label">Language</span
+                ><span class="picker"><select id="atsLang" aria-label="Language"></select></span
+              ></label>
+              <label class="facet"
+                ><span class="label">Access</span
+                ><span class="picker"><select id="atsAccess" aria-label="Access"></select></span
+              ></label>
+              <label class="facet"
+                ><span class="label">Audience</span
+                ><span class="picker"><select id="atsAudience" aria-label="Audience"></select></span
+              ></label>
+            </div>
+            <div class="quick">
+              <span class="label">Collections</span>
+              <div id="atsPicks"></div>
+            </div>
+          </aside>
+          <section class="results" aria-label="Catalogue results">
+            <div class="bar line">
+              <h2 id="atsCount" aria-live="polite"></h2>
+              <div class="stat" id="atsViews" aria-label="List view">
+                <button class="ico" data-view="normal" aria-label="Detailed list" title="Detailed list">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 5h16M4 9h9M4 15h16M4 19h9" />
+                  </svg>
+                </button>
+                <button class="ico" data-view="compact" aria-label="Compact list" title="Compact list">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 5h16M4 10h16M4 15h16M4 20h16" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div id="atsChips" class="chips"></div>
+            <div id="atsMatches"></div>
+            <div class="line page" id="atsPage">
+              <span id="atsRange"></span>
+              <div class="line">
+                <button aria-label="Previous page" id="atsPrev">←</button><span id="atsIndex"></span
+                ><button aria-label="Next page" id="atsNext">→</button>
+              </div>
+            </div>
+            <p class="notice">
+              Check eligibility and privacy terms with the provider. Inclusion does not certify safety or
+              current vacancies.
+            </p>
+          </section>
+        </div>
+      </div>
+      <footer class="wrap foot">
+        <span>OSINTech · Awesome ATS</span
+        ><a href="https://github.com/bormaxi8080/awesome-ats/blob/main/guide.md">Research guide</a
+        ><a href="https://github.com/bormaxi8080/awesome-ats/blob/main/catalog/history.md">History</a
+        ><a href="https://github.com/bormaxi8080/awesome-ats/blob/main/CONTRIBUTING.md">Contribute</a
+        ><a href="./catalog.json">JSON</a><a href="https://github.com/bormaxi8080/awesome-ats">GitHub ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>
