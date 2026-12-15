@@ -1,0 +1,34 @@
+[
+  {
+    "date": "2026-12-16",
+    "title": "Ten new resources",
+    "text": "New entries for Sweden, Norway, Singapore, Uganda, Kenya and Nigeria. Explore sponsored work in Germany, UNICEF internships, wage data, labor statistics and recruitment fraud guidance.",
+    "ids": [
+      "platsbanken",
+      "jobbnorge",
+      "careers-gov-sg",
+      "brightermonday-uganda",
+      "fuzu",
+      "bls-oews",
+      "ilostat",
+      "ftc-job-scams",
+      "arbeitnow-sponsorship",
+      "unicef-internships"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "First web edition",
+    "text": "168 entries and 13 supporting references migrated from 12 Markdown sections. The directory now connects ATS products to public job portals.",
+    "ids": [
+      "workable",
+      "jobs-by-workable"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Worldwide directory",
+    "text": "Grouped resources by task and market, preserved the earlier guide and added the standalone link checker.",
+    "ids": []
+  }
+]

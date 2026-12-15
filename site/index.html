@@ -13,6 +13,8 @@
     <link rel="stylesheet" href="./assets/styles.css" />
     <script defer src="./js/catalog.js"></script>
     <script defer src="./js/model.js"></script>
+    <script defer src="./assets/world.js"></script>
+    <script defer src="./js/features.js"></script>
     <script defer src="./js/app.js"></script>
   </head>
   <body>
@@ -93,7 +95,7 @@
               type="search"
               autocomplete="off"
               aria-label="Search the directory"
-              placeholder="Search by name, country, domain or keyword…"
+              placeholder="Search by name, market or domain…"
               maxlength="120"
             /><kbd>/</kbd></label
           >
@@ -120,9 +122,11 @@
         <div class="journeys" aria-label="Start with a goal">
           <button data-go="jobs">Find a job</button><button data-go="ats">Choose an ATS</button
           ><button data-go="trace">Trace a listing</button
-          ><button data-go="country">Explore a country</button
-          ><button data-go="guides">Discover directories</button>
+          ><button data-go="country">Explore a country ▾</button
+          ><button data-go="guides">Discover directories</button><button id="atsNews">What’s new</button>
         </div>
+        <section id="atsPanel" class="extra" hidden></section>
+        <section id="atsCompare" class="extra" hidden aria-label="Comparison"></section>
         <div class="bodygrid">
           <aside>
             <div class="bar line">
@@ -160,6 +164,13 @@
             <div class="bar line">
               <h2 id="atsCount" aria-live="polite"></h2>
               <div class="stat" id="atsViews" aria-label="List view">
+                <details class="export">
+                  <summary>Export ↓</summary>
+                  <div>
+                    <button data-export="csv">CSV</button><button data-export="json">JSON</button
+                    ><button data-export="md">Markdown</button>
+                  </div>
+                </details>
                 <button class="ico" data-view="normal" aria-label="Detailed list" title="Detailed list">
                   <svg
                     width="18"

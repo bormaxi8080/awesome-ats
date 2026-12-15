@@ -38,3 +38,25 @@ test("share stable filtered links and drop unknown parameters", () => {
   }
   assert.equal(model.encode(model.read("type=xxx&page=-1&open=bogus")), "");
 });
+
+const { serialize } = require("../site/js/features.js");
+test("exports use filtered resources, remove internal search fields and quote cells", () => {
+  const selected = model.filter(model.read("country=KZ"));
+  const json = JSON.parse(serialize(selected, "json"));
+  assert.equal(json.length, 2);
+  assert.ok(!("search" in json[0]));
+  assert.match(serialize(selected, "md"), /\[Enbek\]/);
+  assert.ok(serialize([{ name: '=SUM(1,2)"' }], "csv").includes('"\'=SUM(1,2)"""'));
+});
+test("all countries have geometry or labelled marker coordinates", () => {
+  global.window = {};
+  require("../site/assets/world.js");
+  const missing = model.options.country.filter((code) => code.length === 2 && !window.world[code]);
+  assert.deepEqual(missing.sort(), ["HK", "MU", "SG"]);
+});
+
+test("work settings and access flags describe recorded features", () => {
+  assert.ok(hits("collection=hybrid&access=paid").includes("flexjobs"));
+  assert.ok(hits("collection=on-site&access=free").includes("hiringcafe"));
+  assert.ok(!hits("access=free").includes("zeroghostjobs"));
+});

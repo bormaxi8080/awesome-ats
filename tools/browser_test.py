@@ -33,6 +33,26 @@ def exercise(page, url):
     page.select_option("#atsKind", "Start.me")
     assert "OSINTech Dashboard" in page.locator(".rname").all_text_contents()
     page.click("#atsClear")
+    page.click('[data-go="country"]')
+    page.locator('path[data-market="KZ"]').dispatch_event("click")
+    assert "country=KZ" in page.url
+    with page.expect_download(timeout=5000) as download:
+        page.click(".export summary")
+        page.click('[data-export="json"]')
+    import json
+    exported = json.loads(download.value.path().read_text(encoding="utf-8"))
+    assert {r["id"] for r in exported} == {"enbek", "headhunter-kazakhstan"}
+    page.click("#atsClear")
+    for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:
+        page.fill("#atsQuery", key.replace("-", " "))
+        page.click(f'[data-openid="{key}"]')
+        page.click(f'.details [data-compare="{key}"]')
+    assert page.locator(".compare-grid article").count() == 4
+    page.click('[data-close="comparison"]')
+    page.click("#atsClear")
+    page.click("#atsNews")
+    assert page.locator("#atsPanel article").count() >= 3
+    page.click('[data-go="country"]')
     for width in [320, 390, 680, 768, 1024, 1440]:
         page.set_viewport_size({"width": width, "height": 900})
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width

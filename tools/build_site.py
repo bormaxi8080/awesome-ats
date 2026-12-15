@@ -10,6 +10,13 @@ from validate_data import ROOT, load, records
 def publish(output, data):
     if (ROOT / "data/link-status.json").exists():
         data = dict(data, observations=load("link-status"))
+    changes = load("changes")
+    ids = {item["id"] for item in data["resources"]}
+    for change in changes:
+        date.fromisoformat(change["date"])
+        if set(change["ids"]) - ids:
+            raise ValueError("Unknown change history resource")
+    data = dict(data, changes=changes)
     copytree(ROOT / "site", output, dirs_exist_ok=True)
     page = output / "index.html"
     stamp = date.fromisoformat(data["updated"]).strftime("%d %b %Y")

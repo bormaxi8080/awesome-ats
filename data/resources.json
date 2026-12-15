@@ -28,7 +28,8 @@
       "languages": [],
       "aliases": [],
       "tags": [
-        "ats-portals"
+        "ats-portals",
+        "employer-portals"
       ],
       "access": "unknown"
     },
@@ -80,8 +81,17 @@
       "markets": [],
       "languages": [],
       "aliases": [],
-      "tags": [],
-      "access": "unknown"
+      "tags": [
+        "remote",
+        "hybrid",
+        "on-site",
+        "browse-without-login"
+      ],
+      "access": "free",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Work setting filters and public listings visible before sign-in. Free access refers to browsing only."
+      }
     },
     {
       "id": "osint-jobs",
@@ -676,7 +686,8 @@
       ],
       "aliases": [],
       "tags": [
-        "ats-portals"
+        "ats-portals",
+        "employer-portals"
       ],
       "access": "unknown"
     },
@@ -913,7 +924,8 @@
       "languages": [],
       "aliases": [],
       "tags": [
-        "ats-portals"
+        "ats-portals",
+        "employer-portals"
       ],
       "access": "unknown"
     },
@@ -928,7 +940,8 @@
       "languages": [],
       "aliases": [],
       "tags": [
-        "ats-portals"
+        "ats-portals",
+        "employer-portals"
       ],
       "access": "unknown"
     },
@@ -2072,9 +2085,14 @@
       "languages": [],
       "aliases": [],
       "tags": [
-        "remote"
+        "remote",
+        "hybrid"
       ],
-      "access": "unknown"
+      "access": "paid",
+      "review": {
+        "date": "2026-12-16",
+        "scope": "Remote and hybrid filters and subscription pricing reviewed. Public previews are available."
+      }
     },
     {
       "id": "remote-in-tech",
@@ -2611,12 +2629,13 @@
       "aliases": [],
       "tags": [
         "salaries",
-        "labor-data"
+        "labor-data",
+        "browse-without-login"
       ],
-      "access": "unknown",
+      "access": "free",
       "review": {
         "date": "2026-12-16",
-        "scope": "Public page and topic checked. Application flow and account requirements untested."
+        "scope": "Public guidance or data overview readable without signing in. Accounts for other features untested."
       }
     },
     {
@@ -2633,12 +2652,13 @@
       "aliases": [],
       "tags": [
         "labor-data",
-        "international"
+        "international",
+        "browse-without-login"
       ],
-      "access": "unknown",
+      "access": "free",
       "review": {
         "date": "2026-12-16",
-        "scope": "Public page and topic checked. Application flow and account requirements untested."
+        "scope": "Public guidance or data overview readable without signing in. Accounts for other features untested."
       }
     },
     {
@@ -2656,12 +2676,13 @@
       ],
       "aliases": [],
       "tags": [
-        "fraud-prevention"
+        "fraud-prevention",
+        "browse-without-login"
       ],
-      "access": "unknown",
+      "access": "free",
       "review": {
         "date": "2026-12-16",
-        "scope": "Public page and topic checked. Application flow and account requirements untested."
+        "scope": "Public guidance or data overview readable without signing in. Accounts for other features untested."
       }
     },
     {
@@ -2701,12 +2722,13 @@
       "aliases": [],
       "tags": [
         "graduates",
-        "international"
+        "international",
+        "browse-without-login"
       ],
-      "access": "unknown",
+      "access": "free",
       "review": {
         "date": "2026-12-16",
-        "scope": "Public page and topic checked. Application flow and account requirements untested."
+        "scope": "Public guidance or data overview readable without signing in. Accounts for other features untested."
       }
     }
   ],

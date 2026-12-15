@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T20:29:17+00:00",
+  "checked_at": "2026-12-15T20:32:44+00:00",
   "destinations": {
     "https://www.workable.com/": "ok",
     "https://jobs.workable.com/": "ok",
@@ -74,7 +74,7 @@
     "https://www.indeed.com/": "review",
     "https://www.welcometothejungle.com/en/jobs": "review",
     "https://www.usajobs.gov/": "ok",
-    "https://www.jobbank.gc.ca/home": "review",
+    "https://www.jobbank.gc.ca/home": "ok",
     "https://www.jobillico.com/en": "review",
     "https://www.charityvillage.com/": "review",
     "https://www.empleo.gob.mx/": "ok",
@@ -135,7 +135,7 @@
     "https://www.trademe.co.nz/a/jobs": "ok",
     "https://jobs.govt.nz/": "review",
     "https://himalayas.app/jobs": "review",
-    "https://www.workingnomads.com/jobs": "review",
+    "https://www.workingnomads.com/jobs": "ok",
     "https://www.remoterocketship.com/": "review",
     "https://remoteok.com/": "ok",
     "https://remotive.com/": "ok",
@@ -168,6 +168,16 @@
     "https://huntr.co/": "ok",
     "https://www.tealhq.com/": "review",
     "https://www.jobscan.co/": "review",
-    "https://jobright.ai/": "ok"
+    "https://jobright.ai/": "ok",
+    "https://arbetsformedlingen.se/platsbanken/": "ok",
+    "https://www.jobbnorge.no/": "redirect",
+    "https://www.careers.gov.sg/": "ok",
+    "https://www.brightermonday.co.ug/": "ok",
+    "https://www.fuzu.com/": "review",
+    "https://www.bls.gov/oes/": "review",
+    "https://ilostat.ilo.org/data/": "review",
+    "https://consumer.ftc.gov/articles/job-scams": "review",
+    "https://www.arbeitnow.com/visa-sponsorship-jobs": "ok",
+    "https://www.unicef.org/careers/internships": "ok"
   }
 }
