@@ -1,0 +1,77 @@
+[
+  {
+    "from": "workable",
+    "to": "jobs-by-workable",
+    "label": "Jobs portal"
+  },
+  {
+    "from": "gupy",
+    "to": "gupy-jobs",
+    "label": "Jobs portal"
+  },
+  {
+    "from": "greenhouse",
+    "to": "mygreenhouse",
+    "label": "Jobs portal"
+  },
+  {
+    "from": "smartrecruiters",
+    "to": "smartrecruiters-jobs",
+    "label": "Jobs portal"
+  },
+  {
+    "from": "linkedin-recruiter",
+    "to": "linkedin-jobs",
+    "label": "Jobs portal"
+  },
+  {
+    "from": "smartrecruiters",
+    "to": "smartrecruiters-for-sap-successfactors",
+    "label": "Related product"
+  },
+  {
+    "from": "gem-ats",
+    "to": "gem-sourcing",
+    "label": "Sourcing"
+  },
+  {
+    "from": "ashby",
+    "to": "openai-careers",
+    "label": "Employer example"
+  },
+  {
+    "from": "ashby",
+    "to": "openai-ashby",
+    "label": "Hosted example"
+  },
+  {
+    "from": "ashby",
+    "to": "ashby-docs",
+    "label": "Documentation"
+  },
+  {
+    "from": "greenhouse",
+    "to": "greenhouse-docs",
+    "label": "Documentation"
+  },
+  {
+    "from": "lever",
+    "to": "lever-docs",
+    "label": "Documentation"
+  },
+  {
+    "from": "adzuna",
+    "to": "adzuna-markets",
+    "label": "Markets"
+  },
+  {
+    "from": "naukri",
+    "to": "naukri-help",
+    "label": "Help"
+  },
+  {
+    "from": "trakstar-hire",
+    "to": "trakstar-history",
+    "label": "Name history"
+  }
+]

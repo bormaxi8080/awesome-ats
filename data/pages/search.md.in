@@ -1,0 +1,33 @@
+# Job search engines
+
+[Awesome ATS](../README.md) · [How to trace a posting](../guide.md#follow-a-vacancy-to-the-employer)
+
+## Multi-source search
+
+| Service | Where to start |
+| --- | --- |
+| {{adzuna}} | UK entry point. See [Adzuna’s market overview]({{adzuna-markets:url}}) for its international coverage. |
+| {{careerjet}} | {{careerjet:summary}} |
+| {{jooble}} | {{jooble:summary}} |
+| {{jora}} | {{jora:summary}} |
+
+## Employer career pages
+
+| Search service | Coverage and access |
+| --- | --- |
+| {{getwork}} | {{getwork:summary}} |
+| {{hiringcafe}} | {{hiringcafe:summary}} |
+| {{zeroghostjobs}} | Searches employer career pages and offers résumé-based matching and application drafts. Free and paid access. Review the privacy information before uploading a résumé. |
+
+ZeroGhostJobs was contributed in [PR 3]({{pr-3:url}}). Its advertised coverage and filtering accuracy have not been independently confirmed.
+## Global job boards and networks
+
+| Platform | Candidate use |
+| --- | --- |
+| {{indeed}} | {{indeed:summary}} |
+| {{linkedin-jobs}} | Search by location, role and employer. Separate from the [recruiter product](sourcing.md). |
+| {{welcome-to-the-jungle}} | {{welcome-to-the-jungle:summary}} |
+
+Some boards combine direct employer submissions with listings from other sites. Check the destination of the application button before sharing personal information.
+
+[Browse by country](regions.md) · [Public portals](public.md) · [ATS portals](career-pages.md) · [Remote work](remote.md) · [Specialist boards](specialties.md)

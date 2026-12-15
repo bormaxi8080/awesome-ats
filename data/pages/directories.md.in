@@ -1,0 +1,30 @@
+# Job board directories and dashboards
+
+[Awesome ATS](../README.md) · [Search actual vacancies](search.md) · [Specialist boards](specialties.md)
+
+Use these collections to discover sources. A directory entry can lead to another list, a job board or an employer. Evaluate the destination separately.
+
+## Browse by market or specialty
+
+| Directory | Best starting question |
+| --- | --- |
+| {{jobboard-finder}} | Which boards cover my industry and location? The directory offers paid promotion. |
+| {{jobrank}} | Which sites operate in a country or region? A ranking is a discovery aid, not a quality check. |
+| {{jobboardsearch}} | Is there a smaller, specialized community for this profession? |
+
+## Start.me collections
+
+| Curator and collection | Useful sections | Scope |
+| --- | --- | --- |
+| Dean Da Costa · [Job Search]({{dean-job-search:url}}) | Resume & Job Boards, Job Boards and Firms, Salary Data & Negotiations | Includes USAJOBS, Indeed and remote boards. Some older bookmarks need rechecking. |
+| Firman · {{freelancer-thingy}} | Websites for Freelancers, Community for Freelancers | Contract projects, remote employee roles and portfolio resources. |
+| Erin Mathew · {{tech-sourcing-essentials}} | Social Coding Communities, Tech Recruiting Certs and Training | Professional development for recruiters. |
+| OSINTech · {{osintech}} | Career resources, specialist media and nonprofit boards | A broader collection that also points to the dashboards above. |
+
+These four pages were reviewed in a browser on 15 December 2026. Individual bookmarks can change independently. Some Start.me pages require JavaScript and refuse automated requests.
+
+## GitHub lists
+
+- {{awesome-job-boards}} organizes niche boards.
+- {{awesome-remote-job}} covers remote work resources and aggregators.
+- {{remote-in-tech}} lists remote-friendly companies. Check each employer for current openings.

@@ -1,0 +1,66 @@
+{
+  "ATS": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "ATS portal": {
+    "group": "Job sources",
+    "audience": "Candidates"
+  },
+  "Public": {
+    "group": "Public portals",
+    "audience": "Candidates"
+  },
+  "Start.me": {
+    "group": "Guides & tools",
+    "audience": "Researchers"
+  },
+  "Aggregator": {
+    "group": "Job sources",
+    "audience": "Candidates"
+  },
+  "Specialist": {
+    "group": "Job sources",
+    "audience": "Candidates"
+  },
+  "Job board": {
+    "group": "Job sources",
+    "audience": "Candidates"
+  },
+  "Open source": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Remote": {
+    "group": "Job sources",
+    "audience": "Candidates"
+  },
+  "HR suite": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Agency ATS": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Sourcing": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Interview": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Freelance": {
+    "group": "Job sources",
+    "audience": "Candidates"
+  },
+  "Directory": {
+    "group": "Guides & tools",
+    "audience": "Researchers"
+  },
+  "Career tool": {
+    "group": "Guides & tools",
+    "audience": "Researchers"
+  }
+}

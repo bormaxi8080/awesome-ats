@@ -1,0 +1,77 @@
+# Applicant tracking systems
+
+[Awesome ATS](../README.md) · [Selection guide](../guide.md) · [Open source](open-source.md) · [Career pages](career-pages.md) · [Name changes](history.md)
+
+Choose a shortlist by hiring workflow. Several products serve more than one segment.
+
+## In-house hiring
+
+| Product | What to compare |
+| --- | --- |
+| {{ashby}} | Hiring pipelines, scheduling and reporting. See [employer-hosted listings](career-pages.md#one-employer-at-a-time). |
+| {{avature}} | {{avature:summary}} |
+| {{breezy-hr}} | {{breezy-hr:summary}} |
+| {{clearco}} | {{clearco:summary}} |
+| {{fountain}} | {{fountain:summary}} |
+| {{gem-ats}} | {{gem-ats:summary}} |
+| {{greenhouse}} | {{greenhouse:summary}} |
+| {{hireology}} | {{hireology:summary}} |
+| {{icims}} | {{icims:summary}} |
+| {{jazzhr}} | {{jazzhr:summary}} |
+| {{jobtoolz}} | {{jobtoolz:summary}} |
+| {{jobvite}} | {{jobvite:summary}} |
+| {{lever}} | {{lever:summary}} |
+| {{pinpoint}} | {{pinpoint:summary}} |
+| {{smartrecruiters}} | Enterprise hiring. See also {{smartrecruiters-for-sap-successfactors}}. |
+| {{teamtailor}} | {{teamtailor:summary}} |
+| {{tellent-recruitee}} | {{tellent-recruitee:summary}} |
+| {{trakstar-hire}} | {{trakstar-hire:summary}} |
+| {{vidcruiter}} | {{vidcruiter:summary}} |
+| {{workable}} | {{workable:summary}} |
+
+## Recruiting in a wider HR suite
+
+| Product | Hiring context |
+| --- | --- |
+| {{bamboohr-ats}} | {{bamboohr-ats:summary}} |
+| {{brassring}} | {{brassring:summary}} |
+| {{oracle-recruiting}} | Recruiting within Oracle Cloud HCM. Distinguish it from Taleo below. |
+| {{oracle-taleo}} | {{oracle-taleo:summary}} |
+| {{peopleforce}} | {{peopleforce:summary}} |
+| {{personio-recruiting}} | {{personio-recruiting:summary}} |
+| [SAP SuccessFactors]({{smartrecruiters-for-sap-successfactors:url}}) | Check the specific recruiting product in use. SAP also presents SmartRecruiters under this portfolio. |
+| {{workday}} | {{workday:summary}} |
+
+## Staffing agencies
+
+| Product | Workflow |
+| --- | --- |
+| {{bullhorn}} | {{bullhorn:summary}} |
+| {{cleverstaff}} | {{cleverstaff:summary}} |
+| {{jobadder}} | {{jobadder:summary}} |
+| {{manatal}} | {{manatal:summary}} |
+| {{recruit-crm}} | {{recruit-crm:summary}} |
+| {{recruiterflow}} | {{recruiterflow:summary}} |
+| {{zoho-recruit}} | {{zoho-recruit:summary}} |
+
+## Regional products
+
+| Product | Local context |
+| --- | --- |
+| {{gupy}} | Brazil · Portuguese · An HR suite with a separate [public vacancy portal]({{gupy-jobs:url}}). |
+| {{hrmos}} | Japan · Japanese · Recruitment management for graduate and mid-career hiring. |
+
+### Russian-language platforms
+
+These Russian-language entries are grouped by market context. Language alone cannot establish geographic restrictions. Check the applicable terms, data location and access requirements before use.
+
+| Product | Focus |
+| --- | --- |
+| {{e-staff}} | Recruiting automation, including cloud and on-premises options. |
+| {{friendwork}} | {{friendwork:summary}} |
+| {{huntflow}} | {{huntflow:summary}} |
+| {{potok-recruitment}} | {{potok-recruitment:summary}} |
+| {{sberpodbor}} | Recruiting CRM. Historical caution applies, see below. |
+| {{talantix}} | Recruiting CRM. Historical caution applies, see below. |
+
+**Review before use.** The [original list](../archive/README.md) flagged SberPodbor and Talantix as unsafe and marked E-Staff as outdated. It did not document the underlying incidents or dates. These warnings remain unresolved. Do not rely on a link check to decide whether to share personal data.
