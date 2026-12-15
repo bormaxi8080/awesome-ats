@@ -7,9 +7,21 @@ A curated global directory of applicant tracking systems, employer career pages,
 | I want to… | Start here |
 | --- | --- |
 | Choose software for a hiring team | [Applicant tracking systems](catalog/ats.md) · [Agency tools](catalog/ats.md#staffing-agencies) · [Local products](catalog/ats.md#regional-products) |
+| Run my own system | [Open-source ATS and HR software](catalog/open-source.md) |
 | Find and contact candidates | [Sourcing and recruiting CRM](catalog/sourcing.md) |
-| Find a vacancy | [Job search engines](catalog/search.md) |
+| Trace a listing to an employer | [Career pages and ATS job portals](catalog/career-pages.md) |
+| Search across many sources | [Job search engines and global boards](catalog/search.md) |
+| Work remotely or freelance | [Remote jobs and projects](catalog/remote.md) |
+| Find a niche board | [Startups, research, OSINT, media, nonprofits and international organizations](catalog/specialties.md) |
+| Discover other collections | [Directories, GitHub lists and Start.me dashboards](catalog/directories.md) |
+| Research an employer or organize applications | [Career research and tracking](catalog/research.md) |
 | Check an older product name | [Renamed and retired products](catalog/history.md) |
+
+## Three routes to try
+
+- **Find the original listing.** Compare the [OpenAI careers page](https://openai.com/careers/search/) with its [Ashby board](https://jobs.ashbyhq.com/openai). Match the requisition before counting a listing twice.
+- **Choose a hiring platform.** Start with a [workflow checklist](guide.md#choose-a-hiring-system), then compare [in-house tools](catalog/ats.md#in-house-hiring) with [self-hosted options](catalog/open-source.md).
+- **Explore investigative work.** Begin with [OSINT and media jobs](catalog/specialties.md#osint-journalism-and-human-rights), then look at [nonprofit employers](catalog/specialties.md#nonprofits-and-public-interest-technology).
 
 ## Reading the directory
 

@@ -12,3 +12,9 @@ A sourcer looks for potential candidates. A recruitment CRM tracks relationships
 | [Bullhorn](https://www.bullhorn.com/products/applicant-tracking-crm/) | Connect client accounts and candidate submissions for staffing teams. |
 
 For a comparison, ask how the product records data sources, communication preferences, retention periods and deletion requests.
+## Learning and adjacent tools
+
+- [Tech Sourcing Essentials by Erin Mathew](https://start.me/p/nRgAej/tech-sourcing-essentials) collects technical recruiting tutorials, communities and training.
+- [The Sourcing Content Creator’s Toolbox](https://start.me/p/4KYxN5/the-sourcing-content-creator-s-toolbox) is a separate Start.me collection for creators in the recruiting field.
+- [HireVue](https://www.hirevue.com/) covers interviews and assessment. Check how it fits an existing ATS workflow.
+- [Gem](https://www.gem.com/) combines sourcing and candidate relationship tools with an [ATS](ats.md#in-house-hiring).
