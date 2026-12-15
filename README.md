@@ -36,9 +36,21 @@ One provider can serve several audiences. The link text identifies which product
 
 ## Contribute
 
-[Propose a resource or fix a link](CONTRIBUTING.md) · [See links awaiting another check](catalog/history.md#links-needing-another-check)
+[Propose a resource or fix a link](CONTRIBUTING.md) · [See link review notes](catalog/history.md#link-review-notes)
 
 Include the destination, market, access requirements and date of your check. Please disclose any affiliation with a listed product.
+
+## Check published links
+
+The [standalone validator](tools/README.md) checks local files, headings, images and external links. Run it from the repository root with Python 3.10 or newer in a virtual environment.
+
+```sh
+python -m pip install -r tools/requirements.txt
+python tools/check_links.py --offline
+python tools/check_links.py
+```
+
+The network check includes historical links. Use `--active-only` for the current catalog or `--json` for a report with source locations. Review access restrictions manually before removing resources.
 
 ## Background
 

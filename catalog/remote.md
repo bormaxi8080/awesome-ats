@@ -12,11 +12,10 @@ Check the **permitted hiring location** separately from **where the work happens
 | [Himalayas](https://himalayas.app/jobs) | Look for roles compatible with a location and working hours. |
 | [Working Nomads](https://www.workingnomads.com/jobs) | Browse a curated feed by job category. |
 | [Remote Rocketship](https://www.remoterocketship.com/) | Discover openings sourced from employer sites. Check current access limits. |
+| [Remote OK](https://remoteok.com/) | Browse remote positions by technology and location. [Access notes](history.md#link-review-notes). |
 | [Remotive](https://remotive.com/) | Search remote roles by field and location. |
 | [FlexJobs](https://www.flexjobs.com/) | Search remote and flexible roles. Check subscription terms before paying. |
 | [Remote in Tech](https://github.com/remoteintech/remote-jobs) | Find employers to follow even when they have no openings today. |
-
-[Remote OK is awaiting a browser recheck](history.md#links-needing-another-check).
 
 ## Freelance and contract work
 
