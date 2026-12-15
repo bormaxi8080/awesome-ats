@@ -1,0 +1,86 @@
+# Find jobs by country and region
+
+[Awesome ATS](../README.md) · [Public employment portals](public.md) · [Global search engines](search.md) · [Specialist boards](specialties.md)
+
+[Americas](#americas) · [Europe](#europe) · [Caucasus and Central Asia](#caucasus-and-central-asia) · [Middle East and Africa](#middle-east-and-africa) · [South and East Asia](#south-and-east-asia) · [Oceania](#oceania)
+
+Choose the market where the employer can hire you. National site coverage and work eligibility are separate questions. Lists are selective. A regional service may default to your current location.
+
+## Americas
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| United States | [USAJOBS](https://www.usajobs.gov/) · [Getwork](https://www.getwork.com/) · [Indeed](https://www.indeed.com/) | Federal hiring, employer websites and general search. |
+| Canada | [Job Bank](https://www.jobbank.gc.ca/home) · [Jobillico](https://www.jobillico.com/en) · [CharityVillage](https://www.charityvillage.com/) | Public employment service, commercial listings and nonprofits. |
+| Mexico | [Portal del Empleo](https://www.empleo.gob.mx/) | National public portal in Spanish. |
+| Latin America | [Computrabajo](https://www.computrabajo.com/) · [Get on Board](https://www.getonbrd.com/) · [Workana](https://www.workana.com/) | Select a country, explore technology roles or browse freelance work. |
+| Argentina | [Bumeran](https://www.bumeran.com.ar/) | Local commercial board. |
+| Brazil | [Gupy](https://portal.gupy.io/vagas) · [Vagas](https://www.vagas.com.br/) | Portuguese-language portals. |
+| Chile | [Bolsa Nacional de Empleo](https://www.bne.cl/home) | Public vacancy exchange. |
+
+## Europe
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Cross-border | [EURES](https://eures.europa.eu/index_en) · [EURAXESS](https://euraxess.ec.europa.eu/jobs) | Employment mobility and research opportunities. |
+| United Kingdom | [Find a job](https://www.gov.uk/find-a-job) · [Adzuna](https://www.adzuna.co.uk/) | The government page points to a separate service for Northern Ireland. |
+| France | [France Travail](https://www.francetravail.fr/accueil/) | Public employment service. |
+| Spain | [InfoJobs](https://www.infojobs.net/) | General job board. |
+| Germany | [Bundesagentur für Arbeit](https://www.arbeitsagentur.de/jobsuche/) · [Stepstone](https://www.stepstone.de/) · [Arbeitnow](https://www.arbeitnow.com/) | Public and commercial boards, plus English-language listings. |
+| Switzerland | [jobs.ch](https://www.jobs.ch/en/) | Multilingual commercial search. |
+| Denmark | [Jobnet](https://jobnet.dk/) | Public employment portal. |
+| Finland | [Duunitori](https://duunitori.fi/) | Finnish-language job search. |
+| Norway | [FINN Jobb](https://www.finn.no/job/) | Jobs section of a general marketplace. |
+| Estonia | [CV.ee](https://www.cv.ee/en) | Local listings with English navigation. |
+| Poland | [Pracuj.pl](https://www.pracuj.pl/) | General job board. |
+| Czechia | [Jobs.cz](https://www.jobs.cz/) | General job board. |
+| Ukraine | [Work.ua](https://www.work.ua/) | Nationwide search. |
+| Russian-language technology market | [Хабр Карьера](https://career.habr.com/vacancies) | Technology roles. Check the location in each posting. |
+
+## Caucasus and Central Asia
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Armenia | [staff.am](https://staff.am/) | Jobs and employer profiles. |
+| Azerbaijan | [Boss.az](https://boss.az/) | Local job marketplace. |
+| Georgia | [HR.ge](https://www.hr.ge/) | Local vacancy search. [Previous candidate URL](history.md#links-needing-another-check). |
+| Kazakhstan | [Enbek](https://www.enbek.kz/ru) · [HeadHunter Kazakhstan](https://hh.kz/) | Public exchange and commercial board. Check the city selected on arrival. |
+| Uzbekistan | [HeadHunter Uzbekistan](https://hh.uz/) | Commercial job board. |
+
+## Middle East and Africa
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Middle East and North Africa | [Bayt](https://www.bayt.com/) | Search across countries. |
+| Gulf states | [GulfTalent](https://www.gulftalent.com/) · [Naukrigulf](https://www.naukrigulf.com/) | Regional search, including expatriate roles. |
+| Egypt | [Wuzzuf](https://wuzzuf.net/jobs/egypt) | Egypt-specific results. |
+| Morocco and francophone Africa | [ReKrute](https://www.rekrute.com/) | French-language listings. |
+| Nigeria and Ghana | [Jobberman Nigeria](https://www.jobberman.com/) · [Jobberman Ghana](https://www.jobberman.com.gh/) | Separate national editions. |
+| Kenya | [BrighterMonday](https://www.brightermonday.co.ke/) | Local job marketplace. |
+| South Africa | [Pnet](https://www.pnet.co.za/) | Local vacancies and employer search. |
+| Mauritius | [MyJob.mu](https://myjob.mu/) | Island employment market. |
+| African Union | [AU Careers](https://jobs.au.int/) | One institution’s openings across countries. |
+
+## South and East Asia
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| India | [National Career Service](https://ncs.gov.in/) · [Naukri](https://www.naukri.com/) | Public portal and private marketplace. See [Naukri search help](https://www.naukri.com/faq/job-seeker-search). |
+| Bangladesh | [Bdjobs](https://bdjobs.com/) | Domestic job board. |
+| Southeast Asia | [Jobstreet](https://www.jobstreet.com/) · [Glints](https://glints.com/) | Jobstreet links to Malaysia, Singapore, Indonesia and the Philippines. |
+| Singapore | [MyCareersFuture](https://www.mycareersfuture.gov.sg/) | National employment portal. Confirm account requirements. |
+| Thailand | [JobThai](https://www.jobthai.com/) · [Jobsdb](https://www.jobsdb.com/) | Local and regional job search. |
+| Mainland China | [BOSS直聘](https://www.zhipin.com/) | Chinese-language recruitment marketplace. |
+| Hong Kong | [Jobsdb](https://www.jobsdb.com/) | Choose the local edition. |
+| Taiwan | [104人力銀行](https://www.104.com.tw/) | Traditional Chinese job search. |
+| Japan | [ハローワーク](https://www.hellowork.mhlw.go.jp/) · [Daijob](https://www.daijob.com/en/) | Public service and bilingual recruiting. |
+| South Korea | [잡코리아](https://www.jobkorea.co.kr/) | Korean-language job portal. |
+
+## Oceania
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Australia | [Workforce Australia](https://www.workforceaustralia.gov.au/) · [SEEK Australia](https://www.seek.com.au/) | Public employment services and general listings. |
+| New Zealand | [SEEK New Zealand](https://www.seek.co.nz/) · [Trade Me Jobs](https://www.trademe.co.nz/a/jobs) · [Government Jobs](https://jobs.govt.nz/) | Commercial boards and government recruitment. |
+
+[Back to regions](#find-jobs-by-country-and-region) · [Discover more local boards](directories.md)

@@ -16,6 +16,8 @@ Check the **permitted hiring location** separately from **where the work happens
 | [FlexJobs](https://www.flexjobs.com/) | Search remote and flexible roles. Check subscription terms before paying. |
 | [Remote in Tech](https://github.com/remoteintech/remote-jobs) | Find employers to follow even when they have no openings today. |
 
+[Remote OK is awaiting a browser recheck](history.md#links-needing-another-check).
+
 ## Freelance and contract work
 
 - [Workana](https://www.workana.com/) — freelance marketplace with a focus on Latin America.

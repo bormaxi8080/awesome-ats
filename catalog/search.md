@@ -30,4 +30,4 @@ ZeroGhostJobs was contributed in [PR 3](https://github.com/bormaxi8080/awesome-a
 
 Some boards combine direct employer submissions with listings from other sites. Check the destination of the application button before sharing personal information.
 
-[ATS portals](career-pages.md) · [Remote work](remote.md) · [Specialist boards](specialties.md)
+[Browse by country](regions.md) · [Public portals](public.md) · [ATS portals](career-pages.md) · [Remote work](remote.md) · [Specialist boards](specialties.md)

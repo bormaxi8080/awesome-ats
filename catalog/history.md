@@ -23,3 +23,13 @@ Use this index when a job application or an old comparison mentions an unfamilia
 | Jira Work Management | [Atlassian’s licensing notice](https://www.atlassian.com/licensing/jira-work-management) says separate subscriptions are no longer sold. Its features are available in Jira, a general project management tool. |
 
 The archived prices and market-share illustration describe an earlier period. Follow the current vendor pages for purchasing decisions.
+
+## Links needing another check
+
+Reviewed on 15 December 2026. These observations describe particular requests and do not establish that a service is closed.
+
+| Candidate | Observation | Alternative |
+| --- | --- | --- |
+| Jobs.ge | The root and English paths on `jobs.ge` and `www.jobs.ge` returned HTTP 410 during this review. | [HR.ge](https://www.hr.ge/) |
+| Remote OK | Requests to `remoteok.com` repeatedly redirected to the same address. A browser may behave differently. | [Remote boards](remote.md) |
+| Original Spiceworks comparison | The old article in the [archive](../archive/README.md) now redirects to the site homepage. | [Current product directory](ats.md) |
