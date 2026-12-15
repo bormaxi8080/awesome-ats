@@ -1,0 +1,26 @@
+# Employer career pages and ATS job portals
+
+[Awesome ATS](../README.md) · [Hiring software](ats.md) · [Search engines](search.md)
+
+A vendor’s marketing page, a search portal and an employer’s own board serve different purposes. Use the candidate-facing link when looking for work.
+
+## Search across employers
+
+| Platform | Candidate entry point | What to expect |
+| --- | --- | --- |
+| {{workable}} | {{jobs-by-workable}} | Search vacancies from employers using Workable. |
+| {{gupy}} | [Portal de Vagas]({{gupy-jobs:url}}) | Portuguese-language vacancy search in Brazil. |
+| {{greenhouse}} | {{mygreenhouse}} | Search, apply and track applications. Some features use a candidate account. |
+| {{smartrecruiters}} | {{smartrecruiters-jobs}} | {{smartrecruiters-jobs:summary}} |
+
+## One employer at a time
+
+| Platform | How to recognize the board | Documentation |
+| --- | --- | --- |
+| Ashby | The [OpenAI careers site]({{openai-careers:url}}) links to job applications on [its Ashby board]({{openai-ashby:url}}). | [Ashby board links]({{ashby-docs:url}}) |
+| Greenhouse | Employers can host a board on a Greenhouse domain or integrate it into their own site. | [Greenhouse board URLs]({{greenhouse-docs:url}}) |
+| Lever | A company can link to a hosted site, embed listings or build a custom careers experience. | [Lever career site options]({{lever-docs:url}}) |
+
+**Example.** If two boards advertise a similar position, follow the employer’s careers link, then compare the requisition number, location and description. Save the employer’s board for future searches. A single vacancy URL can expire even when the board is still active.
+
+[More checks before applying](../guide.md#follow-a-vacancy-to-the-employer)

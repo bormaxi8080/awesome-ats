@@ -1,0 +1,35 @@
+# Renamed and retired products
+
+[Awesome ATS](../README.md) · [Current hiring products](ats.md) · [Original entries](../archive/README.md)
+
+Use this index when a job application or an old comparison mentions an unfamiliar brand. A name change and an end-of-service notice have different consequences.
+
+## Former names and related products
+
+| Earlier listing | Where to look now |
+| --- | --- |
+| ClearCompany | {{clearco}} is the name on the current product site. |
+| IBM Kenexa BrassRing | {{brassring}} is the current product entry. |
+| RecruiterBox and TrakStar | {{trakstar-hire}} covers both earlier entries. See the [name history]({{trakstar-history:url}}). |
+| Recruitee | {{tellent-recruitee}} is the current brand. |
+| SAP SuccessFactors and SmartRecruiters | [SAP’s recruiting page]({{smartrecruiters-for-sap-successfactors:url}}) describes their relationship. Keep the product names distinct when identifying an existing implementation. |
+| Potok on TalentTech | {{potok-recruitment}} is the direct product page. |
+
+## Sales and service changes
+
+| Product | Evidence |
+| --- | --- |
+| Freshteam | [Freshworks sunset notice]({{freshteam-sunset:url}}) lists 7 June 2026 as the end of renewals. Access and export windows depend on the subscription end date. |
+| Jira Work Management | [Atlassian’s licensing notice]({{jira-licensing:url}}) says separate subscriptions are no longer sold. Its features are available in Jira, a general project management tool. |
+
+The archived prices and market-share illustration describe an earlier period. Follow the current vendor pages for purchasing decisions.
+
+## Link review notes
+
+Reviewed on 15 December 2026. These observations describe particular requests and do not establish that a service is closed.
+
+| Candidate | Observation | Alternative |
+| --- | --- | --- |
+| Jobs.ge | An initial automated request returned 410. The [Georgian homepage]({{jobs-ge:url}}) opened in DuckDuckGo and returned 200 on a follow-up check. | {{hr-ge}} |
+| Remote OK | An initial request looped. {{remote-ok}} opened in DuckDuckGo and returned 200 on a follow-up check. | [Remote boards](remote.md) |
+| Original Spiceworks comparison | The old article in the [archive](../archive/README.md) now redirects to the site homepage. | [Current product directory](ats.md) |

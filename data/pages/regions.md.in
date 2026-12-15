@@ -1,0 +1,86 @@
+# Find jobs by country and region
+
+[Awesome ATS](../README.md) · [Public employment portals](public.md) · [Global search engines](search.md) · [Specialist boards](specialties.md)
+
+[Americas](#americas) · [Europe](#europe) · [Caucasus and Central Asia](#caucasus-and-central-asia) · [Middle East and Africa](#middle-east-and-africa) · [South and East Asia](#south-and-east-asia) · [Oceania](#oceania)
+
+Choose the market where the employer can hire you. National site coverage and work eligibility are separate questions. Lists are selective. A regional service may default to your current location.
+
+## Americas
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| United States | {{usajobs}} · {{getwork}} · {{indeed}} | Federal hiring, employer websites and general search. |
+| Canada | {{job-bank}} · {{jobillico}} · {{charityvillage}} | Public employment service, commercial listings and nonprofits. |
+| Mexico | {{portal-del-empleo}} | {{portal-del-empleo:summary}} |
+| Latin America | {{computrabajo}} · {{get-on-board}} · {{workana}} | Select a country, explore technology roles or browse freelance work. |
+| Argentina | {{bumeran}} | {{bumeran:summary}} |
+| Brazil | [Gupy]({{gupy-jobs:url}}) · {{vagas}} | Portuguese-language portals. |
+| Chile | {{bolsa-nacional-de-empleo}} | {{bolsa-nacional-de-empleo:summary}} |
+
+## Europe
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Cross-border | {{eures}} · {{euraxess}} | Employment mobility and research opportunities. |
+| United Kingdom | {{find-a-job}} · {{adzuna}} | The government page points to a separate service for Northern Ireland. |
+| France | {{france-travail}} | {{france-travail:summary}} |
+| Spain | {{infojobs}} | {{infojobs:summary}} |
+| Germany | {{bundesagentur-fur-arbeit}} · {{stepstone}} · {{arbeitnow}} | Public and commercial boards, plus English-language listings. |
+| Switzerland | {{jobs-ch}} | {{jobs-ch:summary}} |
+| Denmark | {{jobnet}} | {{jobnet:summary}} |
+| Finland | {{duunitori}} | {{duunitori:summary}} |
+| Norway | {{finn-jobb}} | {{finn-jobb:summary}} |
+| Estonia | {{cv-ee}} | {{cv-ee:summary}} |
+| Poland | {{pracuj-pl}} | {{pracuj-pl:summary}} |
+| Czechia | {{jobs-cz}} | {{jobs-cz:summary}} |
+| Ukraine | {{work-ua}} | {{work-ua:summary}} |
+| Russian-language technology market | {{habr-career}} | {{habr-career:summary}} |
+
+## Caucasus and Central Asia
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Armenia | {{staff-am}} | {{staff-am:summary}} |
+| Azerbaijan | {{boss-az}} | {{boss-az:summary}} |
+| Georgia | {{hr-ge}} · {{jobs-ge}} | Local vacancy search. [Access notes](history.md#link-review-notes). |
+| Kazakhstan | {{enbek}} · {{headhunter-kazakhstan}} | Public exchange and commercial board. Check the city selected on arrival. |
+| Uzbekistan | {{headhunter-uzbekistan}} | {{headhunter-uzbekistan:summary}} |
+
+## Middle East and Africa
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Middle East and North Africa | {{bayt}} | Search across countries. |
+| Gulf states | {{gulftalent}} · {{naukrigulf}} | Regional search, including expatriate roles. |
+| Egypt | {{wuzzuf}} | {{wuzzuf:summary}} |
+| Morocco and francophone Africa | {{rekrute}} | {{rekrute:summary}} |
+| Nigeria and Ghana | {{jobberman-nigeria}} · {{jobberman-ghana}} | Separate national editions. |
+| Kenya | {{brightermonday}} | {{brightermonday:summary}} |
+| South Africa | {{pnet}} | {{pnet:summary}} |
+| Mauritius | {{myjob-mu}} | {{myjob-mu:summary}} |
+| African Union | {{au-careers}} | One institution’s openings across countries. |
+
+## South and East Asia
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| India | {{national-career-service}} · {{naukri}} | Public portal and private marketplace. See [Naukri search help]({{naukri-help:url}}). |
+| Bangladesh | {{bdjobs}} | {{bdjobs:summary}} |
+| Southeast Asia | {{jobstreet}} · {{glints}} | Jobstreet links to Malaysia, Singapore, Indonesia and the Philippines. |
+| Singapore | {{mycareersfuture}} | {{mycareersfuture:summary}} |
+| Thailand | {{jobthai}} · {{jobsdb}} | Local and regional job search. |
+| Mainland China | {{boss-zhipin}} | {{boss-zhipin:summary}} |
+| Hong Kong | {{jobsdb}} | Choose the local edition. |
+| Taiwan | {{104-taiwan}} | {{104-taiwan:summary}} |
+| Japan | [ハローワーク]({{hello-work:url}}) · {{daijob}} | Public service and bilingual recruiting. |
+| South Korea | [잡코리아]({{jobkorea:url}}) | Korean-language job portal. |
+
+## Oceania
+
+| Market | Sources | Distinction |
+| --- | --- | --- |
+| Australia | {{workforce-australia}} · {{seek-australia}} | Public employment services and general listings. |
+| New Zealand | {{seek-new-zealand}} · {{trade-me-jobs}} · [Government Jobs]({{nz-government-jobs:url}}) | Commercial boards and government recruitment. |
+
+[Back to regions](#find-jobs-by-country-and-region) · [Discover more local boards](directories.md)

@@ -1,0 +1,20 @@
+# Sourcing and recruiting CRM
+
+[Awesome ATS](../README.md) · [Staffing agencies](ats.md#staffing-agencies)
+
+A sourcer looks for potential candidates. A recruitment CRM tracks relationships and conversations, including those that begin before an application. Several ATS products include these features.
+
+| Resource | Primary use |
+| --- | --- |
+| {{amazinghiring}} | {{amazinghiring:summary}} |
+| {{linkedin-recruiter}} | Search professional profiles and manage outreach. Candidates can go directly to {{linkedin-jobs}}. |
+| {{lever}} | Maintain prospect relationships alongside applicant pipelines. |
+| {{bullhorn}} | Connect client accounts and candidate submissions for staffing teams. |
+
+For a comparison, ask how the product records data sources, communication preferences, retention periods and deletion requests.
+## Learning and adjacent tools
+
+- [Tech Sourcing Essentials by Erin Mathew]({{tech-sourcing-essentials:url}}) collects technical recruiting tutorials, communities and training.
+- [The Sourcing Content Creator’s Toolbox]({{sourcing-creator-s-toolbox:url}}) is a separate Start.me collection for creators in the recruiting field.
+- {{hirevue}} covers interviews and assessment. Check how it fits an existing ATS workflow.
+- [Gem]({{gem-sourcing:url}}) combines sourcing and candidate relationship tools with an [ATS](ats.md#in-house-hiring).

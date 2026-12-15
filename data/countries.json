@@ -1,0 +1,336 @@
+{
+  "BR": {
+    "name": "Brazil",
+    "region": "Americas",
+    "aliases": [
+      "Бразилия",
+      "Brasil"
+    ]
+  },
+  "JP": {
+    "name": "Japan",
+    "region": "South and East Asia",
+    "aliases": [
+      "Япония"
+    ]
+  },
+  "GB": {
+    "name": "United Kingdom",
+    "region": "Europe",
+    "aliases": [
+      "Великобритания",
+      "UK"
+    ]
+  },
+  "US": {
+    "name": "United States",
+    "region": "Americas",
+    "aliases": [
+      "США",
+      "USA"
+    ]
+  },
+  "CA": {
+    "name": "Canada",
+    "region": "Americas",
+    "aliases": [
+      "Канада"
+    ]
+  },
+  "MX": {
+    "name": "Mexico",
+    "region": "Americas",
+    "aliases": [
+      "Мексика"
+    ]
+  },
+  "latam": {
+    "name": "Latin America",
+    "region": "Americas",
+    "aliases": [
+      "Латинская Америка"
+    ]
+  },
+  "AR": {
+    "name": "Argentina",
+    "region": "Americas",
+    "aliases": [
+      "Аргентина"
+    ]
+  },
+  "CL": {
+    "name": "Chile",
+    "region": "Americas",
+    "aliases": [
+      "Чили"
+    ]
+  },
+  "europe": {
+    "name": "Europe",
+    "region": "Europe",
+    "aliases": [
+      "Европа"
+    ]
+  },
+  "FR": {
+    "name": "France",
+    "region": "Europe",
+    "aliases": [
+      "Франция"
+    ]
+  },
+  "ES": {
+    "name": "Spain",
+    "region": "Europe",
+    "aliases": [
+      "Испания"
+    ]
+  },
+  "DE": {
+    "name": "Germany",
+    "region": "Europe",
+    "aliases": [
+      "Германия",
+      "Deutschland"
+    ]
+  },
+  "CH": {
+    "name": "Switzerland",
+    "region": "Europe",
+    "aliases": [
+      "Швейцария"
+    ]
+  },
+  "DK": {
+    "name": "Denmark",
+    "region": "Europe",
+    "aliases": [
+      "Дания"
+    ]
+  },
+  "FI": {
+    "name": "Finland",
+    "region": "Europe",
+    "aliases": [
+      "Финляндия"
+    ]
+  },
+  "NO": {
+    "name": "Norway",
+    "region": "Europe",
+    "aliases": [
+      "Норвегия"
+    ]
+  },
+  "EE": {
+    "name": "Estonia",
+    "region": "Europe",
+    "aliases": [
+      "Эстония"
+    ]
+  },
+  "PL": {
+    "name": "Poland",
+    "region": "Europe",
+    "aliases": [
+      "Польша"
+    ]
+  },
+  "CZ": {
+    "name": "Czechia",
+    "region": "Europe",
+    "aliases": [
+      "Чехия"
+    ]
+  },
+  "UA": {
+    "name": "Ukraine",
+    "region": "Europe",
+    "aliases": [
+      "Украина"
+    ]
+  },
+  "AM": {
+    "name": "Armenia",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Армения"
+    ]
+  },
+  "AZ": {
+    "name": "Azerbaijan",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Азербайджан"
+    ]
+  },
+  "GE": {
+    "name": "Georgia",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Грузия"
+    ]
+  },
+  "KZ": {
+    "name": "Kazakhstan",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Казахстан",
+      "Қазақстан"
+    ]
+  },
+  "UZ": {
+    "name": "Uzbekistan",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Узбекистан"
+    ]
+  },
+  "mena": {
+    "name": "MENA",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Ближний Восток"
+    ]
+  },
+  "gulf": {
+    "name": "Gulf states",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Персидский залив"
+    ]
+  },
+  "EG": {
+    "name": "Egypt",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Египет"
+    ]
+  },
+  "maghreb": {
+    "name": "North Africa",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Северная Африка"
+    ]
+  },
+  "NG": {
+    "name": "Nigeria",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Нигерия"
+    ]
+  },
+  "GH": {
+    "name": "Ghana",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Гана"
+    ]
+  },
+  "KE": {
+    "name": "Kenya",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Кения"
+    ]
+  },
+  "ZA": {
+    "name": "South Africa",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "ЮАР"
+    ]
+  },
+  "MU": {
+    "name": "Mauritius",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Маврикий"
+    ]
+  },
+  "africa": {
+    "name": "Africa",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Африка"
+    ]
+  },
+  "IN": {
+    "name": "India",
+    "region": "South and East Asia",
+    "aliases": [
+      "Индия"
+    ]
+  },
+  "BD": {
+    "name": "Bangladesh",
+    "region": "South and East Asia",
+    "aliases": [
+      "Бангладеш"
+    ]
+  },
+  "sea": {
+    "name": "Southeast Asia",
+    "region": "South and East Asia",
+    "aliases": [
+      "Юго-Восточная Азия"
+    ]
+  },
+  "SG": {
+    "name": "Singapore",
+    "region": "South and East Asia",
+    "aliases": [
+      "Сингапур"
+    ]
+  },
+  "TH": {
+    "name": "Thailand",
+    "region": "South and East Asia",
+    "aliases": [
+      "Таиланд"
+    ]
+  },
+  "HK": {
+    "name": "Hong Kong",
+    "region": "South and East Asia",
+    "aliases": [
+      "Гонконг"
+    ]
+  },
+  "CN": {
+    "name": "China",
+    "region": "South and East Asia",
+    "aliases": [
+      "Китай"
+    ]
+  },
+  "TW": {
+    "name": "Taiwan",
+    "region": "South and East Asia",
+    "aliases": [
+      "Тайвань"
+    ]
+  },
+  "KR": {
+    "name": "South Korea",
+    "region": "South and East Asia",
+    "aliases": [
+      "Южная Корея"
+    ]
+  },
+  "AU": {
+    "name": "Australia",
+    "region": "Oceania",
+    "aliases": [
+      "Австралия"
+    ]
+  },
+  "NZ": {
+    "name": "New Zealand",
+    "region": "Oceania",
+    "aliases": [
+      "Новая Зеландия"
+    ]
+  }
+}

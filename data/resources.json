@@ -1,0 +1,2529 @@
+{
+  "version": 1,
+  "updated": "2026-12-16",
+  "resources": [
+    {
+      "id": "workable",
+      "name": "Workable",
+      "url": "https://www.workable.com/",
+      "summary": "Recruiting, job distribution and HR workflows.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "jobs-by-workable",
+      "name": "Jobs by Workable",
+      "url": "https://jobs.workable.com/",
+      "summary": "Search openings across employers that use Workable.",
+      "type": "ATS portal",
+      "section": "career-pages",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "enbek",
+      "name": "Enbek",
+      "url": "https://www.enbek.kz/ru",
+      "summary": "Kazakhstan’s public employment exchange. The link opens the Russian-language edition.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Енбек",
+        "Еңбек"
+      ],
+      "tags": [
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "osintech",
+      "name": "OSINTech Dashboard",
+      "url": "https://start.me/p/nRz81L/osintech-dashboard",
+      "summary": "OSINTech’s collection of research, nonprofit and media resources.",
+      "type": "Start.me",
+      "section": "directories",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "osint-media"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hiringcafe",
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/",
+      "summary": "Search company openings and filter by work setting, application process and location.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "osint-jobs",
+      "name": "OSINT Jobs",
+      "url": "https://www.osint-jobs.com/",
+      "summary": "Open-source intelligence roles and career resources.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [
+        "ОСИНТ"
+      ],
+      "tags": [
+        "osint-media"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "headhunter-kazakhstan",
+      "name": "HeadHunter Kazakhstan",
+      "url": "https://hh.kz/",
+      "summary": "Commercial job search. Check the city selected on arrival.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [],
+      "aliases": [
+        "Хедхантер Казахстан"
+      ],
+      "tags": [
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "dean-job-search",
+      "name": "Job Search · Dean Da Costa",
+      "url": "https://start.me/p/w96m85/job-search",
+      "summary": "Job boards, interview preparation, company research and salary resources on Start.me.",
+      "type": "Start.me",
+      "section": "directories",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "eures",
+      "name": "EURES",
+      "url": "https://eures.europa.eu/index_en",
+      "summary": "European employment network for cross-border job searches.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "europe"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "international"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ashby",
+      "name": "Ashby",
+      "url": "https://www.ashbyhq.com/",
+      "summary": "Manage hiring pipelines, interview schedules and reporting.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "frappe-hr",
+      "name": "Frappe HR",
+      "url": "https://github.com/frappe/hrms",
+      "summary": "Recruitment and onboarding within the Frappe HR and payroll suite.",
+      "type": "Open source",
+      "section": "open-source",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "we-work-remotely",
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/",
+      "summary": "Browse remote openings by role and check the stated region.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "avature",
+      "name": "Avature",
+      "url": "https://www.avature.net/",
+      "summary": "Configurable recruiting workflows and talent relationship management.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "breezy-hr",
+      "name": "Breezy HR",
+      "url": "https://breezy.hr/",
+      "summary": "Visual candidate pipelines and collaboration in smaller teams.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "clearco",
+      "name": "ClearCo",
+      "url": "https://www.clearcompany.com/",
+      "summary": "Applicant tracking within a broader talent management suite. Previously listed as ClearCompany.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [
+        "ClearCompany"
+      ],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "fountain",
+      "name": "Fountain",
+      "url": "https://www.fountain.com/",
+      "summary": "Frontline hiring and onboarding at scale.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "gem-ats",
+      "name": "Gem ATS",
+      "url": "https://www.gem.com/product/ats",
+      "summary": "Manage recruiting stages alongside CRM and sourcing tools.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "greenhouse",
+      "name": "Greenhouse",
+      "url": "https://www.greenhouse.com/",
+      "summary": "Structured interviews, scorecards and hiring team workflows.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hireology",
+      "name": "Hireology",
+      "url": "https://www.hireology.com/",
+      "summary": "Coordinate recruiting across multiple locations.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "icims",
+      "name": "iCIMS",
+      "url": "https://www.icims.com/",
+      "summary": "Enterprise recruiting, career sites and candidate engagement.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jazzhr",
+      "name": "JazzHR",
+      "url": "https://www.jazzhr.com/",
+      "summary": "Hiring workflows for small and midsize employers.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobtoolz",
+      "name": "Jobtoolz",
+      "url": "https://jobtoolz.com/",
+      "summary": "Employer branding, career sites and application management.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobvite",
+      "name": "Jobvite",
+      "url": "https://www.jobvite.com/",
+      "summary": "Enterprise recruiting and candidate engagement within the Evolve suite.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "lever",
+      "name": "Lever",
+      "url": "https://www.lever.co/",
+      "summary": "Applicant tracking and relationship management, also known as LeverTRM.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [
+        "LeverTRM"
+      ],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "pinpoint",
+      "name": "Pinpoint",
+      "url": "https://www.pinpointhq.com/",
+      "summary": "Recruiting operations and multi-team hiring.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "smartrecruiters",
+      "name": "SmartRecruiters",
+      "url": "https://www.smartrecruiters.com/",
+      "summary": "Enterprise hiring. See also SmartRecruiters for SAP SuccessFactors.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "smartrecruiters-for-sap-successfactors",
+      "name": "SmartRecruiters for SAP SuccessFactors",
+      "url": "https://www.sap.com/products/hcm/recruiting-software.html",
+      "summary": "Recruiting within the SAP HR portfolio.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "teamtailor",
+      "name": "Teamtailor",
+      "url": "https://www.teamtailor.com/en/",
+      "summary": "Career sites, employer branding and applicant tracking.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "tellent-recruitee",
+      "name": "Tellent Recruitee",
+      "url": "https://recruitee.com/",
+      "summary": "Collaborative hiring and configurable pipelines.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [
+        "Recruitee"
+      ],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "trakstar-hire",
+      "name": "Trakstar Hire",
+      "url": "https://hire.trakstar.com/",
+      "summary": "Candidate tracking and interview feedback. Formerly Recruiterbox.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [
+        "RecruiterBox",
+        "TrakStar"
+      ],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "vidcruiter",
+      "name": "VidCruiter",
+      "url": "https://vidcruiter.com/",
+      "summary": "Structured interviewing and high-volume hiring workflows.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "bamboohr-ats",
+      "name": "BambooHR ATS",
+      "url": "https://www.bamboohr.com/platform/applicant-tracking-system/",
+      "summary": "Move candidates from hiring to onboarding in an HR system.",
+      "type": "HR suite",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "brassring",
+      "name": "BrassRing",
+      "url": "https://brassring.com/",
+      "summary": "Enterprise recruiting, historically listed as IBM Kenexa BrassRing.",
+      "type": "HR suite",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [
+        "IBM Kenexa BrassRing"
+      ],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "oracle-recruiting",
+      "name": "Oracle Recruiting",
+      "url": "https://www.oracle.com/human-capital-management/recruiting/",
+      "summary": "Recruiting within Oracle Cloud HCM. Oracle Taleo is listed separately.",
+      "type": "HR suite",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "oracle-taleo",
+      "name": "Oracle Taleo",
+      "url": "https://www.oracle.com/human-capital-management/taleo/",
+      "summary": "Identify an existing Taleo deployment when comparing Oracle products.",
+      "type": "HR suite",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "peopleforce",
+      "name": "PeopleForce",
+      "url": "https://peopleforce.io/",
+      "summary": "Candidate tracking alongside core HR and onboarding.",
+      "type": "HR suite",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "personio-recruiting",
+      "name": "Personio Recruiting",
+      "url": "https://www.personio.com/product/recruiting/",
+      "summary": "Hiring and applicant management within the Personio HR suite.",
+      "type": "HR suite",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "workday",
+      "name": "Workday",
+      "url": "https://www.workday.com/en-us/products/talent-management/talent-acquisition.html",
+      "summary": "Talent acquisition in an enterprise HCM environment.",
+      "type": "HR suite",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "bullhorn",
+      "name": "Bullhorn",
+      "url": "https://www.bullhorn.com/products/applicant-tracking-crm/",
+      "summary": "Manage client relationships, submissions and placements.",
+      "type": "Agency ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "cleverstaff",
+      "name": "CleverStaff",
+      "url": "https://cleverstaff.net/",
+      "summary": "Combine candidate databases and recruitment CRM.",
+      "type": "Agency ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobadder",
+      "name": "JobAdder",
+      "url": "https://jobadder.com/",
+      "summary": "Manage agency assignments and hiring pipelines.",
+      "type": "Agency ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "manatal",
+      "name": "Manatal",
+      "url": "https://www.manatal.com/",
+      "summary": "Manage hiring pipelines for clients or internal teams.",
+      "type": "Agency ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "recruit-crm",
+      "name": "Recruit CRM",
+      "url": "https://recruitcrm.io/",
+      "summary": "Link candidates with contacts, client companies and deals.",
+      "type": "Agency ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "recruiterflow",
+      "name": "Recruiterflow",
+      "url": "https://recruiterflow.com/",
+      "summary": "Run executive search, candidate outreach and submissions.",
+      "type": "Agency ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "zoho-recruit",
+      "name": "Zoho Recruit",
+      "url": "https://www.zoho.com/recruit/",
+      "summary": "Compare the editions for agencies and corporate HR.",
+      "type": "Agency ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "gupy",
+      "name": "Gupy",
+      "url": "https://www.gupy.io/",
+      "summary": "An HR suite with a separate public vacancy portal.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [
+        "BR"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "gupy-jobs",
+      "name": "Gupy · Portal de Vagas",
+      "url": "https://portal.gupy.io/vagas",
+      "summary": "Find open roles on employer boards in Brazil. The portal is in Portuguese.",
+      "type": "ATS portal",
+      "section": "ats",
+      "markets": [
+        "BR"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hrmos",
+      "name": "HRMOS 採用",
+      "url": "https://hrmos.co/ats/",
+      "summary": "Recruitment management for graduate and mid-career hiring.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [
+        "JP"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "e-staff",
+      "name": "E-Staff",
+      "url": "https://e-staff.ru/",
+      "summary": "Cloud and on-premises recruiting software. The original directory flagged this entry as outdated. Its status needs review.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "friendwork",
+      "name": "FriendWork",
+      "url": "https://friend.work/",
+      "summary": "Manage candidates, vacancies and recruiting clients.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "huntflow",
+      "name": "Huntflow",
+      "url": "https://huntflow.ru/",
+      "summary": "Candidate database and applicant tracking.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "potok-recruitment",
+      "name": "Potok Recruitment",
+      "url": "https://potok.io/recruitment/",
+      "summary": "Recruiting and hiring workflow automation.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Potok on TalentTech"
+      ],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "sberpodbor",
+      "name": "SberPodbor",
+      "url": "https://sberpodbor.ru/",
+      "summary": "Recruiting CRM. An earlier safety warning is unresolved and lacks supporting details. Review before sharing personal data.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "talantix",
+      "name": "Talantix",
+      "url": "https://talantix.ru/",
+      "summary": "Recruiting CRM. An earlier safety warning is unresolved and lacks supporting details. Review before sharing personal data.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "the-talent-app",
+      "name": "The Talent App",
+      "url": "https://github.com/vikashsparxit/the-talent-app",
+      "summary": "Open-source ATS for small teams and agencies. Submitted by its founder in issue 2.",
+      "type": "Open source",
+      "section": "open-source",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown",
+      "source": "issue-2"
+    },
+    {
+      "id": "horilla-hr",
+      "name": "Horilla HR",
+      "url": "https://github.com/horilla/horilla-hr",
+      "summary": "Open-source HR platform with a recruitment module.",
+      "type": "Open source",
+      "section": "open-source",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "amazinghiring",
+      "name": "AmazingHiring",
+      "url": "https://amazinghiring.com/",
+      "summary": "Find technical talent across professional sources.",
+      "type": "Sourcing",
+      "section": "sourcing",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "linkedin-recruiter",
+      "name": "LinkedIn Recruiter",
+      "url": "https://business.linkedin.com/hire/recruiter",
+      "summary": "Search professional profiles and manage outreach.",
+      "type": "Sourcing",
+      "section": "sourcing",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "linkedin-jobs",
+      "name": "LinkedIn Jobs",
+      "url": "https://www.linkedin.com/jobs/",
+      "summary": "Look up jobs by location, role or employer.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "tech-sourcing-essentials",
+      "name": "Tech Sourcing Essentials",
+      "url": "https://start.me/p/nRgAej/tech-sourcing-essentials",
+      "summary": "Curated technical recruiting tutorials and community resources by Erin Mathew.",
+      "type": "Start.me",
+      "section": "sourcing",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "sourcing-creator-s-toolbox",
+      "name": "Sourcing Creator’s Toolbox",
+      "url": "https://start.me/p/4KYxN5/the-sourcing-content-creator-s-toolbox",
+      "summary": "Erin Mathew’s collection of resources for recruiting content creators.",
+      "type": "Start.me",
+      "section": "sourcing",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "hirevue",
+      "name": "HireVue",
+      "url": "https://www.hirevue.com/",
+      "summary": "Interviews and candidate assessment.",
+      "type": "Interview",
+      "section": "sourcing",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "mygreenhouse",
+      "name": "MyGreenhouse",
+      "url": "https://www.greenhouse.com/for-job-seekers",
+      "summary": "Find roles and track applications across the Greenhouse ecosystem.",
+      "type": "ATS portal",
+      "section": "career-pages",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "smartrecruiters-jobs",
+      "name": "SmartRecruiters Jobs",
+      "url": "https://jobs.smartrecruiters.com/",
+      "summary": "Candidate-facing job search. The interface requires JavaScript.",
+      "type": "ATS portal",
+      "section": "career-pages",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "ats-portals"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "adzuna",
+      "name": "Adzuna",
+      "url": "https://www.adzuna.co.uk/",
+      "summary": "Multi-source job search. The British site is one regional edition.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "GB"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "careerjet",
+      "name": "Careerjet",
+      "url": "https://www.careerjet.com/",
+      "summary": "Search by role and location, then follow the source listing.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jooble",
+      "name": "Jooble",
+      "url": "https://jooble.org/",
+      "summary": "Compare postings across sources in the selected country.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jora",
+      "name": "Jora",
+      "url": "https://www.jora.com/",
+      "summary": "Choose a local search site before entering the job title.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "getwork",
+      "name": "Getwork",
+      "url": "https://www.getwork.com/",
+      "summary": "US job search with links to company career sites.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "US"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "zeroghostjobs",
+      "name": "ZeroGhostJobs",
+      "url": "https://zeroghostjobs.com/",
+      "summary": "Find employer postings and draft applications. Review privacy terms before sharing a résumé. Coverage claims from PR 3 remain unverified.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "freemium",
+      "source": "pr-3"
+    },
+    {
+      "id": "indeed",
+      "name": "Indeed",
+      "url": "https://www.indeed.com/",
+      "summary": "General job search with both platform and employer application routes.",
+      "type": "Job board",
+      "section": "search",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "welcome-to-the-jungle",
+      "name": "Welcome to the Jungle",
+      "url": "https://www.welcometothejungle.com/en/jobs",
+      "summary": "Explore vacancies together with company profiles.",
+      "type": "Job board",
+      "section": "search",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "usajobs",
+      "name": "USAJOBS",
+      "url": "https://www.usajobs.gov/",
+      "summary": "Federal employment in the United States. Check eligibility for each vacancy.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "US"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "public-sector"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "job-bank",
+      "name": "Job Bank",
+      "url": "https://www.jobbank.gc.ca/home",
+      "summary": "Canada’s public job bank for job seekers and employers.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "CA"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobillico",
+      "name": "Jobillico",
+      "url": "https://www.jobillico.com/en",
+      "summary": "Look for jobs with Canadian employers.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CA"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "charityvillage",
+      "name": "CharityVillage",
+      "url": "https://www.charityvillage.com/",
+      "summary": "Canadian nonprofit jobs and career resources.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CA"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "portal-del-empleo",
+      "name": "Portal del Empleo",
+      "url": "https://www.empleo.gob.mx/",
+      "summary": "National public portal in Spanish.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "MX"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "computrabajo",
+      "name": "Computrabajo",
+      "url": "https://www.computrabajo.com/",
+      "summary": "Find openings by country in Latin America.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "latam"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "get-on-board",
+      "name": "Get on Board",
+      "url": "https://www.getonbrd.com/",
+      "summary": "Explore technology roles in Latin America.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "latam"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "workana",
+      "name": "Workana",
+      "url": "https://www.workana.com/",
+      "summary": "Freelance marketplace with a focus on Latin America.",
+      "type": "Freelance",
+      "section": "regions",
+      "markets": [
+        "latam"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "bumeran",
+      "name": "Bumeran",
+      "url": "https://www.bumeran.com.ar/",
+      "summary": "Local commercial board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AR"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "vagas",
+      "name": "Vagas",
+      "url": "https://www.vagas.com.br/",
+      "summary": "Search job listings in Brazil.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BR"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "bolsa-nacional-de-empleo",
+      "name": "Bolsa Nacional de Empleo",
+      "url": "https://www.bne.cl/home",
+      "summary": "Public vacancy exchange.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "CL"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "euraxess",
+      "name": "EURAXESS",
+      "url": "https://euraxess.ec.europa.eu/jobs",
+      "summary": "Research jobs, funding and mobility opportunities.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "europe"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "international"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "find-a-job",
+      "name": "Find a job",
+      "url": "https://www.gov.uk/find-a-job",
+      "summary": "Search vacancies through the UK public employment service.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "GB"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "france-travail",
+      "name": "France Travail",
+      "url": "https://www.francetravail.fr/accueil/",
+      "summary": "Public employment service.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "FR"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "infojobs",
+      "name": "InfoJobs",
+      "url": "https://www.infojobs.net/",
+      "summary": "General job board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "ES"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "bundesagentur-fur-arbeit",
+      "name": "Bundesagentur für Arbeit",
+      "url": "https://www.arbeitsagentur.de/jobsuche/",
+      "summary": "Public employment service. Search across Germany by role and location.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "DE"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "stepstone",
+      "name": "Stepstone",
+      "url": "https://www.stepstone.de/",
+      "summary": "Commercial job search in Germany.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "DE"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "arbeitnow",
+      "name": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/",
+      "summary": "Find English-speaking positions in Germany.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "DE"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobs-ch",
+      "name": "jobs.ch",
+      "url": "https://www.jobs.ch/en/",
+      "summary": "Multilingual commercial search.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CH"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobnet",
+      "name": "Jobnet",
+      "url": "https://jobnet.dk/",
+      "summary": "Public employment portal.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "DK"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "duunitori",
+      "name": "Duunitori",
+      "url": "https://duunitori.fi/",
+      "summary": "Finnish-language job search.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "FI"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "finn-jobb",
+      "name": "FINN Jobb",
+      "url": "https://www.finn.no/job/",
+      "summary": "Jobs section of a general marketplace.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "NO"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "cv-ee",
+      "name": "CV.ee",
+      "url": "https://www.cv.ee/en",
+      "summary": "Local listings with English navigation.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "EE"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "pracuj-pl",
+      "name": "Pracuj.pl",
+      "url": "https://www.pracuj.pl/",
+      "summary": "General job board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "PL"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobs-cz",
+      "name": "Jobs.cz",
+      "url": "https://www.jobs.cz/",
+      "summary": "General job board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CZ"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "work-ua",
+      "name": "Work.ua",
+      "url": "https://www.work.ua/",
+      "summary": "Nationwide search.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "UA"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "habr-career",
+      "name": "Хабр Карьера",
+      "url": "https://career.habr.com/vacancies",
+      "summary": "Technology roles. Check the location in each posting.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "staff-am",
+      "name": "staff.am",
+      "url": "https://staff.am/",
+      "summary": "Jobs and employer profiles.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AM"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "boss-az",
+      "name": "Boss.az",
+      "url": "https://boss.az/",
+      "summary": "Local job marketplace.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "hr-ge",
+      "name": "HR.ge",
+      "url": "https://www.hr.ge/",
+      "summary": "Georgian vacancies and employer listings.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "GE"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobs-ge",
+      "name": "Jobs.ge",
+      "url": "https://www.jobs.ge/",
+      "summary": "Find vacancies in Georgia. Browser access was checked separately.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "GE"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-15",
+        "scope": "Homepage opened in DuckDuckGo. See the link review notes."
+      }
+    },
+    {
+      "id": "headhunter-uzbekistan",
+      "name": "HeadHunter Uzbekistan",
+      "url": "https://hh.uz/",
+      "summary": "Commercial job board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "bayt",
+      "name": "Bayt",
+      "url": "https://www.bayt.com/",
+      "summary": "Regional job search across the Middle East and North Africa.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "mena"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "gulftalent",
+      "name": "GulfTalent",
+      "url": "https://www.gulftalent.com/",
+      "summary": "Gulf job listings for professionals.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "gulf"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "naukrigulf",
+      "name": "Naukrigulf",
+      "url": "https://www.naukrigulf.com/",
+      "summary": "Browse roles across the Gulf region.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "gulf"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "wuzzuf",
+      "name": "Wuzzuf",
+      "url": "https://wuzzuf.net/jobs/egypt",
+      "summary": "Egypt-specific results.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "EG"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "rekrute",
+      "name": "ReKrute",
+      "url": "https://www.rekrute.com/",
+      "summary": "French-language listings.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "maghreb"
+      ],
+      "languages": [
+        "French"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobberman-nigeria",
+      "name": "Jobberman Nigeria",
+      "url": "https://www.jobberman.com/",
+      "summary": "Jobberman’s Nigerian job board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "NG"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobberman-ghana",
+      "name": "Jobberman Ghana",
+      "url": "https://www.jobberman.com.gh/",
+      "summary": "Jobberman’s Ghanaian job board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "GH"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "brightermonday",
+      "name": "BrighterMonday",
+      "url": "https://www.brightermonday.co.ke/",
+      "summary": "Local job marketplace.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KE"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "pnet",
+      "name": "Pnet",
+      "url": "https://www.pnet.co.za/",
+      "summary": "Local vacancies and employer search.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "ZA"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "myjob-mu",
+      "name": "MyJob.mu",
+      "url": "https://myjob.mu/",
+      "summary": "Island employment market.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "MU"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "au-careers",
+      "name": "AU Careers",
+      "url": "https://jobs.au.int/",
+      "summary": "Openings at the African Union and its institutions.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "africa"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "international",
+        "public-sector"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "national-career-service",
+      "name": "National Career Service",
+      "url": "https://ncs.gov.in/",
+      "summary": "India’s national employment portal.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "IN"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "naukri",
+      "name": "Naukri",
+      "url": "https://www.naukri.com/",
+      "summary": "Commercial marketplace for recruitment in India.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "IN"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "bdjobs",
+      "name": "Bdjobs",
+      "url": "https://bdjobs.com/",
+      "summary": "Domestic job board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BD"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobstreet",
+      "name": "Jobstreet",
+      "url": "https://www.jobstreet.com/",
+      "summary": "National editions for Malaysia, Singapore, Indonesia and the Philippines.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "sea"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "glints",
+      "name": "Glints",
+      "url": "https://glints.com/",
+      "summary": "Jobs and career development in Southeast Asia.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "sea"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "mycareersfuture",
+      "name": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/",
+      "summary": "National employment portal. Confirm account requirements.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "SG"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobthai",
+      "name": "JobThai",
+      "url": "https://www.jobthai.com/",
+      "summary": "Search local jobs in Thailand.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TH"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobsdb",
+      "name": "Jobsdb",
+      "url": "https://www.jobsdb.com/",
+      "summary": "Choose a local edition for Thailand or Hong Kong.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "HK",
+        "TH"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "boss-zhipin",
+      "name": "BOSS直聘",
+      "url": "https://www.zhipin.com/",
+      "summary": "Chinese-language recruitment marketplace.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CN"
+      ],
+      "languages": [
+        "Chinese"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "104-taiwan",
+      "name": "104人力銀行",
+      "url": "https://www.104.com.tw/",
+      "summary": "Traditional Chinese job search.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TW"
+      ],
+      "languages": [
+        "Chinese"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "hello-work",
+      "name": "Hello Work · ハローワーク",
+      "url": "https://www.hellowork.mhlw.go.jp/",
+      "summary": "Japanese public employment service.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "JP"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "daijob",
+      "name": "Daijob",
+      "url": "https://www.daijob.com/en/",
+      "summary": "Bilingual recruiting for candidates in Japan.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "JP"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobkorea",
+      "name": "JobKorea · 잡코리아",
+      "url": "https://www.jobkorea.co.kr/",
+      "summary": "Korean-language job portal.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KR"
+      ],
+      "languages": [
+        "Korean"
+      ],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "workforce-australia",
+      "name": "Workforce Australia",
+      "url": "https://www.workforceaustralia.gov.au/",
+      "summary": "National public employment service.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "AU"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "seek-australia",
+      "name": "SEEK Australia",
+      "url": "https://www.seek.com.au/",
+      "summary": "Commercial job search for Australia.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AU"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "seek-new-zealand",
+      "name": "SEEK New Zealand",
+      "url": "https://www.seek.co.nz/",
+      "summary": "Commercial job search for New Zealand.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "NZ"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "trade-me-jobs",
+      "name": "Trade Me Jobs",
+      "url": "https://www.trademe.co.nz/a/jobs",
+      "summary": "The jobs section of Trade Me.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "NZ"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "nz-government-jobs",
+      "name": "NZ Government Jobs",
+      "url": "https://jobs.govt.nz/",
+      "summary": "Public-sector roles with government employers.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "NZ"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "public-sector"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "himalayas",
+      "name": "Himalayas",
+      "url": "https://himalayas.app/jobs",
+      "summary": "Look for roles compatible with a location and working hours.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "working-nomads",
+      "name": "Working Nomads",
+      "url": "https://www.workingnomads.com/jobs",
+      "summary": "Browse a curated feed by job category.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "remote-rocketship",
+      "name": "Remote Rocketship",
+      "url": "https://www.remoterocketship.com/",
+      "summary": "Discover openings sourced from employer sites. Check current access limits.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "remote-ok",
+      "name": "Remote OK",
+      "url": "https://remoteok.com/",
+      "summary": "Remote opportunities by technology and location.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown",
+      "review": {
+        "date": "2026-12-15",
+        "scope": "Homepage opened in DuckDuckGo. See the link review notes."
+      }
+    },
+    {
+      "id": "remotive",
+      "name": "Remotive",
+      "url": "https://remotive.com/",
+      "summary": "Search remote roles by field and location.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "flexjobs",
+      "name": "FlexJobs",
+      "url": "https://www.flexjobs.com/",
+      "summary": "Search remote and flexible roles. Check subscription terms before paying.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "remote-in-tech",
+      "name": "Remote in Tech",
+      "url": "https://github.com/remoteintech/remote-jobs",
+      "summary": "A GitHub directory of companies that support remote work.",
+      "type": "Directory",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "freelancer",
+      "name": "Freelancer",
+      "url": "https://www.freelancer.com/jobs/",
+      "summary": "Project listings and contests.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "upwork",
+      "name": "Upwork",
+      "url": "https://www.upwork.com/freelance-jobs/",
+      "summary": "Freelance project listings.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "freelancer-thingy",
+      "name": "Freelancer Thingy",
+      "url": "https://start.me/p/b5NvQR/freelancer-thingy",
+      "summary": "Firman’s collection of freelance platforms, remote boards and portfolio tools.",
+      "type": "Start.me",
+      "section": "remote",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "wellfound",
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs",
+      "summary": "Startup teams and open roles.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "y-combinator-jobs",
+      "name": "Y Combinator Jobs",
+      "url": "https://www.ycombinator.com/jobs",
+      "summary": "Hiring at companies in the YC portfolio.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "simplify-new-grad",
+      "name": "SimplifyJobs · New Grad Positions",
+      "url": "https://github.com/SimplifyJobs/New-Grad-Positions",
+      "summary": "Graduate roles in technology and related fields. Check the recruiting cycle and location.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "gijn-jobs",
+      "name": "GIJN Jobs",
+      "url": "https://gijn.org/jobs/",
+      "summary": "Investigative journalism and newsroom positions.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "osint-media"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "journalismjobs",
+      "name": "JournalismJobs",
+      "url": "https://www.journalismjobs.com/",
+      "summary": "Reporting, editing and media positions.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "osint-media"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ijnet-opportunities",
+      "name": "IJNet Opportunities",
+      "url": "https://ijnet.org/en/opportunities",
+      "summary": "Fellowships, training and competitions as well as professional opportunities.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "osint-media"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "human-rights-careers",
+      "name": "Human Rights Careers",
+      "url": "https://jobs.humanrightscareers.com/",
+      "summary": "Human rights and advocacy vacancies.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "idealist",
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en",
+      "summary": "Nonprofit work and volunteering. Check whether a listing is paid.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "fast-forward",
+      "name": "Fast Forward",
+      "url": "https://jobs.ffwd.org/jobs",
+      "summary": "Technology-focused nonprofit organizations in the Fast Forward network.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "work-for-good",
+      "name": "Work for Good",
+      "url": "https://workforgood.org/",
+      "summary": "Nonprofit and mission-driven careers.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "national-nonprofits",
+      "name": "National Nonprofits",
+      "url": "https://nationalnonprofits.org/",
+      "summary": "US nonprofit employers.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "US"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "impactpool",
+      "name": "Impactpool",
+      "url": "https://www.impactpool.org/",
+      "summary": "International organizations and social impact roles.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "international"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "devex",
+      "name": "Devex",
+      "url": "https://www.devex.com/jobs",
+      "summary": "International development jobs. Check membership requirements.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "international"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "unjobnet",
+      "name": "UNjobnet",
+      "url": "https://www.unjobnet.org/",
+      "summary": "A third-party index. Verify the deadline and application link with the hiring organization.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "international"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "jobboard-finder",
+      "name": "Jobboard Finder",
+      "url": "https://jobboardfinder.com/",
+      "summary": "Find boards by industry and market. The directory offers paid promotion.",
+      "type": "Directory",
+      "section": "directories",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobrank",
+      "name": "jobRank",
+      "url": "https://www.jobrank.org/",
+      "summary": "Find job sites by region or country. Rankings are a starting point for research.",
+      "type": "Directory",
+      "section": "directories",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobboardsearch",
+      "name": "JobBoardSearch",
+      "url": "https://jobboardsearch.com/",
+      "summary": "Discover specialist boards for a profession.",
+      "type": "Directory",
+      "section": "directories",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "awesome-job-boards",
+      "name": "Awesome Job Boards",
+      "url": "https://github.com/tramcar/awesome-job-boards",
+      "summary": "Niche job sites organized by profession and community.",
+      "type": "Directory",
+      "section": "directories",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "awesome-remote-job",
+      "name": "Awesome Remote Job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "summary": "Curated remote work resources and aggregators on GitHub.",
+      "type": "Directory",
+      "section": "directories",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "glassdoor",
+      "name": "Glassdoor",
+      "url": "https://www.glassdoor.com/Job/",
+      "summary": "Start with a role, then compare employer profiles and employee reviews.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "blind",
+      "name": "Blind",
+      "url": "https://www.teamblind.com/",
+      "summary": "Read workplace discussions. Treat anonymous claims as leads and seek corroboration.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "huntr",
+      "name": "Huntr",
+      "url": "https://huntr.co/",
+      "summary": "Organize roles and application stages across sites.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "url": "https://www.tealhq.com/",
+      "summary": "Track applications and prepare résumés for different roles.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobscan",
+      "name": "Jobscan",
+      "url": "https://www.jobscan.co/",
+      "summary": "Compare a résumé with a job description. A match score cannot predict the employer’s decision.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    },
+    {
+      "id": "jobright",
+      "name": "Jobright",
+      "url": "https://jobright.ai/",
+      "summary": "Assisted search and matching.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [],
+      "languages": [],
+      "aliases": [],
+      "tags": [],
+      "access": "unknown"
+    }
+  ],
+  "references": [
+    {
+      "id": "issue-2",
+      "name": "Founder submission · Issue 2",
+      "url": "https://github.com/bormaxi8080/awesome-ats/issues/2"
+    },
+    {
+      "id": "gem-sourcing",
+      "name": "Gem",
+      "url": "https://www.gem.com/"
+    },
+    {
+      "id": "openai-careers",
+      "name": "OpenAI careers site",
+      "url": "https://openai.com/careers/search/"
+    },
+    {
+      "id": "openai-ashby",
+      "name": "OpenAI on Ashby",
+      "url": "https://jobs.ashbyhq.com/openai"
+    },
+    {
+      "id": "ashby-docs",
+      "name": "Ashby board links",
+      "url": "https://docs.ashbyhq.com/linking-out-to-your-ashby-job-board"
+    },
+    {
+      "id": "greenhouse-docs",
+      "name": "Greenhouse board URLs",
+      "url": "https://support.greenhouse.io/hc/en-us/articles/360020776251-Job-board-URL-for-Greenhouse-hosted-job-board"
+    },
+    {
+      "id": "lever-docs",
+      "name": "Lever career site options",
+      "url": "https://help.lever.co/s/article/Lever-Career-Site-Options"
+    },
+    {
+      "id": "adzuna-markets",
+      "name": "Adzuna’s market overview",
+      "url": "https://www.adzuna.co.uk/adzuna-intelligence/about/"
+    },
+    {
+      "id": "pr-3",
+      "name": "ZeroGhostJobs · PR 3",
+      "url": "https://github.com/bormaxi8080/awesome-ats/pull/3"
+    },
+    {
+      "id": "naukri-help",
+      "name": "Naukri search help",
+      "url": "https://www.naukri.com/faq/job-seeker-search"
+    },
+    {
+      "id": "trakstar-history",
+      "name": "RecruiterBox name history",
+      "url": "https://www.criteriacorp.com/integrations-and-partners/trakstar-hire"
+    },
+    {
+      "id": "freshteam-sunset",
+      "name": "Freshworks sunset notice",
+      "url": "https://support.freshteam.com/support/solutions/articles/19000162935-freshteam-sunset-support-faqs"
+    },
+    {
+      "id": "jira-licensing",
+      "name": "Atlassian’s licensing notice",
+      "url": "https://www.atlassian.com/licensing/jira-work-management"
+    }
+  ]
+}

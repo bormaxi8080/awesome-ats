@@ -1,0 +1,22 @@
+# Government and public employment portals
+
+[Awesome ATS](../README.md) · [Browse all regional sources](regions.md)
+
+A public employment service can advertise private-sector vacancies. A government recruitment portal may cover only a particular administration. Pick the route that matches the employer.
+
+## Public employment services
+
+| Region | Candidate entry points |
+| --- | --- |
+| Americas | [Canada · Job Bank]({{job-bank:url}}) · [Mexico · Portal del Empleo]({{portal-del-empleo:url}}) · [Chile · BNE]({{bolsa-nacional-de-empleo:url}}) |
+| Europe | {{eures}} · [UK · Find a job]({{find-a-job:url}}) · {{france-travail}} · [Germany · Jobsuche]({{bundesagentur-fur-arbeit:url}}) · [Denmark · Jobnet]({{jobnet:url}}) |
+| Asia | [Kazakhstan · Enbek]({{enbek:url}}) · [India · National Career Service]({{national-career-service:url}}) · [Singapore · MyCareersFuture]({{mycareersfuture:url}}) · [Japan · Hello Work]({{hello-work:url}}) |
+| Oceania | {{workforce-australia}} |
+
+## Government and institutional employers
+
+- {{usajobs}} — US federal recruitment.
+- [New Zealand Government Jobs]({{nz-government-jobs:url}}) — New Zealand government employers.
+- [African Union Careers]({{au-careers:url}}) — recruitment by the African Union.
+
+Read the vacancy’s own eligibility and application instructions. For additional international organizations, see [development and international roles](specialties.md#international-organizations-and-development).
