@@ -1,0 +1,591 @@
+{
+  "https://amazinghiring.com/": [
+    "sourcing"
+  ],
+  "https://bdjobs.com/": [
+    "regions"
+  ],
+  "https://boss.az/": [
+    "regions"
+  ],
+  "https://brassring.com/": [
+    "ats",
+    "history"
+  ],
+  "https://breezy.hr/": [
+    "ats"
+  ],
+  "https://business.linkedin.com/hire/recruiter": [
+    "sourcing"
+  ],
+  "https://career.habr.com/vacancies": [
+    "regions"
+  ],
+  "https://cleverstaff.net/": [
+    "ats"
+  ],
+  "https://docs.ashbyhq.com/linking-out-to-your-ashby-job-board": [
+    "career-pages"
+  ],
+  "https://duunitori.fi/": [
+    "regions"
+  ],
+  "https://e-staff.ru/": [
+    "ats"
+  ],
+  "https://euraxess.ec.europa.eu/jobs": [
+    "regions",
+    "specialties"
+  ],
+  "https://eures.europa.eu/index_en": [
+    "public",
+    "regions"
+  ],
+  "https://friend.work/": [
+    "ats"
+  ],
+  "https://gijn.org/jobs/": [
+    "specialties"
+  ],
+  "https://github.com/SimplifyJobs/New-Grad-Positions": [
+    "specialties"
+  ],
+  "https://github.com/bormaxi8080/awesome-ats/issues/2": [
+    "open-source"
+  ],
+  "https://github.com/bormaxi8080/awesome-ats/pull/3": [
+    "search"
+  ],
+  "https://github.com/frappe/hrms": [
+    "open-source"
+  ],
+  "https://github.com/horilla/horilla-hr": [
+    "open-source"
+  ],
+  "https://github.com/lukasz-madon/awesome-remote-job": [
+    "directories"
+  ],
+  "https://github.com/remoteintech/remote-jobs": [
+    "directories",
+    "remote"
+  ],
+  "https://github.com/tramcar/awesome-job-boards": [
+    "directories"
+  ],
+  "https://github.com/vikashsparxit/the-talent-app": [
+    "open-source"
+  ],
+  "https://glints.com/": [
+    "regions"
+  ],
+  "https://help.lever.co/s/article/Lever-Career-Site-Options": [
+    "career-pages"
+  ],
+  "https://hh.kz/": [
+    "regions"
+  ],
+  "https://hh.uz/": [
+    "regions"
+  ],
+  "https://himalayas.app/jobs": [
+    "remote"
+  ],
+  "https://hire.trakstar.com/": [
+    "ats",
+    "history"
+  ],
+  "https://hiringcafe.com/": [
+    "search"
+  ],
+  "https://hrmos.co/ats/": [
+    "ats"
+  ],
+  "https://huntflow.ru/": [
+    "ats"
+  ],
+  "https://huntr.co/": [
+    "research"
+  ],
+  "https://ijnet.org/en/opportunities": [
+    "specialties"
+  ],
+  "https://jobadder.com/": [
+    "ats"
+  ],
+  "https://jobboardfinder.com/": [
+    "directories"
+  ],
+  "https://jobboardsearch.com/": [
+    "directories"
+  ],
+  "https://jobnet.dk/": [
+    "public",
+    "regions"
+  ],
+  "https://jobright.ai/": [
+    "research"
+  ],
+  "https://jobs.ashbyhq.com/openai": [
+    "career-pages"
+  ],
+  "https://jobs.au.int/": [
+    "public",
+    "regions",
+    "specialties"
+  ],
+  "https://jobs.ffwd.org/jobs": [
+    "specialties"
+  ],
+  "https://jobs.govt.nz/": [
+    "public",
+    "regions"
+  ],
+  "https://jobs.humanrightscareers.com/": [
+    "specialties"
+  ],
+  "https://jobs.smartrecruiters.com/": [
+    "career-pages"
+  ],
+  "https://jobs.workable.com/": [
+    "career-pages"
+  ],
+  "https://jobtoolz.com/": [
+    "ats"
+  ],
+  "https://jooble.org/": [
+    "search"
+  ],
+  "https://myjob.mu/": [
+    "regions"
+  ],
+  "https://nationalnonprofits.org/": [
+    "specialties"
+  ],
+  "https://ncs.gov.in/": [
+    "public",
+    "regions"
+  ],
+  "https://openai.com/careers/search/": [
+    "career-pages"
+  ],
+  "https://peopleforce.io/": [
+    "ats"
+  ],
+  "https://portal.gupy.io/vagas": [
+    "ats",
+    "career-pages",
+    "regions"
+  ],
+  "https://potok.io/recruitment/": [
+    "ats",
+    "history"
+  ],
+  "https://recruitcrm.io/": [
+    "ats"
+  ],
+  "https://recruitee.com/": [
+    "ats",
+    "history"
+  ],
+  "https://recruiterflow.com/": [
+    "ats"
+  ],
+  "https://remoteok.com/": [
+    "history",
+    "remote"
+  ],
+  "https://remotive.com/": [
+    "remote"
+  ],
+  "https://sberpodbor.ru/": [
+    "ats"
+  ],
+  "https://staff.am/": [
+    "regions"
+  ],
+  "https://start.me/p/4KYxN5/the-sourcing-content-creator-s-toolbox": [
+    "sourcing"
+  ],
+  "https://start.me/p/b5NvQR/freelancer-thingy": [
+    "directories",
+    "remote"
+  ],
+  "https://start.me/p/nRgAej/tech-sourcing-essentials": [
+    "directories",
+    "sourcing"
+  ],
+  "https://start.me/p/nRz81L/osintech-dashboard": [
+    "directories"
+  ],
+  "https://start.me/p/w96m85/job-search": [
+    "directories",
+    "research"
+  ],
+  "https://support.freshteam.com/support/solutions/articles/19000162935-freshteam-sunset-support-faqs": [
+    "history"
+  ],
+  "https://support.greenhouse.io/hc/en-us/articles/360020776251-Job-board-URL-for-Greenhouse-hosted-job-board": [
+    "career-pages"
+  ],
+  "https://talantix.ru/": [
+    "ats"
+  ],
+  "https://vidcruiter.com/": [
+    "ats"
+  ],
+  "https://wellfound.com/jobs": [
+    "specialties"
+  ],
+  "https://weworkremotely.com/": [
+    "remote"
+  ],
+  "https://workforgood.org/": [
+    "specialties"
+  ],
+  "https://wuzzuf.net/jobs/egypt": [
+    "regions"
+  ],
+  "https://www.104.com.tw/": [
+    "regions"
+  ],
+  "https://www.adzuna.co.uk/": [
+    "regions",
+    "search"
+  ],
+  "https://www.adzuna.co.uk/adzuna-intelligence/about/": [
+    "search"
+  ],
+  "https://www.arbeitnow.com/": [
+    "regions"
+  ],
+  "https://www.arbeitsagentur.de/jobsuche/": [
+    "public",
+    "regions"
+  ],
+  "https://www.ashbyhq.com/": [
+    "ats"
+  ],
+  "https://www.atlassian.com/licensing/jira-work-management": [
+    "history"
+  ],
+  "https://www.avature.net/": [
+    "ats"
+  ],
+  "https://www.bamboohr.com/platform/applicant-tracking-system/": [
+    "ats"
+  ],
+  "https://www.bayt.com/": [
+    "regions"
+  ],
+  "https://www.bne.cl/home": [
+    "public",
+    "regions"
+  ],
+  "https://www.brightermonday.co.ke/": [
+    "regions"
+  ],
+  "https://www.bullhorn.com/products/applicant-tracking-crm/": [
+    "ats",
+    "sourcing"
+  ],
+  "https://www.bumeran.com.ar/": [
+    "regions"
+  ],
+  "https://www.careerjet.com/": [
+    "search"
+  ],
+  "https://www.charityvillage.com/": [
+    "regions",
+    "specialties"
+  ],
+  "https://www.clearcompany.com/": [
+    "ats",
+    "history"
+  ],
+  "https://www.computrabajo.com/": [
+    "regions"
+  ],
+  "https://www.criteriacorp.com/integrations-and-partners/trakstar-hire": [
+    "history"
+  ],
+  "https://www.cv.ee/en": [
+    "regions"
+  ],
+  "https://www.daijob.com/en/": [
+    "regions"
+  ],
+  "https://www.devex.com/jobs": [
+    "specialties"
+  ],
+  "https://www.empleo.gob.mx/": [
+    "public",
+    "regions"
+  ],
+  "https://www.enbek.kz/ru": [
+    "public",
+    "regions"
+  ],
+  "https://www.finn.no/job/": [
+    "regions"
+  ],
+  "https://www.flexjobs.com/": [
+    "remote"
+  ],
+  "https://www.fountain.com/": [
+    "ats"
+  ],
+  "https://www.francetravail.fr/accueil/": [
+    "public",
+    "regions"
+  ],
+  "https://www.freelancer.com/jobs/": [
+    "remote"
+  ],
+  "https://www.gem.com/": [
+    "sourcing"
+  ],
+  "https://www.gem.com/product/ats": [
+    "ats"
+  ],
+  "https://www.getonbrd.com/": [
+    "regions"
+  ],
+  "https://www.getwork.com/": [
+    "regions",
+    "search"
+  ],
+  "https://www.glassdoor.com/Job/": [
+    "research"
+  ],
+  "https://www.gov.uk/find-a-job": [
+    "public",
+    "regions"
+  ],
+  "https://www.greenhouse.com/": [
+    "ats",
+    "career-pages"
+  ],
+  "https://www.greenhouse.com/for-job-seekers": [
+    "career-pages",
+    "research"
+  ],
+  "https://www.gulftalent.com/": [
+    "regions"
+  ],
+  "https://www.gupy.io/": [
+    "ats",
+    "career-pages"
+  ],
+  "https://www.hellowork.mhlw.go.jp/": [
+    "public",
+    "regions"
+  ],
+  "https://www.hireology.com/": [
+    "ats"
+  ],
+  "https://www.hirevue.com/": [
+    "sourcing"
+  ],
+  "https://www.hr.ge/": [
+    "history",
+    "regions"
+  ],
+  "https://www.icims.com/": [
+    "ats"
+  ],
+  "https://www.idealist.org/en": [
+    "specialties"
+  ],
+  "https://www.impactpool.org/": [
+    "specialties"
+  ],
+  "https://www.indeed.com/": [
+    "regions",
+    "search"
+  ],
+  "https://www.infojobs.net/": [
+    "regions"
+  ],
+  "https://www.jazzhr.com/": [
+    "ats"
+  ],
+  "https://www.jobbank.gc.ca/home": [
+    "public",
+    "regions"
+  ],
+  "https://www.jobberman.com.gh/": [
+    "regions"
+  ],
+  "https://www.jobberman.com/": [
+    "regions"
+  ],
+  "https://www.jobillico.com/en": [
+    "regions"
+  ],
+  "https://www.jobkorea.co.kr/": [
+    "regions"
+  ],
+  "https://www.jobrank.org/": [
+    "directories"
+  ],
+  "https://www.jobs.ch/en/": [
+    "regions"
+  ],
+  "https://www.jobs.cz/": [
+    "regions"
+  ],
+  "https://www.jobs.ge/": [
+    "history",
+    "regions"
+  ],
+  "https://www.jobscan.co/": [
+    "research"
+  ],
+  "https://www.jobsdb.com/": [
+    "regions"
+  ],
+  "https://www.jobstreet.com/": [
+    "regions"
+  ],
+  "https://www.jobthai.com/": [
+    "regions"
+  ],
+  "https://www.jobvite.com/": [
+    "ats"
+  ],
+  "https://www.jora.com/": [
+    "search"
+  ],
+  "https://www.journalismjobs.com/": [
+    "specialties"
+  ],
+  "https://www.lever.co/": [
+    "ats",
+    "sourcing"
+  ],
+  "https://www.linkedin.com/jobs/": [
+    "search",
+    "sourcing"
+  ],
+  "https://www.manatal.com/": [
+    "ats"
+  ],
+  "https://www.mycareersfuture.gov.sg/": [
+    "public",
+    "regions"
+  ],
+  "https://www.naukri.com/": [
+    "regions"
+  ],
+  "https://www.naukri.com/faq/job-seeker-search": [
+    "regions"
+  ],
+  "https://www.naukrigulf.com/": [
+    "regions"
+  ],
+  "https://www.oracle.com/human-capital-management/recruiting/": [
+    "ats"
+  ],
+  "https://www.oracle.com/human-capital-management/taleo/": [
+    "ats"
+  ],
+  "https://www.osint-jobs.com/": [
+    "specialties"
+  ],
+  "https://www.personio.com/product/recruiting/": [
+    "ats"
+  ],
+  "https://www.pinpointhq.com/": [
+    "ats"
+  ],
+  "https://www.pnet.co.za/": [
+    "regions"
+  ],
+  "https://www.pracuj.pl/": [
+    "regions"
+  ],
+  "https://www.rekrute.com/": [
+    "regions"
+  ],
+  "https://www.remoterocketship.com/": [
+    "remote"
+  ],
+  "https://www.sap.com/products/hcm/recruiting-software.html": [
+    "ats",
+    "history"
+  ],
+  "https://www.seek.co.nz/": [
+    "regions"
+  ],
+  "https://www.seek.com.au/": [
+    "regions"
+  ],
+  "https://www.smartrecruiters.com/": [
+    "ats",
+    "career-pages"
+  ],
+  "https://www.stepstone.de/": [
+    "regions"
+  ],
+  "https://www.tealhq.com/": [
+    "research"
+  ],
+  "https://www.teamblind.com/": [
+    "research"
+  ],
+  "https://www.teamtailor.com/en/": [
+    "ats"
+  ],
+  "https://www.trademe.co.nz/a/jobs": [
+    "regions"
+  ],
+  "https://www.unjobnet.org/": [
+    "specialties"
+  ],
+  "https://www.upwork.com/freelance-jobs/": [
+    "remote"
+  ],
+  "https://www.usajobs.gov/": [
+    "public",
+    "regions"
+  ],
+  "https://www.vagas.com.br/": [
+    "regions"
+  ],
+  "https://www.welcometothejungle.com/en/jobs": [
+    "search"
+  ],
+  "https://www.work.ua/": [
+    "regions"
+  ],
+  "https://www.workable.com/": [
+    "ats",
+    "career-pages"
+  ],
+  "https://www.workana.com/": [
+    "regions",
+    "remote"
+  ],
+  "https://www.workday.com/en-us/products/talent-management/talent-acquisition.html": [
+    "ats"
+  ],
+  "https://www.workforceaustralia.gov.au/": [
+    "public",
+    "regions"
+  ],
+  "https://www.workingnomads.com/jobs": [
+    "remote"
+  ],
+  "https://www.ycombinator.com/jobs": [
+    "specialties"
+  ],
+  "https://www.zhipin.com/": [
+    "regions"
+  ],
+  "https://www.zoho.com/recruit/": [
+    "ats"
+  ],
+  "https://zeroghostjobs.com/": [
+    "search"
+  ]
+}
