@@ -12,6 +12,7 @@ The December 2026 web edition launched with **178 resources**, **42 individually
 
 - Press `/` to search names, domains and aliases. Try `RecruiterBox`, `Казахстан` or `Start.me`.
 - Open [Kazakhstan](https://bormaxi8080.github.io/awesome-ats/?country=KZ), [aggregators](https://bormaxi8080.github.io/awesome-ats/?type=aggregator), [Start.me collections](https://bormaxi8080.github.io/awesome-ats/?collection=start-me) or [OSINT and media](https://bormaxi8080.github.io/awesome-ats/?collection=osint-media). Copy the address to share a filter.
+- Choose **Trace a listing** and paste a public hostname such as `jobs.ashbyhq.com`. The [host lookup](catalog/career-pages.md#identify-a-hosted-board) runs locally. Use the dedicated field to keep the input out of shared filters.
 - Expand [Workable](https://bormaxi8080.github.io/awesome-ats/?open=workable) and follow its connection to the candidate portal. Compare up to four entries, bookmark a shortlist on this device or export all filtered results as CSV, JSON or Markdown.
 - Choose **Explore a country** to see the [coverage map](img/coverage.png). A market tag describes the catalogue entry. The hiring location, permitted residency and work authorization depend on each posting.
 

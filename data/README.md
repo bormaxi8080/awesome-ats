@@ -14,6 +14,7 @@ The schema reserves stable resource identifiers for links between products. An e
 
 ## Field conventions
 
+- Use `board_hosts` for exact, verified public job board domains. List them in the editorial guide with `{{id:hosts}}`. Avoid wildcard matches, personal application URLs and guesswork.
 - Use a portal as its own record when visitors have a different task from visitors to the vendor. Keep supporting help pages, provenance and retirement notices in `references`. Use `source` for a reference to the submission and `review` only for a recorded human check.
 - `access` describes the specified feature. Values are `free`, `paid`, `freemium`, `account` and `unknown`. Record whether this covers browsing, applying or a subscription in `review.scope`. An account or upload for a later step may still be required.
 - Languages indicate observed editions. Topical tags power collections. Use `browse-without-login` for a verified public entry point, `on-site` or `hybrid` for a relevant search route, and `remote` for remote discovery. Validate the role with the employer.

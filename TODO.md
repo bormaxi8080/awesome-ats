@@ -10,7 +10,7 @@ Record evidence and date before changing market, language or access fields. Leav
 - [ ] Sample outbound job links on each Start.me board. Distinguish sourcing tutorials from vacancy directories. Check curator, date, language and sign-in requirements.
 - [ ] Confirm the difference between free browsing, application accounts and paid plans. Record evidence before tagging hybrid or on-site coverage, sponsored roles and supported languages.
 - [ ] Seek national sources for the Caribbean, Pacific islands, Central Asia and francophone Africa. Review local names and geographic labels with contributors.
-- [ ] Check employer-hosted board patterns and salary sources by market. Investigate additional open-source ATS deployment requirements.
+- [ ] Verify additional public board domains, including regional variations and apply.workable.com. Recheck salary sources by market. Investigate additional open-source ATS deployment requirements.
 - [ ] Confirm a public license for original text and metadata before offering third-party reuse terms. Check upstream rights separately.
 
 ## Manual link queue
@@ -69,3 +69,4 @@ Last active catalogue pass on 2026-12-15 UTC. Recheck in an ordinary browser. A 
 - [ ] `https://www.welcometothejungle.com/en/jobs` — HTTP 403
 - [ ] `https://www.work.ua/` — HTTP 403
 - [ ] `https://www.workana.com/` — HTTP 403
+- [ ] `https://jobboardfinder.com/` — intermittent timeout on the latest check

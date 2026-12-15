@@ -21,6 +21,19 @@ A vendor’s marketing page, a search portal and an employer’s own board serve
 | Greenhouse | Employers can host a board on a Greenhouse domain or integrate it into their own site. | [Greenhouse board URLs]({{greenhouse-docs:url}}) |
 | Lever | A company can link to a hosted site, embed listings or build a custom careers experience. | [Lever career site options]({{lever-docs:url}}) |
 
+## Identify a hosted board
+
+Choose **Trace a listing** on the website. The local lookup matches a hostname exactly. A match identifies a hosting platform. Verify the vacancy on the employer’s own careers page. Custom domains, feeds and embedded boards can hide the platform.
+
+| Provider | Known public hosts |
+| --- | --- |
+| {{ashby}} | {{ashby:hosts}} |
+| {{greenhouse}} | {{greenhouse:hosts}} |
+| {{lever}} | {{lever:hosts}} |
+| {{workable}} | {{workable:hosts}} |
+| {{smartrecruiters}} | {{smartrecruiters:hosts}} |
+| {{gupy}} | {{gupy:hosts}} |
+
 **Example.** If two boards advertise a similar position, follow the employer’s careers link, then compare the requisition number, location and description. Save the employer’s board for future searches. A single vacancy URL can expire even when the board is still active.
 
 [More checks before applying](../guide.md#follow-a-vacancy-to-the-employer)

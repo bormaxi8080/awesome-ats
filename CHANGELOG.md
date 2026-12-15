@@ -7,7 +7,7 @@
 - Converted 168 resources and 13 supporting references into structured records. All 181 source destinations retained their original sections.
 - Published the first GitHub Pages edition with search, market filters, related products, bookmarks and permanent links. Added daily-use guidance for contributors and automated checks for pull requests.
 - Added Platsbanken, Jobbnorge, Careers@Gov, BrighterMonday Uganda and Fuzu. New research sources cover wages, labor statistics, fraud, internships and sponsorship search. See the [regional](catalog/regions.md), [research](catalog/research.md) and [specialist](catalog/specialties.md) pages.
-- Added a country map, comparison for up to four entries, filtered exports and an in-page update history. Distinguish HTTP observations from the scope of human review.
+- Added a local board-host lookup for six providers, a country map, comparison for up to four entries, filtered exports and an in-page update history. Distinguish HTTP observations from the scope of human review.
 
 ## 2026-12-15
 

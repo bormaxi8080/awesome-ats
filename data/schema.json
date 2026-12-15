@@ -114,6 +114,14 @@
           "source": {
             "type": "string",
             "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "board_hosts": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^([a-z0-9-]+\\.)+[a-z]{2,}$"
+            }
           }
         },
         "required": [
