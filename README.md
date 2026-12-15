@@ -34,6 +34,12 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 One provider can serve several audiences. The link text identifies which product or portal you will open. Listings are editorial pointers. Inclusion does not certify security, vacancy freshness or eligibility to work in a particular country.
 
+## Contribute
+
+[Propose a resource or fix a link](CONTRIBUTING.md) · [See links awaiting another check](catalog/history.md#links-needing-another-check)
+
+Include the destination, market, access requirements and date of your check. Please disclose any affiliation with a listed product.
+
 ## Background
 
 [How to choose an ATS and trace a posting](guide.md) · [Earlier guide, comparison notes, market chart and original links](archive/README.md)
