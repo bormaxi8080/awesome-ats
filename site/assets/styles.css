@@ -204,7 +204,8 @@ summary {
   font-size: clamp(36px, 5.9cqw, 64px);
   font-weight: 670;
   line-height: 1.09;
-  letter-spacing: -0.065em;
+  letter-spacing: -0.055em;
+  word-spacing: 0.045em;
   margin: 12px 0 10px;
 }
 #atsAtlas .intro p {
@@ -963,5 +964,163 @@ summary {
   #atsAtlas .journeys button {
     font-size: 12px;
     padding: 5px 7px;
+  }
+}
+
+#atsAtlas .extra {
+  padding: 18px 0;
+  border-top: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+#atsAtlas .extra h2 {
+  font-size: 20px;
+}
+#atsAtlas .extra p {
+  font-size: 13px;
+  color: var(--sub);
+  margin: 6px 0;
+}
+#atsAtlas .map-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(170px, 25%);
+  gap: 20px;
+  align-items: center;
+}
+#atsAtlas .world {
+  width: 100%;
+  height: auto;
+  background: var(--surface);
+  border-radius: 10px;
+  fill: var(--rule);
+  stroke: var(--bg);
+  stroke-width: 0.65;
+  fill-rule: evenodd;
+}
+#atsAtlas .world [data-market] {
+  cursor: pointer;
+  fill: var(--lime);
+  fill-opacity: 0.55;
+}
+#atsAtlas .world [data-level="2"] {
+  fill-opacity: 0.78;
+}
+#atsAtlas .world [data-level="3"] {
+  fill-opacity: 1;
+}
+#atsAtlas .world [data-market]:hover,
+#atsAtlas .world [data-market][data-selected="true"] {
+  fill: var(--apricot);
+  fill-opacity: 1;
+}
+#atsAtlas #atsLand {
+  min-height: 26px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 550;
+}
+#atsAtlas .compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(212px, 100%), 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+#atsAtlas .compare-grid article {
+  padding: 14px;
+  background: var(--surface);
+  border-radius: 7px;
+  min-width: 0;
+}
+#atsAtlas .compare-grid h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+#atsAtlas .compare-grid dt {
+  font: 11px var(--mono);
+  text-transform: uppercase;
+  color: var(--sub);
+  letter-spacing: 0.06em;
+}
+#atsAtlas .compare-grid dd {
+  margin: 2px 0 12px;
+  font-size: 13px;
+}
+#atsAtlas .compare-grid button {
+  margin-top: 12px;
+}
+#atsAtlas .export {
+  position: relative;
+}
+#atsAtlas .export summary {
+  list-style: none;
+  user-select: none;
+  padding: 6px 9px;
+  border-radius: 5px;
+  border: 1px solid var(--rule);
+}
+#atsAtlas .export summary::-webkit-details-marker {
+  display: none;
+}
+#atsAtlas .export div {
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  top: 100%;
+  display: grid;
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  min-width: 125px;
+  padding: 4px;
+}
+#atsAtlas .export button {
+  justify-content: start;
+  padding: 8px 10px;
+  color: var(--ink);
+}
+#atsAtlas .export button:hover {
+  color: var(--lime);
+}
+#atsAtlas .extra .legend-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--sub);
+  align-items: center;
+}
+#atsAtlas .legend-row span:before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 5px;
+  background: var(--lime);
+  opacity: var(--strength);
+}
+#atsAtlas #atsMarketJump {
+  width: 100%;
+  min-height: 40px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  padding: 8px 10px;
+  appearance: auto;
+}
+@container (max-width:670px) {
+  #atsAtlas .map-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  #atsAtlas .export div {
+    left: 0;
+    right: auto;
+  }
+}
+@media (pointer: coarse) {
+  #atsAtlas .export summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
   }
 }

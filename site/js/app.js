@@ -99,7 +99,8 @@
       "osint-media": "OSINT & media",
       "start-me": "Start.me",
       "central-asia": "Central Asia",
-      "start-me": "Start.me",
+      "browse-without-login": "Public browsing",
+      "on-site": "On-site",
       "public-sector": "Public sector",
     })[v] || v[0].toUpperCase() + v.slice(1).replaceAll("-", " ");
   for (const [id, key] of Object.entries(controls)) {
@@ -147,6 +148,37 @@
     }
     return links.join(" ");
   }
+  const comparison = new Set();
+  function panel(mode) {
+    const p = el("Panel");
+    if (mode === p.dataset.mode && !p.hidden) mode = "";
+    p.hidden = !mode;
+    p.dataset.mode = mode;
+    if (mode === "map") {
+      showMap(
+        p,
+        directory,
+        esc,
+        (country) => {
+          clear();
+          change({ country });
+          panel("");
+          el("Count").scrollIntoView({ block: "start" });
+        },
+        state.country,
+      );
+    }
+    if (mode === "news") {
+      p.innerHTML =
+        '<div class="line"><h2>What’s new</h2><button class="textlink" data-close="panel">Close</button></div>' +
+        data.changes
+          .map(
+            (c) =>
+              `<article><h3>${esc(c.date)} · ${esc(c.title)}</h3><p>${esc(c.text)}</p><div class="journeys">${c.ids.map((id) => `<button data-related="${id}">${esc(byId.get(id).name)}</button>`).join("")}</div></article>`,
+          )
+          .join("");
+    }
+  }
   function details(r) {
     const status = data.observations?.destinations[r.url.split("#")[0]];
     const observation = {
@@ -163,7 +195,7 @@
  <div class="related">${connection(r)}</div>
  <div class="meta">HTTP · ${observation ? observation + " · " + esc(data.observations.checked_at.slice(0, 10)) + " UTC" : "No recorded check"}</div>
  <div class="meta">${r.review ? esc(r.review.date + " · " + r.review.scope) : "Editorial review date unrecorded"}</div>
- <div class="related">${link(repo + "catalog/" + r.section + ".md", "Read section")} <a href="?open=${r.id}">Permalink</a></div></div>`;
+ <div class="related"><button data-compare="${r.id}" ${comparison.size === 4 && !comparison.has(r.id) ? "disabled" : ""}>${comparison.has(r.id) ? "Remove from comparison" : comparison.size === 4 ? "Comparison full" : "+ Compare"}</button>${link(repo + "catalog/" + r.section + ".md", "Read section")} <a href="?open=${r.id}">Permalink</a></div></div>`;
   }
   function item(r) {
     const open = state.open === r.id,
@@ -204,6 +236,13 @@
       b.setAttribute("aria-pressed", active);
       b.querySelector("i").innerHTML = active ? icon("M5 12l5 5 9-10", 13) : "";
     }
+    root.querySelector(".export").hidden = !n;
+    showComparison(
+      el("Compare"),
+      [...comparison].map((id) => byId.get(id)),
+      esc,
+      link,
+    );
     el("Count").textContent = n + (only ? " saved" : "") + (n === 1 ? " resource" : " resources");
     el("Chips").innerHTML = ["group", "collection", ...Object.values(controls)]
       .filter((k) => state[k])
@@ -242,7 +281,22 @@
     const b = e.target.closest("button");
     if (!b || b.disabled) return;
     const d = b.dataset;
-    if (b === el("Clear")) clear(only);
+    if (d.export) {
+      download(directory.filter(state, only ? saved : null), d.export);
+      root.querySelector(".export").open = false;
+      return;
+    }
+    if (d.close === "panel") return panel("");
+    if (b === el("News")) return panel("news");
+    if (d.go === "country") return panel("map");
+    if (d.close === "comparison") comparison.clear();
+    else if (d.compare) {
+      if (comparison.has(d.compare)) comparison.delete(d.compare);
+      else if (comparison.size < 4) comparison.add(d.compare);
+      draw();
+      if (comparison.size) el("Compare").scrollIntoView({ block: "nearest" });
+      return;
+    } else if (b === el("Clear")) clear(only);
     else if (b === el("All")) clear();
     else if (b === el("Fav")) clear(true);
     else if (d.empty) clear(only && saved.size > 0);
@@ -257,16 +311,10 @@
           jobs: { audience: "Candidates" },
           ats: { type: "ATS" },
           trace: { collection: "ats-portals" },
-          country: {},
+
           guides: { type: "Directory" },
         }[d.go],
       );
-      if (d.go === "country") {
-        el("Market").focus();
-        try {
-          el("Market").showPicker();
-        } catch {}
-      }
       return;
     } else if (d.view) root.dataset.density = d.view;
     else if (d.cat !== undefined)
@@ -283,6 +331,7 @@
         el("NSaved").title = "Saved for this session only";
       }
     } else if (d.related) {
+      panel("");
       clear();
       state.open = d.related;
     } else return;
@@ -293,6 +342,9 @@
       button?.focus({ preventScroll: key !== "related" });
       if (key === "related") button?.scrollIntoView({ block: "center" });
     }
+  });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".export")) root.querySelector(".export").open = false;
   });
   document.addEventListener("keydown", (e) => {
     if (

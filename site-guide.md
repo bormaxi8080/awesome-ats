@@ -37,3 +37,15 @@ The **Directory** workflow runs checks on pull requests and pushes to `main`. On
 Type `/` to focus search. Select a group next to the dial or narrow results by metadata. Filters intersect. An empty language or market means coverage is unrecorded. A market indicates an entry point and does not guarantee eligibility. The four group counts describe the full collection.
 
 On HTTP, copy the address bar to share filters such as `?country=KZ`, `?type=aggregator` and `?collection=osint-media`. Use the permalink inside a row to share a single record. Bookmarks stay in this browser on this origin. Private browsing or storage restrictions can limit persistence.
+
+## Using the data
+
+- **Explore a country** opens a map and a keyboard-accessible country selector. Selecting a country starts a fresh search. Counts use individually tagged destinations, including multi-market sites. The map excludes broad regions from totals and does not measure job volume.
+- **Compare** inside a row adds it to a temporary two-to-four item comparison. Clear or remove items to replace them. Unknowns remain visible. Only the saved list persists across reloads.
+- **Export** downloads every matching row, including results on subsequent pages, as CSV, JSON or Markdown. Use it in Saved to export a personal list. CSV cells that might be interpreted as formulas get a leading apostrophe. JSON preserves original values.
+- **What’s new** comes from `data/changes.json`. Mention significant additions, closures and replacements there. Link affected records by stable ID.
+- **Collections** include topical tags for remote, hybrid and on-site work, public browsing, sponsorship search, self-hosting and curated dashboards. A filter on a board indicates a discovery path. Confirm terms in the actual listing.
+
+## Map provenance
+
+The simplified geographic layer uses [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) public-domain cartography. Download the [1:110m admin 0 GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson) and run `python tools/map_paths.py path/to/ne_110m_admin_0_countries.geojson` to regenerate `site/assets/world.js`. The equirectangular layer omits Antarctica. Three small markets use point markers. Recheck missing geometries when adding a country.

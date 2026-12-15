@@ -15,13 +15,15 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Manual link queue
 
-Initial active catalogue pass on 2026-12-15 UTC. Recheck in an ordinary browser. A timeout or access restriction is inconclusive. Mark completed observations with dates. These entries do not assert a closure.
+Last active catalogue pass on 2026-12-15 UTC. Recheck in an ordinary browser. A timeout or access restriction is inconclusive. Mark completed observations with dates. These entries do not assert a closure. BLS, ILOSTAT, Fuzu and the FTC pages were readable in a separate web review. Confirm the direct browser route when following up.
 
+- [ ] `https://consumer.ftc.gov/articles/job-scams` — HTTP 403
 - [ ] `https://duunitori.fi/` — HTTP 403
 - [ ] `https://gijn.org/jobs/` — HTTP 403
 - [ ] `https://glints.com/` — HTTP 403
 - [ ] `https://himalayas.app/jobs` — HTTP 403
 - [ ] `https://hiringcafe.com/` — HTTP 403
+- [ ] `https://ilostat.ilo.org/data/` — HTTP 403
 - [ ] `https://jobs.govt.nz/` — connection inconclusive
 - [ ] `https://jooble.org/` — HTTP 403
 - [ ] `https://nationalnonprofits.org/` — HTTP 403
@@ -37,14 +39,15 @@ Initial active catalogue pass on 2026-12-15 UTC. Recheck in an ordinary browser.
 - [ ] `https://www.104.com.tw/` — HTTP 403
 - [ ] `https://www.adzuna.co.uk/` — HTTP 403
 - [ ] `https://www.bayt.com/` — HTTP 403
+- [ ] `https://www.bls.gov/oes/` — HTTP 403
 - [ ] `https://www.charityvillage.com/` — connection inconclusive
 - [ ] `https://www.devex.com/jobs` — HTTP 403
 - [ ] `https://www.flexjobs.com/` — connection inconclusive
+- [ ] `https://www.fuzu.com/` — HTTP 403
 - [ ] `https://www.getwork.com/` — HTTP 403
 - [ ] `https://www.glassdoor.com/Job/` — HTTP 403
 - [ ] `https://www.impactpool.org/` — HTTP 403
 - [ ] `https://www.indeed.com/` — HTTP 401
-- [ ] `https://www.jobbank.gc.ca/home` — connection inconclusive
 - [ ] `https://www.jobillico.com/en` — HTTP 403
 - [ ] `https://www.jobs.cz/` — HTTP 403
 - [ ] `https://www.jobscan.co/` — HTTP 403
@@ -66,4 +69,3 @@ Initial active catalogue pass on 2026-12-15 UTC. Recheck in an ordinary browser.
 - [ ] `https://www.welcometothejungle.com/en/jobs` — HTTP 403
 - [ ] `https://www.work.ua/` — HTTP 403
 - [ ] `https://www.workana.com/` — HTTP 403
-- [ ] `https://www.workingnomads.com/jobs` — connection inconclusive
