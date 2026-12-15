@@ -11,6 +11,8 @@ A curated global directory of applicant tracking systems, employer career pages,
 | Find and contact candidates | [Sourcing and recruiting CRM](catalog/sourcing.md) |
 | Trace a listing to an employer | [Career pages and ATS job portals](catalog/career-pages.md) |
 | Search across many sources | [Job search engines and global boards](catalog/search.md) |
+| Search in a country | [Americas](catalog/regions.md#americas) · [Europe](catalog/regions.md#europe) · [Caucasus and Central Asia](catalog/regions.md#caucasus-and-central-asia) · [Middle East and Africa](catalog/regions.md#middle-east-and-africa) · [Asia](catalog/regions.md#south-and-east-asia) · [Oceania](catalog/regions.md#oceania) |
+| Start with a public agency | [Government and public employment portals](catalog/public.md) |
 | Work remotely or freelance | [Remote jobs and projects](catalog/remote.md) |
 | Find a niche board | [Startups, research, OSINT, media, nonprofits and international organizations](catalog/specialties.md) |
 | Discover other collections | [Directories, GitHub lists and Start.me dashboards](catalog/directories.md) |
