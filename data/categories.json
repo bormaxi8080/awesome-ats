@@ -62,5 +62,13 @@
   "Career tool": {
     "group": "Guides & tools",
     "audience": "Researchers"
+  },
+  "Labor data": {
+    "group": "Guides & tools",
+    "audience": "Researchers"
+  },
+  "Safety guide": {
+    "group": "Guides & tools",
+    "audience": "Candidates"
   }
 }

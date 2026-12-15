@@ -97,6 +97,7 @@
     ({
       "ats-portals": "ATS & portals",
       "osint-media": "OSINT & media",
+      "start-me": "Start.me",
       "central-asia": "Central Asia",
       "start-me": "Start.me",
       "public-sector": "Public sector",

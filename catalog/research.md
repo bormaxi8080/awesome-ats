@@ -19,3 +19,12 @@
 - [Jobright](https://jobright.ai/) — assisted search and matching.
 
 Before uploading a document, check what is stored, whether other providers process it, and how to delete it. For manual tracking, record the source URL, employer, requisition ID, location, first-seen date, deadline and status.
+
+## Salary benchmarks and labor market data
+
+- [BLS Occupational Employment and Wage Statistics](https://www.bls.gov/oes/) — Compare US employment and wage estimates across occupations and areas. Check the reference period.
+- [ILOSTAT](https://ilostat.ilo.org/data/) — Explore International Labour Organization indicators and download country data. Compare definitions and survey years.
+
+## Recruitment fraud
+
+[FTC · Job Scams](https://consumer.ftc.gov/articles/job-scams) — US consumer guidance on job scams, warning signs and reporting options.

@@ -73,5 +73,15 @@
     "from": "trakstar-hire",
     "to": "trakstar-history",
     "label": "Name history"
+  },
+  {
+    "from": "arbeitnow",
+    "to": "arbeitnow-sponsorship",
+    "label": "Sponsorship search"
+  },
+  {
+    "from": "brightermonday",
+    "to": "brightermonday-uganda",
+    "label": "Uganda edition"
   }
 ]

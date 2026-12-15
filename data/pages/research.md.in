@@ -19,3 +19,12 @@
 - {{jobright}} — assisted search and matching.
 
 Before uploading a document, check what is stored, whether other providers process it, and how to delete it. For manual tracking, record the source URL, employer, requisition ID, location, first-seen date, deadline and status.
+
+## Salary benchmarks and labor market data
+
+- {{bls-oews}} — {{bls-oews:summary}}
+- {{ilostat}} — {{ilostat:summary}}
+
+## Recruitment fraud
+
+{{ftc-job-scams}} — {{ftc-job-scams:summary}}
