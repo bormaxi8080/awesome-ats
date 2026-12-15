@@ -13,7 +13,9 @@ class SiteTests(unittest.TestCase):
             out = Path(tmp)
             data = records()
             publish(out, data)
-            self.assertEqual(data, json.loads((out / "catalog.json").read_text(encoding="utf-8")))
+            published = json.loads((out / "catalog.json").read_text(encoding="utf-8"))
+            self.assertEqual(data["resources"], published["resources"])
+            self.assertIn("observations", published)
             html = (out / "index.html").read_text(encoding="utf-8")
             self.assertNotIn("@DATE@", html)
             for name in ["js/catalog.js", "js/app.js", "js/model.js", "assets/styles.css"]:

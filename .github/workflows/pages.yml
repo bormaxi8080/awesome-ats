@@ -1,0 +1,33 @@
+name: Directory
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: python -m pip install -r tools/requirements.txt
+      - run: python tools/validate_data.py
+      - run: python tools/build_catalog.py --check
+      - run: python -m unittest discover -s tools
+      - run: python tools/check_links.py --offline
+      - run: python tools/build_site.py
+      - run: node --test tools/model.test.js
+      - run: python -m pip install playwright && python -m playwright install --with-deps webkit
+      - run: python tools/browser_test.py

@@ -1,5 +1,7 @@
 # Link validator
 
+The weekly **External link review** workflow uploads the full report as an Actions artifact. Review the results before running `python tools/link_snapshot.py link-report.json` on a complete online report. Commit only `data/link-status.json`. This compact snapshot associates a date and status with each checked URL. A new URL has no status until the next snapshot. The site keeps observations separate from human review metadata. The scheduled job never changes the repository.
+
 [Awesome ATS](../README.md) · [Editorial checks](../CONTRIBUTING.md)
 
 Run the checker separately from the catalog. No service, database, browser login or API token is required. The script reads Markdown and writes its results to standard output. It does not edit the catalog.

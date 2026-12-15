@@ -4,10 +4,12 @@ from datetime import date
 from shutil import copytree
 
 from build_catalog import build
-from validate_data import ROOT, records
+from validate_data import ROOT, load, records
 
 
 def publish(output, data):
+    if (ROOT / "data/link-status.json").exists():
+        data = dict(data, observations=load("link-status"))
     copytree(ROOT / "site", output, dirs_exist_ok=True)
     page = output / "index.html"
     stamp = date.fromisoformat(data["updated"]).strftime("%d %b %Y")

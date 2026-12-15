@@ -147,12 +147,20 @@
     return links.join(" ");
   }
   function details(r) {
+    const status = data.observations?.destinations[r.url.split("#")[0]];
+    const observation = {
+      ok: "Reachable",
+      redirect: "Redirected",
+      review: "Needs browser review",
+      broken: "Check failed",
+    }[status];
     return `<div class="details"><p>${esc(r.summary)}</p>
  <div class="address">${link(r.url, r.url)}</div>
  <div class="meta">${esc([r.audience, r.market, ...r.languages, "Access · " + r.access].filter(Boolean).join(" · "))}</div>
  ${r.aliases.length ? "<div>Also indexed as " + esc(r.aliases.join(", ")) + "</div>" : ""}
  ${r.notes ? '<div class="caution">' + esc(r.notes) + "</div>" : ""}
  <div class="related">${connection(r)}</div>
+ <div class="meta">HTTP · ${observation ? observation + " · " + esc(data.observations.checked_at.slice(0, 10)) + " UTC" : "No recorded check"}</div>
  <div class="meta">${r.review ? esc(r.review.date + " · " + r.review.scope) : "Editorial review date unrecorded"}</div>
  <div class="related">${link(repo + "catalog/" + r.section + ".md", "Read section")} <a href="?open=${r.id}">Permalink</a></div></div>`;
   }
