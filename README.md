@@ -2,7 +2,7 @@
 
 A curated global directory of applicant tracking systems, employer career pages, job boards and job search engines.
 
-**[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md)
+**[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
 The December 2026 web edition launched with **178 resources**, **42 individually tagged markets** and **13 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
@@ -76,6 +76,12 @@ python tools/check_links.py
 ```
 
 The network check includes historical links. Use `--active-only` for the current catalog or `--json` for a report with source locations. Review access restrictions manually before removing resources.
+
+## Support Awesome ATS
+
+If this directory helped you find a job board or choose a hiring platform, you can support OSINTech’s work on new sources, link checks and catalogue updates. The directory is free to use. Donations have no influence on which resources are listed or how they appear.
+
+[![Support OSINTech on Buy Me a Coffee](img/buy-me-a-coffee.svg)](https://buymeacoffee.com/osintech)
 
 ## Background
 
