@@ -4,6 +4,7 @@
 
 ## 2026-12-16
 
+- Added optional support for OSINTech through GitHub Sponsor, the README and the web directory. Both website links open Buy Me a Coffee directly. The catalogue loads no donation widget or third-party scripts.
 - Converted 168 resources and 13 supporting references into structured records. All 181 source destinations retained their original sections.
 - Published the first GitHub Pages edition with search, market filters, related products, bookmarks and permanent links. Added daily-use guidance for contributors and automated checks for pull requests.
 - Added Platsbanken, Jobbnorge, Careers@Gov, BrighterMonday Uganda and Fuzu. New research sources cover wages, labor statistics, fraud, internships and sponsorship search. See the [regional](catalog/regions.md), [research](catalog/research.md) and [specialist](catalog/specialties.md) pages.

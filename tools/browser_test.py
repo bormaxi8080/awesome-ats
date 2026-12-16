@@ -14,6 +14,46 @@ class Local(SimpleHTTPRequestHandler):
         pass
 
 
+def check_support(page, url):
+    """Verify the actual links without contacting the payment provider."""
+    target = "https://buymeacoffee.com/osintech"
+    requests = []
+
+    def mock_provider(route):
+        requests.append(route.request.url)
+        route.fulfill(status=200, content_type="text/html", body="<title>Support test</title>")
+
+    page.context.route("https://buymeacoffee.com/**", mock_provider)
+    page.goto(url)
+    header = page.locator("header .support-link")
+    footer = page.locator("section.support a")
+    assert footer.locator("img").evaluate("img => img.complete && img.naturalWidth === 196")
+    for scheme in ("light", "dark"):
+        page.emulate_media(color_scheme=scheme)
+        for width in (320, 390, 480, 481, 671, 800, 801, 1200):
+            page.set_viewport_size({"width": width, "height": 800})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, scheme)
+            assert header.locator("svg").is_visible()
+            assert header.locator("span").is_visible() == (width > 480)
+            for button in (header, footer):
+                assert button.is_visible()
+                assert button.get_attribute("href") == target
+                assert button.get_attribute("target") == "_blank"
+                assert {"noopener", "noreferrer"} <= set(button.get_attribute("rel").split())
+                assert button.get_attribute("aria-label")
+    assert not requests
+    for button in (header, footer):
+        with page.context.expect_page(timeout=5000) as opened:
+            button.click(timeout=5000)
+        tab = opened.value
+        tab.wait_for_url(target, timeout=5000)
+        assert tab.evaluate("window.opener === null")
+        assert tab.evaluate("document.referrer === ''")
+        tab.close()
+    assert requests == [target, target]
+    page.context.unroute("https://buymeacoffee.com/**", mock_provider)
+
+
 def exercise(page, url):
     page.goto(url + "?country=KZ")
     page.wait_for_selector(".rname", timeout=5000)
@@ -75,7 +115,9 @@ if __name__ == "__main__":
             page = browser.new_page()
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
-            exercise(page, f"http://127.0.0.1:{server.server_port}/_site/")
+            url = f"http://127.0.0.1:{server.server_port}/_site/"
+            check_support(page, url)
+            exercise(page, url)
             assert not errors, errors
             browser.close()
         server.shutdown()

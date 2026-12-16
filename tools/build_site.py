@@ -1,7 +1,7 @@
 """Build a self-contained directory for GitHub Pages or offline use."""
 import json
 from datetime import date
-from shutil import copytree
+from shutil import copyfile, copytree
 
 from build_catalog import build
 from validate_data import ROOT, load, records
@@ -18,6 +18,7 @@ def publish(output, data):
             raise ValueError("Unknown change history resource")
     data = dict(data, changes=changes)
     copytree(ROOT / "site", output, dirs_exist_ok=True)
+    copyfile(ROOT / "img/buy-me-a-coffee.svg", output / "assets/buy-me-a-coffee.svg")
     page = output / "index.html"
     stamp = date.fromisoformat(data["updated"]).strftime("%d %b %Y")
     page.write_text(page.read_text(encoding="utf-8").replace("@DATE@", stamp), encoding="utf-8")
