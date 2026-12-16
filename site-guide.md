@@ -28,6 +28,12 @@ python tools/browser_test.py
 
 The test runs a temporary loopback server and a disposable browser profile. It exercises search, relations, persistent bookmarks, deep links, narrow layouts and offline loading.
 
+## Optional support
+
+The repository’s [funding file](.github/FUNDING.yml) sets the GitHub Sponsor destination. Keep the two links in [README](README.md) and the header and footer links in [the site template](site/index.html) in sync. The builder copies the [local badge](img/buy-me-a-coffee.svg) into the published assets. Support links sit outside the resource data, filters and exports.
+
+The WebKit test checks both themes, intercepts the outgoing links locally and verifies that the new tabs have no opener or referrer. The live profile can return HTTP 403 to the automated checker. On 16 December 2026 the OSINTech link opened Maxim Marshak’s support page in DuckDuckGo. Check the recipient in a browser before changing the destination.
+
 ## Reader controls
 
 The **Directory** workflow runs checks on pull requests and pushes to `main`. Only a successful build of `main` can publish the `_site/` artifact. In Settings → Pages the source is GitHub Actions. Only the deployment job has Pages and identity token write permissions. To republish, use Run workflow on `main`. To roll back a content change, revert the offending change and let the workflow rebuild. For network observations see the [link review workflow](tools/README.md).

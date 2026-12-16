@@ -4,6 +4,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from build_site import publish
+from check_links import ROOT
 from validate_data import records
 
 
@@ -18,6 +19,10 @@ class SiteTests(unittest.TestCase):
             self.assertIn("observations", published)
             html = (out / "index.html").read_text(encoding="utf-8")
             self.assertNotIn("@DATE@", html)
+            self.assertEqual(
+                (out / "assets/buy-me-a-coffee.svg").read_bytes(),
+                (ROOT / "img/buy-me-a-coffee.svg").read_bytes(),
+            )
             for name in ["js/catalog.js", "js/app.js", "js/model.js", "assets/styles.css"]:
                 self.assertIn("./" + name, html)
                 self.assertTrue((out / name).is_file())
