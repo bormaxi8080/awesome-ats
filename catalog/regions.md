@@ -73,6 +73,7 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Southeast Asia | [Jobstreet](https://www.jobstreet.com/) · [Glints](https://glints.com/) | Jobstreet links to Malaysia, Singapore, Indonesia and the Philippines. |
 | Singapore | [MyCareersFuture](https://www.mycareersfuture.gov.sg/) · [Careers@Gov](https://www.careers.gov.sg/) | National employment portal and government hiring respectively. |
 | Thailand | [JobThai](https://www.jobthai.com/) · [Jobsdb](https://www.jobsdb.com/) | Local and regional job search. |
+| Vietnam | [Health Vietnam Jobs](https://healthvietnam.com/jobs) | Vietnamese healthcare and medical job board with hospital, clinic, nursing, and pharmacy listings plus gross-to-net salary tools. |
 | Mainland China | [BOSS直聘](https://www.zhipin.com/) | Chinese-language recruitment marketplace. |
 | Hong Kong | [Jobsdb](https://www.jobsdb.com/) | Choose the local edition. |
 | Taiwan | [104人力銀行](https://www.104.com.tw/) | Traditional Chinese job search. |

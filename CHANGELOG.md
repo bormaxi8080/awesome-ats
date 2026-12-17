@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-17
+
+- Added `health-vietnam-jobs` (`VN`, South and East Asia) covering Vietnamese healthcare and medical vacancies with public browsing and gross-to-net salary calculators.
+
 ## 2026-12-16
 
 - Added optional support for OSINTech through GitHub Sponsor, the README and the web directory. Both website links open Buy Me a Coffee directly. The catalogue loads no donation widget or third-party scripts.

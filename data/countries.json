@@ -347,5 +347,13 @@
     "aliases": [
       "Уганда"
     ]
+  },
+  "VN": {
+    "name": "Vietnam",
+    "region": "South and East Asia",
+    "aliases": [
+      "Việt Nam",
+      "Вьетнам"
+    ]
   }
 }

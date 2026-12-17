@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "resources": [
     {
       "id": "workable",
@@ -2766,6 +2766,36 @@
         "date": "2026-12-16",
         "scope": "Public guidance or data overview readable without signing in. Accounts for other features untested."
       }
+    },
+    {
+      "id": "health-vietnam-jobs",
+      "name": "Health Vietnam Jobs",
+      "url": "https://healthvietnam.com/jobs",
+      "summary": "Vietnamese healthcare and medical job board with hospital, clinic, nursing, and pharmacy listings plus gross-to-net salary tools.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "VN"
+      ],
+      "languages": [
+        "Vietnamese"
+      ],
+      "aliases": [
+        "HealthVietnam Jobs"
+      ],
+      "tags": [
+        "browse-without-login",
+        "on-site",
+        "salaries"
+      ],
+      "access": "free",
+      "review": {
+        "date": "2026-12-17",
+        "scope": "Checked public job browsing (3,486 verified listings) via MCP and browser; bare curl user-agents return HTTP 403."
+      },
+      "board_hosts": [
+        "healthvietnam.com"
+      ]
     }
   ],
   "references": [
