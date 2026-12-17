@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-17
+
+- Check license notices, media and dependency files in CI. See the [rights review procedure](.github/RIGHTS_REVIEW.md).
+
 ## 2026-12-16
 
 - Added optional support for OSINTech through GitHub Sponsor, the README and the web directory. Both website links open Buy Me a Coffee directly. The catalogue loads no donation widget or third-party scripts.
