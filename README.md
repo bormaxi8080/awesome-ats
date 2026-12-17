@@ -88,3 +88,7 @@ If this directory helped you find a job board or choose a hiring platform, you c
 [How to choose an ATS and trace a posting](guide.md) · [Earlier guide, comparison notes, market chart and original links](archive/README.md)
 
 The directory was reorganized on 15 December 2026. The historical snapshot retains the original wording and dates.
+
+## Licensing and attribution
+
+Original software is available under [MIT](LICENSE). Original editorial work is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [rights and attribution](RIGHTS.md) for scope, exceptions and a credit example.
