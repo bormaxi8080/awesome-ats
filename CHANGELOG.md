@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.1
+
+- Use the OSINTech mark for shared Awesome ATS links. Keep the donation badge out of image previews.
+
 ## 2026-12-17
 
 - Check license notices, media and dependency files in CI. See the [rights review procedure](.github/RIGHTS_REVIEW.md).

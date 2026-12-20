@@ -977,10 +977,20 @@ summary {
   color: var(--sub);
   line-height: 1.55;
 }
-#atsAtlas .support a,
-#atsAtlas .support img {
-  display: block;
+#atsAtlas .support a {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 196px;
+  height: 48px;
   border-radius: 10px;
+}
+/* Keep the link readable if the decorative badge cannot load. */
+#atsAtlas .support a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("./buy-me-a-coffee.svg") center / contain no-repeat;
 }
 #atsAtlas .support a:hover {
   box-shadow: 0 0 0 3px color-mix(in srgb, #ffdd00 30%, transparent);

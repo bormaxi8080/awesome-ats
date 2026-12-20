@@ -27,7 +27,16 @@ def check_support(page, url):
     page.goto(url)
     header = page.locator("header .support-link")
     footer = page.locator("section.support a")
-    assert footer.locator("img").evaluate("img => img.complete && img.naturalWidth === 196")
+    assert footer.evaluate("""async link => {
+        const badge = new Image();
+        badge.src = getComputedStyle(link, "::after").backgroundImage.slice(5, -2);
+        await badge.decode();
+        return badge.naturalWidth === 196 && link.offsetWidth === 196;
+    }""")
+    preview = "https://bormaxi8080.github.io/awesome-ats/assets/awesome-ats.png"
+    for selector in ('meta[property="og:image"]', 'meta[name="twitter:image"]'):
+        assert page.locator(selector).get_attribute("content") == preview
+    assert not page.locator('img[src*="buy-me-a-coffee"]').count()
     for scheme in ("light", "dark"):
         page.emulate_media(color_scheme=scheme)
         for width in (320, 390, 480, 481, 671, 800, 801, 1200):
