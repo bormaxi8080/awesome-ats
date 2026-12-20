@@ -14,6 +14,22 @@ class Local(SimpleHTTPRequestHandler):
         pass
 
 
+def check_branding(page, url):
+    page.goto(url)
+    preview = "https://bormaxi8080.github.io/awesome-ats/assets/awesome-ats.png"
+    for selector in ('meta[property="og:image"]', 'meta[name="twitter:image"]'):
+        assert page.locator(selector).get_attribute("content") == preview
+    for rel, size in (("icon", 32), ("apple-touch-icon", 180)):
+        icon = page.locator(f'link[rel="{rel}"]')
+        assert icon.get_attribute("sizes") == f"{size}x{size}"
+        assert icon.evaluate("""async link => {
+            const image = new Image();
+            image.src = link.href;
+            await image.decode();
+            return [image.naturalWidth, image.naturalHeight];
+        }""") == [size, size]
+
+
 def check_support(page, url):
     """Verify the actual links without contacting the payment provider."""
     target = "https://buymeacoffee.com/osintech"
@@ -33,9 +49,6 @@ def check_support(page, url):
         await badge.decode();
         return badge.naturalWidth === 196 && link.offsetWidth === 196;
     }""")
-    preview = "https://bormaxi8080.github.io/awesome-ats/assets/awesome-ats.png"
-    for selector in ('meta[property="og:image"]', 'meta[name="twitter:image"]'):
-        assert page.locator(selector).get_attribute("content") == preview
     assert not page.locator('img[src*="buy-me-a-coffee"]').count()
     for scheme in ("light", "dark"):
         page.emulate_media(color_scheme=scheme)
@@ -125,6 +138,7 @@ if __name__ == "__main__":
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
             url = f"http://127.0.0.1:{server.server_port}/_site/"
+            check_branding(page, url)
             check_support(page, url)
             exercise(page, url)
             assert not errors, errors
