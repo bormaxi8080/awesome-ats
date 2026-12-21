@@ -4,6 +4,10 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [ ] Retry UNITY from another network. On 2026-12-21 the Russian page returned HTTP 200 during initial checks and was readable via web search. Later direct requests timed out. The other 32 new destinations returned HTTP 200 on the final pass.
+
+- [x] 2026-12-21 — Check 12 employer destinations and connect five employer portals to student programs. Keep Avito’s corporate portal separate from its classifieds.
+
 - [x] 2026-12-21 — Check HTTPS destinations for two student boards and six employer programs. Use the final VK internship URL.
 - [ ] Revisit intake dates before each recruitment season. Retry Grintern after certificate renewal and check whether SberGraduate redirects to the Sber student portal.
 
@@ -11,7 +15,9 @@ Record evidence and date before changing market, language or access fields. Leav
 - [ ] Check whether DigitalHR, UNITY and StaffLine offer dedicated client vacancy searches separate from their internal hiring.
 
 - [x] 2026-12-21 — Check HTTPS destinations and page titles for 22 new resources. Confirm the Habr feed redirect and Avito’s all-regions destination. Работа.ру selected Almaty in one location. SuperJob sometimes returned a CAPTCHA.
-- [ ] Retry Работа России and T-Bank careers after TLS failures, Huntica after DNS failure, Ozon after repeated redirects and VK after a 404. Confirm canonical destinations before listing.
+- [x] 2026-12-21 — Retest all five deferred destinations. Replace the old VK 404 with team.vk.company/vacancy/ and link its internship program.
+- [ ] Recheck trudvsem.ru (TLS handshake), www.tbank.ru/career/ (untrusted certificate chain) and huntica.ru (DNS failure). Keep certificate validation enabled.
+- [ ] Confirm career.ozon.ru in an ordinary browser. Search could read the page, but direct requests looped or returned an HTTP 403 challenge with session cookies.
 - [ ] Check individual NEWHR searches and freelance payment eligibility before adding country filters to those resources.
 
 - [x] 2026-12-21 — Check seven existing Russian-language entries, both Huntflow editions and the Russian landing pages of hh.kz and hh.uz. Historical cautions remain open.

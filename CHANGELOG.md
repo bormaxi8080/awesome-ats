@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.8
+
+- Add 12 employer portals and connect five of them to student programs. The Russian-language collection now includes 65 resources.
+
 ## 2026-12-21.7
 
 - Add two student job boards and six employer programs. Filter the Graduates collection by language or market and check dates with the employer.

@@ -158,5 +158,30 @@
     "from": "yandex-careers",
     "to": "yandex-internships",
     "label": "Student programs"
+  },
+  {
+    "from": "vk-careers",
+    "to": "vk-internships",
+    "label": "Student programs"
+  },
+  {
+    "from": "avito-careers",
+    "to": "avito-start",
+    "label": "Student programs"
+  },
+  {
+    "from": "sber-careers",
+    "to": "sber-students",
+    "label": "Student programs"
+  },
+  {
+    "from": "nornickel-careers",
+    "to": "nornickel-students",
+    "label": "Student programs"
+  },
+  {
+    "from": "severstal-careers",
+    "to": "severstal-graduates",
+    "label": "Student programs"
   }
 ]

@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Direct employer listings in Russia",
+    "text": "Add 12 employer portals and connect five of them to student programs. The Russian-language collection now includes 65 resources.",
+    "ids": [
+      "vk-careers",
+      "avito-careers",
+      "sber-careers",
+      "nornickel-careers",
+      "severstal-careers"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Internships and graduate roles in Russia",
     "text": "Add two student job boards and six employer programs. Filter the Graduates collection by language or market and check dates with the employer.",
     "ids": [

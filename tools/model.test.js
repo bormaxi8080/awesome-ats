@@ -9,6 +9,8 @@ test("curated routes include their primary sources", () => {
     ["country=RU&type=job-board", "ancor-jobs"],
     ["country=RU&type=job-board", "headhunter-russia"],
     ["country=RU&type=aggregator", "gorodrabot"],
+    ["country=RU&type=employer-careers", "vk-careers"],
+    ["q=Норильский+никель", "nornickel-careers"],
     ["collection=russian-language", "habr"],
     ["collection=russian-language", "newhr"],
     ["country=UG", "fuzu"],

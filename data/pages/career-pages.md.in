@@ -6,7 +6,31 @@ A vendor’s marketing page, a search portal and an employer’s own board serve
 
 ## Direct employer listings
 
-- {{yandex-careers}} — {{yandex-careers:summary}}
+### Russia
+
+Follow a company link for its own vacancies. For internships, check the linked student program and its intake dates.
+
+#### Technology and telecom
+
+- {{yandex-careers}} — {{yandex-careers:summary}} See {{yandex-internships}}.
+- {{vk-careers}} — {{vk-careers:summary}} See {{vk-internships}}.
+- {{mts-careers}} — {{mts-careers:summary}}
+- {{avito-careers}} — {{avito-careers:summary}} See {{avito-start}}.
+- {{2gis-careers}} — {{2gis-careers:summary}}
+- {{kaspersky-careers}} — {{kaspersky-careers:summary}}
+
+#### Banking, retail and e-commerce
+
+- {{sber-careers}} — {{sber-careers:summary}} See {{sber-students}}.
+- {{magnit-careers}} — {{magnit-careers:summary}}
+- {{lamoda-careers}} — {{lamoda-careers:summary}}
+
+#### Industry and construction
+
+- {{nornickel-careers}} — {{nornickel-careers:summary}} See {{nornickel-students}}.
+- {{severstal-careers}} — {{severstal-careers:summary}} See {{severstal-graduates}}.
+- {{sibur-careers}} — {{sibur-careers:summary}}
+- {{samolet-careers}} — {{samolet-careers:summary}}
 
 ## Search across employers
 

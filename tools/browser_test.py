@@ -77,6 +77,13 @@ def exercise(page, url):
     assert "country=RU" in page.url
     page.select_option("#atsKind", "Aggregator")
     assert "Finder" in page.locator(".rname").all_text_contents()
+    for source, target, destination in [
+        ("vk-careers", "vk-internships", "https://internship.vk.company/internship"),
+        ("ancor", "ancor-jobs", "https://ancor.ru/vacancy/"),
+    ]:
+        page.goto(url + "?open=" + source)
+        page.click(f'.details [data-related="{target}"]')
+        assert page.locator(".address a").get_attribute("href") == destination
     page.goto(url + "?open=newhr")
     page.click('.details [data-related="newhr-vacancies"]')
     assert page.locator(".address a").get_attribute("href") == "https://newhr.org/vacancies"

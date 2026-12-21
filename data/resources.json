@@ -3755,6 +3755,267 @@
         "graduates"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "vk-careers",
+      "name": "VK",
+      "url": "https://team.vk.company/vacancy/",
+      "summary": "Browse VK vacancies and filter by team or role.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "ВК",
+        "ВКонтакте",
+        "VK Jobs"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "mts-careers",
+      "name": "МТС",
+      "url": "https://job.mts.ru/vacancies",
+      "summary": "Search openings across MTS businesses and cities in Russia.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "MTS Jobs",
+        "Работа в МТС"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "avito-careers",
+      "name": "Авито — карьера",
+      "url": "https://career.avito.com/",
+      "summary": "Explore roles on Avito’s own teams. The Avito classifieds board lists jobs from other employers.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Avito Careers",
+        "Команда Авито"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "2gis-careers",
+      "name": "2ГИС",
+      "url": "https://job.2gis.ru/",
+      "summary": "Find openings at the mapping service and check the office location.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "2GIS",
+        "ДубльГИС"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "kaspersky-careers",
+      "name": "Лаборатория Касперского",
+      "url": "https://careers.kaspersky.ru/vacancies",
+      "summary": "Review roles at the cybersecurity company by specialization.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Kaspersky Careers",
+        "Касперский"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "sber-careers",
+      "name": "Сбер",
+      "url": "https://rabota.sber.ru/",
+      "summary": "Explore branch, office and technology jobs across the Sber group.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Sber Careers",
+        "Сбербанк"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "magnit-careers",
+      "name": "Магнит",
+      "url": "https://rabota.magnit.ru/",
+      "summary": "Check the selected city before searching store and distribution jobs.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Magnit Jobs"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "lamoda-careers",
+      "name": "Lamoda",
+      "url": "https://job.lamoda.ru/",
+      "summary": "Explore roles in fashion retail, e-commerce and fulfillment.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ламода"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "nornickel-careers",
+      "name": "Норникель",
+      "url": "https://career.nornickel.ru/vacancies/",
+      "summary": "Search production, office and IT roles by work site.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Nornickel",
+        "Норильский никель"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "severstal-careers",
+      "name": "Северсталь",
+      "url": "https://career.severstal.com/vacancies/",
+      "summary": "Compare vacancies by location and business unit.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Severstal"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "sibur-careers",
+      "name": "СИБУР",
+      "url": "https://career.sibur.ru/",
+      "summary": "Find petrochemical industry roles and check the plant or office location.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "SIBUR"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "samolet-careers",
+      "name": "Самолет",
+      "url": "https://career.samolet.ru/",
+      "summary": "Explore openings at the real estate developer across construction and corporate teams.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Samolet",
+        "Группа Самолёт"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [

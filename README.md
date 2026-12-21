@@ -6,7 +6,7 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The directory covers **221 resources**, **43 individually tagged markets** and **15 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **233 resources**, **43 individually tagged markets** and **15 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
@@ -44,6 +44,8 @@ The directory covers **221 resources**, **43 individually tagged markets** and *
 ## Russia and Russian-language resources
 
 Start with [Russian job boards](catalog/regions.md#europe) or [aggregators covering Russia](https://bormaxi8080.github.io/awesome-ats/?country=RU&type=aggregator). For technology roles, compare [Хабр Карьера, GeekJob, getmatch and NEWHR](catalog/specialties.md#russian-language-technology-jobs). Look up the employer on [Хабр and Dream Job](catalog/research.md#research-an-employer).
+
+Explore [direct employer listings in Russia](catalog/career-pages.md#russia) by industry or [filter the employer portals](https://bormaxi8080.github.io/awesome-ats/?country=RU&type=employer-careers).
 
 Compare [student programs in Russia](catalog/specialties.md#student-programs-in-russia) or filter [Russian-language internships and graduate roles](https://bormaxi8080.github.io/awesome-ats/?collection=graduates&lang=Russian).
 

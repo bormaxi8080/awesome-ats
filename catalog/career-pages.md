@@ -6,7 +6,31 @@ A vendor’s marketing page, a search portal and an employer’s own board serve
 
 ## Direct employer listings
 
-- [Яндекс — вакансии](https://yandex.ru/jobs/) — Search Yandex openings directly by team and location. Confirm the hiring city on the job page.
+### Russia
+
+Follow a company link for its own vacancies. For internships, check the linked student program and its intake dates.
+
+#### Technology and telecom
+
+- [Яндекс — вакансии](https://yandex.ru/jobs/) — Search Yandex openings directly by team and location. Confirm the hiring city on the job page. See [Young&&Yandex](https://yandex.ru/yaintern/).
+- [VK](https://team.vk.company/vacancy/) — Browse VK vacancies and filter by team or role. See [Стажировки VK](https://internship.vk.company/internship).
+- [МТС](https://job.mts.ru/vacancies) — Search openings across MTS businesses and cities in Russia.
+- [Авито — карьера](https://career.avito.com/) — Explore roles on Avito’s own teams. The Avito classifieds board lists jobs from other employers. See [Авито Старт](https://start.avito.ru/).
+- [2ГИС](https://job.2gis.ru/) — Find openings at the mapping service and check the office location.
+- [Лаборатория Касперского](https://careers.kaspersky.ru/vacancies) — Review roles at the cybersecurity company by specialization.
+
+#### Banking, retail and e-commerce
+
+- [Сбер](https://rabota.sber.ru/) — Explore branch, office and technology jobs across the Sber group. See [Молодёжный портал Сбера](https://student.sber.ru/).
+- [Магнит](https://rabota.magnit.ru/) — Check the selected city before searching store and distribution jobs.
+- [Lamoda](https://job.lamoda.ru/) — Explore roles in fashion retail, e-commerce and fulfillment.
+
+#### Industry and construction
+
+- [Норникель](https://career.nornickel.ru/vacancies/) — Search production, office and IT roles by work site. See [Норникель — студентам](https://career.nornickel.ru/student/).
+- [Северсталь](https://career.severstal.com/vacancies/) — Compare vacancies by location and business unit. See [Северсталь — молодым специалистам](https://career.severstal.com/directions/graduates/).
+- [СИБУР](https://career.sibur.ru/) — Find petrochemical industry roles and check the plant or office location.
+- [Самолет](https://career.samolet.ru/) — Explore openings at the real estate developer across construction and corporate teams.
 
 ## Search across employers
 
