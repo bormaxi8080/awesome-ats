@@ -2,6 +2,13 @@
 
 [Awesome ATS](../README.md) · [More directories](directories.md) · [Remote roles](remote.md)
 
+## Russian-language technology jobs
+
+- [Хабр Карьера](https://career.habr.com/vacancies) — Search technology jobs by specialization, seniority and location. Check remote work conditions in each listing.
+- [GeekJob](https://geekjob.ru/) — Browse IT and digital roles. Candidates can use an anonymous profile.
+- [getmatch](https://getmatch.ru/) — Explore technology vacancies and compare compensation for similar roles.
+- [NEWHR Vacancies](https://newhr.org/vacancies) — Find open searches and recruiter contacts. Closed assignments appear in a separate list.
+
 ## Startups and early careers
 
 - [Wellfound](https://wellfound.com/jobs) — startup teams and open roles.

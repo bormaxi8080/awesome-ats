@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-21",
+    "title": "22 new resources",
+    "text": "Find jobs on hh.ru and Avito, compare listings across three aggregators and explore engineering teams on Habr. NEWHR connects its recruiting services to vacancies and research.",
+    "ids": [
+      "headhunter-russia",
+      "avito-jobs",
+      "finder-work",
+      "habr",
+      "newhr"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Russia and Russian-language resources",
     "text": "Explore Russia on the map or browse Russian-language resources across markets. Seven existing entries now cover Russia. Huntflow links to its English edition.",
     "ids": [

@@ -10,6 +10,9 @@
 | [Careerjet](https://www.careerjet.com/) | Search by role and location, then follow the source listing. |
 | [Jooble](https://jooble.org/) | Compare postings across sources in the selected country. |
 | [Jora](https://www.jora.com/) | Choose a local search site before entering the job title. |
+| [ГородРабот.ру](https://gorodrabot.ru/) | Search Russian vacancies by city and compare the source links on similar listings. |
+| [Finder](https://finder.work/) | Search vacancies from multiple boards alongside direct employer postings. |
+| [GdeJob](https://gdejob.com/) | Look for local jobs and part-time work across multiple sources in Russia. |
 
 ## Employer career pages
 

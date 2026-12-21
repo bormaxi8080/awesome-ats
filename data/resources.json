@@ -2819,6 +2819,472 @@
         "date": "2026-12-16",
         "scope": "Public guidance or data overview readable without signing in. Accounts for other features untested."
       }
+    },
+    {
+      "id": "headhunter-russia",
+      "name": "HeadHunter Russia (hh.ru)",
+      "url": "https://hh.ru/",
+      "summary": "Search vacancies by city, occupation and work schedule. Check the selected region before comparing results.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Хедхантер",
+        "Хэдхантер",
+        "ХХ.ру",
+        "ХХ ру"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "superjob",
+      "name": "SuperJob",
+      "url": "https://www.superjob.ru/",
+      "summary": "Search jobs and employer profiles by city. Some visits may require a CAPTCHA.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Суперджоб",
+        "Суперджоб.ру"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "avito-jobs",
+      "name": "Авито Работа",
+      "url": "https://www.avito.ru/all/vakansii",
+      "summary": "Browse classifieds for jobs across Russia. Narrow results by locality and shift pattern.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Avito Jobs",
+        "Avito Rabota"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabota-ru",
+      "name": "Работа.ру",
+      "url": "https://www.rabota.ru/",
+      "summary": "Search vacancies by profession and employer. Check the city first. Automatic location selection can take you outside Russia.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Rabota.ru"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "gorodrabot",
+      "name": "ГородРабот.ру",
+      "url": "https://gorodrabot.ru/",
+      "summary": "Search Russian vacancies by city and compare the source links on similar listings.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "GorodRabot",
+        "Город работ"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "finder-work",
+      "name": "Finder",
+      "url": "https://finder.work/",
+      "summary": "Search vacancies from multiple boards alongside direct employer postings.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Файндер"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "gdejob",
+      "name": "GdeJob",
+      "url": "https://gdejob.com/",
+      "summary": "Look for local jobs and part-time work across multiple sources in Russia.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Где Джоб",
+        "ГдеДжоб"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "geekjob",
+      "name": "GeekJob",
+      "url": "https://geekjob.ru/",
+      "summary": "Browse IT and digital roles. Candidates can use an anonymous profile.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Гикджоб",
+        "Гик Джоб"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "getmatch",
+      "name": "getmatch",
+      "url": "https://getmatch.ru/",
+      "summary": "Explore technology vacancies and compare compensation for similar roles.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Гетматч",
+        "Гетмэтч"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "newhr",
+      "name": "NEWHR",
+      "url": "https://newhr.org/",
+      "summary": "Recruiting agency for AI specialists, engineers and technology leaders.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "New HR",
+        "Нью Эйчар"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "newhr-vacancies",
+      "name": "NEWHR Vacancies",
+      "url": "https://newhr.org/vacancies",
+      "summary": "Find open searches and recruiter contacts. Closed assignments appear in a separate list.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии NEWHR"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "newhr-research",
+      "name": "NEWHR Research",
+      "url": "https://newhr.org/research",
+      "summary": "Read technology hiring studies. Check the sample, geography and survey dates in each report.",
+      "type": "Labor data",
+      "section": "research",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Исследования NEWHR"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "habr",
+      "name": "Хабр",
+      "url": "https://habr.com/ru/companies/",
+      "summary": "Find company blogs and read engineering posts to understand the teams behind a vacancy.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Habr",
+        "Хабрахабр",
+        "Habrahabr"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "habr-employers",
+      "name": "Хабр Карьера — компании",
+      "url": "https://career.habr.com/companies",
+      "summary": "Look up technology employers and compare company profiles with their published vacancies.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Habr Career Companies"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "habr-salaries",
+      "name": "Хабр Карьера — зарплаты",
+      "url": "https://career.habr.com/salaries",
+      "summary": "Compare technology salaries by specialization and seniority. Check the period and sample size.",
+      "type": "Labor data",
+      "section": "research",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Habr Salaries",
+        "Зарплаты в IT"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "dream-job",
+      "name": "Dream Job",
+      "url": "https://dreamjob.ru/",
+      "summary": "Compare employee reviews of Russian employers. Check the review date, role and location.",
+      "type": "Career tool",
+      "section": "research",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Дрим Джоб",
+        "Дримджоб"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "huntlee",
+      "name": "Huntlee",
+      "url": "https://huntlee.ru/",
+      "summary": "Track applicants from the first résumé through the offer and review recruiting metrics.",
+      "type": "ATS",
+      "section": "ats",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Хантли"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hrscanner",
+      "name": "HRscanner",
+      "url": "https://www.hrscanner.ru/",
+      "summary": "Online assessments for candidates and employees.",
+      "type": "Assessment",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эйчар Сканер"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "jcat",
+      "name": "JCat",
+      "url": "https://www.jcat.ru/",
+      "summary": "Publish a vacancy on several job boards from one employer account.",
+      "type": "Job distribution",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Джейкет"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "kwork",
+      "name": "Kwork",
+      "url": "https://kwork.ru/",
+      "summary": "Offer packaged freelance services and browse project requests.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Кворк"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "fl-ru",
+      "name": "FL.ru",
+      "url": "https://www.fl.ru/",
+      "summary": "Find freelance projects and contract work by specialization.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фриланс.ру",
+        "ФЛ.ру"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "yandex-careers",
+      "name": "Яндекс — вакансии",
+      "url": "https://yandex.ru/jobs/",
+      "summary": "Search Yandex openings directly by team and location. Confirm the hiring city on the job page.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Yandex Jobs",
+        "Работа в Яндексе"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
@@ -2891,6 +3357,11 @@
       "id": "huntflow-english",
       "name": "Huntflow in English",
       "url": "https://huntflow.ai/"
+    },
+    {
+      "id": "habr-feed",
+      "name": "Habr articles in Russian",
+      "url": "https://habr.com/ru/"
     }
   ]
 }

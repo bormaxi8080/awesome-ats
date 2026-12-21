@@ -12,6 +12,13 @@ A sourcer looks for potential candidates. A recruitment CRM tracks relationships
 | [Bullhorn](https://www.bullhorn.com/products/applicant-tracking-crm/) | Connect client accounts and candidate submissions for staffing teams. |
 
 For a comparison, ask how the product records data sources, communication preferences, retention periods and deletion requests.
+
+## Recruiting services, distribution and assessment
+
+- [NEWHR](https://newhr.org/) — Recruiting agency for AI specialists, engineers and technology leaders.
+- [JCat](https://www.jcat.ru/) — Publish a vacancy on several job boards from one employer account.
+- [HRscanner](https://www.hrscanner.ru/) — Online assessments for candidates and employees.
+
 ## Learning and adjacent tools
 
 - [Tech Sourcing Essentials by Erin Mathew](https://start.me/p/nRgAej/tech-sourcing-essentials) collects technical recruiting tutorials, communities and training.

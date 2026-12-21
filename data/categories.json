@@ -70,5 +70,21 @@
   "Safety guide": {
     "group": "Guides & tools",
     "audience": "Candidates"
+  },
+  "Recruiting agency": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Job distribution": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Assessment": {
+    "group": "Hiring tools",
+    "audience": "Hiring teams"
+  },
+  "Employer careers": {
+    "group": "Job sources",
+    "audience": "Candidates"
   }
 }

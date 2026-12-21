@@ -7,6 +7,9 @@
 | Source | How to interpret it |
 | --- | --- |
 | [Company career pages](career-pages.md) | Confirm an opening, location and requisition number with the employer. |
+| {{habr}} | {{habr:summary}} [Read the Russian feed]({{habr-feed:url}}). |
+| {{habr-employers}} | {{habr-employers:summary}} |
+| {{dream-job}} | {{dream-job:summary}} |
 | {{glassdoor}} | {{glassdoor:summary}} |
 | {{blind}} | {{blind:summary}} |
 | [Job Search on Start.me]({{dean-job-search:url}}) | Explore salary research, negotiation and interview preparation resources. |
@@ -22,6 +25,8 @@ Before uploading a document, check what is stored, whether other providers proce
 
 ## Salary benchmarks and labor market data
 
+- {{habr-salaries}} — {{habr-salaries:summary}}
+- {{newhr-research}} — {{newhr-research:summary}}
 - {{bls-oews}} — {{bls-oews:summary}}
 - {{ilostat}} — {{ilostat:summary}}
 

@@ -19,6 +19,8 @@ Check the **permitted hiring location** separately from **where the work happens
 
 ## Freelance and contract work
 
+- [Kwork](https://kwork.ru/) — Offer packaged freelance services and browse project requests.
+- [FL.ru](https://www.fl.ru/) — Find freelance projects and contract work by specialization.
 - [Workana](https://www.workana.com/) — freelance marketplace with a focus on Latin America.
 - [Freelancer](https://www.freelancer.com/jobs/) — project listings and contests.
 - [Upwork](https://www.upwork.com/freelance-jobs/) — freelance project listings.

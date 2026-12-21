@@ -70,6 +70,18 @@ def check_support(page, url):
 
 
 def exercise(page, url):
+    page.goto(url + "?collection=russian-language")
+    assert page.locator('[data-pick="russian-language"]').get_attribute("aria-pressed") == "true"
+    page.click('[data-go="country"]')
+    page.locator('path[data-market="RU"]').dispatch_event("click")
+    assert "country=RU" in page.url
+    page.select_option("#atsKind", "Aggregator")
+    assert "Finder" in page.locator(".rname").all_text_contents()
+    page.goto(url + "?open=newhr")
+    page.click('.details [data-related="newhr-vacancies"]')
+    assert page.locator(".address a").get_attribute("href") == "https://newhr.org/vacancies"
+    page.goto(url + "?open=huntflow")
+    assert page.locator('.details a[href="https://huntflow.ai/"]').count() == 1
     page.goto(url + "?country=KZ")
     page.wait_for_selector(".rname", timeout=5000)
     assert "Enbek" in page.locator(".rname").all_text_contents()

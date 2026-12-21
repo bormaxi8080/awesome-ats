@@ -4,6 +4,10 @@
 
 A vendor’s marketing page, a search portal and an employer’s own board serve different purposes. Use the candidate-facing link when looking for work.
 
+## Direct employer listings
+
+- [Яндекс — вакансии](https://yandex.ru/jobs/) — Search Yandex openings directly by team and location. Confirm the hiring city on the job page.
+
 ## Search across employers
 
 | Platform | Candidate entry point | What to expect |

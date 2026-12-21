@@ -6,7 +6,7 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The directory covers **178 resources**, **43 individually tagged markets** and **14 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **200 resources**, **43 individually tagged markets** and **15 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
@@ -40,6 +40,12 @@ The directory covers **178 resources**, **43 individually tagged markets** and *
 | Check suspicious offers | [Recruitment fraud guidance](catalog/research.md#recruitment-fraud) |
 | Explore mobility and early careers | [Visa sponsorship](catalog/specialties.md#visa-sponsorship) · [Internships](catalog/specialties.md#internships-and-graduate-roles) |
 | Check an older product name | [Renamed and retired products](catalog/history.md) |
+
+## Russia and Russian-language resources
+
+Start with [Russian job boards](catalog/regions.md#europe) or [aggregators covering Russia](https://bormaxi8080.github.io/awesome-ats/?country=RU&type=aggregator). For technology roles, compare [Хабр Карьера, GeekJob, getmatch and NEWHR](catalog/specialties.md#russian-language-technology-jobs). Look up the employer on [Хабр and Dream Job](catalog/research.md#research-an-employer).
+
+Hiring teams can compare [Russian-language ATS products](catalog/ats.md#russian-language-platforms) and [recruiting services](catalog/sourcing.md#recruiting-services-distribution-and-assessment).
 
 ## Three routes to try
 

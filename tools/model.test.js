@@ -5,6 +5,10 @@ const data = require("../_site/catalog.json");
 const model = createDirectory(data);
 test("curated routes include their primary sources", () => {
   for (const [query, id] of [
+    ["country=RU&type=job-board", "headhunter-russia"],
+    ["country=RU&type=aggregator", "gorodrabot"],
+    ["collection=russian-language", "habr"],
+    ["collection=russian-language", "newhr"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],

@@ -88,5 +88,45 @@
     "from": "huntflow",
     "to": "huntflow-english",
     "label": "English edition"
+  },
+  {
+    "from": "headhunter-russia",
+    "to": "headhunter-kazakhstan",
+    "label": "Other market"
+  },
+  {
+    "from": "headhunter-russia",
+    "to": "headhunter-uzbekistan",
+    "label": "Other market"
+  },
+  {
+    "from": "habr",
+    "to": "habr-feed",
+    "label": "Articles"
+  },
+  {
+    "from": "habr",
+    "to": "habr-career",
+    "label": "Technology jobs"
+  },
+  {
+    "from": "habr-career",
+    "to": "habr-employers",
+    "label": "Employer profiles"
+  },
+  {
+    "from": "habr-career",
+    "to": "habr-salaries",
+    "label": "Salary benchmarks"
+  },
+  {
+    "from": "newhr",
+    "to": "newhr-vacancies",
+    "label": "Open searches"
+  },
+  {
+    "from": "newhr",
+    "to": "newhr-research",
+    "label": "Research"
   }
 ]
