@@ -70,6 +70,9 @@ def check_support(page, url):
 
 
 def exercise(page, url):
+    page.goto(url + "?collection=ru-remote-abroad&country=GE")
+    page.click('[data-openid="findjobs-ge"]')
+    assert page.locator('.details a[href="https://findjobs.ge/ru/vacancies/remote/"]').count() == 1
     page.goto(url + "?collection=ru-internships-abroad&country=GE")
     assert "Andersen Trainee" in page.locator(".rname").all_text_contents()
     assert page.locator('[data-pick="ru-internships-abroad"]').get_attribute("aria-pressed") == "true"
@@ -155,6 +158,9 @@ def exercise(page, url):
         "baiterek-practice",
         "alina-talent-lab",
         "efes-students",
+        "freelance-kz",
+        "erkin-work",
+        "chikchirik",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

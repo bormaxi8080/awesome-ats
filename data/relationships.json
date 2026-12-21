@@ -378,5 +378,30 @@
     "from": "ipoteka-uz",
     "to": "ipoteka-intern",
     "label": "Internships"
+  },
+  {
+    "from": "praca-by",
+    "to": "praca-by-remote",
+    "label": "Praca.by · Remote jobs"
+  },
+  {
+    "from": "delucru",
+    "to": "delucru-remote",
+    "label": "DeLucru.md · Remote jobs"
+  },
+  {
+    "from": "headhunter-azerbaijan",
+    "to": "headhunter-azerbaijan-remote",
+    "label": "HeadHunter Azerbaijan · Remote jobs"
+  },
+  {
+    "from": "findjobs-ge",
+    "to": "findjobs-ge-remote",
+    "label": "FindJobs.ge · Remote jobs"
+  },
+  {
+    "from": "headhunter-kazakhstan",
+    "to": "headhunter-kazakhstan-remote",
+    "label": "HeadHunter Kazakhstan · Remote jobs"
   }
 ]

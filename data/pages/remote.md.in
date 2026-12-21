@@ -24,6 +24,23 @@ Check the **permitted hiring location** separately from **where the work happens
 
 For remote searches on general boards, try {{hh-remote}} or {{superjob-remote}}. Both may open with Moscow selected. Check the city and the employer’s residency requirements.
 
+### Remote searches outside Russia
+
+The market identifies the search page. Confirm where the employer can hire, even for fully remote work. On an existing board, expand its directory entry for the direct remote search.
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Belarus | {{praca-by-remote}} | Search home-based roles across Belarus. |
+| Moldova | {{delucru-remote}} | Compare remote positions across Moldova and check language requirements. |
+| Armenia | {{ita-remote-am}} | Search roles advertised as accessible from Armenia. Check the hiring location on the original posting. |
+| Azerbaijan | {{headhunter-azerbaijan-remote}} | Check location restrictions on remote openings in Azerbaijan. |
+| Georgia | {{findjobs-ge-remote}} | Browse online roles listed for Georgia. Check which city or time zone is required. |
+| Kazakhstan | {{headhunter-kazakhstan-remote}} | The search opens in Almaty. Change the city to compare other areas. |
+| Kyrgyzstan | {{hire-kg}} | Compare online jobs in Kyrgyzstan and check the expected hours. |
+| Tajikistan | {{hh-remote-tj}} | Open the remote search for Tajikistan and confirm where each employer hires. |
+| Turkmenistan | {{hh-remote-tm}} | Check remote postings for Turkmenistan and verify location and contract terms. |
+| Uzbekistan | {{isla-uz}} | Search remote roles in Uzbekistan and compare locations and working hours. |
+
 ## Freelance and contract work
 
 - {{workana}} — freelance marketplace with a focus on Latin America.
@@ -39,5 +56,25 @@ For remote searches on general boards, try {{hh-remote}} or {{superjob-remote}}.
 - {{workspace-tenders}} — {{workspace-tenders:summary}}
 - {{kwork}} — {{kwork:summary}}
 - {{fl-ru}} — {{fl-ru:summary}} See the {{fl-projects}}.
+
+### Freelance marketplaces outside Russia
+
+Check whether a brief requires local attendance. Compare the payment method, currency and project status before sending a proposal.
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Belarus | {{fuzz-by}} | {{fuzz-by:summary}} |
+| Belarus | {{bydoit}} | {{bydoit:summary}} |
+| Moldova | {{freelance-moldova}} | {{freelance-moldova:summary}} |
+| Armenia | {{anqello-am}} | {{anqello-am:summary}} |
+| Azerbaijan | {{scw-az}} | {{scw-az:summary}} |
+| Georgia | {{promfree-ge}} | {{promfree-ge:summary}} |
+| Kazakhstan | {{freelance-kz}} | {{freelance-kz:summary}} |
+| Kazakhstan | {{erkin-work}} | {{erkin-work:summary}} |
+| Kazakhstan | {{chikchirik}} | {{chikchirik:summary}} |
+| Kyrgyzstan | {{freelance-kg}} | {{freelance-kg:summary}} |
+| Tajikistan | {{mohir-tj}} | {{mohir-tj:summary}} |
+| Turkmenistan | {{up-tm}} | {{up-tm:summary}} |
+| Uzbekistan | {{free-uz}} | {{free-uz:summary}} |
 
 Check fees, contract terms and payment arrangements on the platform. A freelance project may have different conditions from a salaried remote role.

@@ -46,6 +46,9 @@ test("curated routes include their primary sources", () => {
     ["collection=graduates&country=GE", "andersen-trainee"],
     ["collection=ru-internships-abroad&country=KG", "dcb-bilim"],
     ["collection=graduates&country=TM", "nexia-intern"],
+    ["collection=ru-remote-abroad&country=GE", "findjobs-ge"],
+    ["collection=russian-abroad&type=freelance&country=AM", "anqello-am"],
+    ["collection=ru-remote-abroad&country=TM", "hh-remote-tm"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -109,6 +112,9 @@ test("exports use filtered resources, remove internal search fields and quote ce
     "baiterek-practice",
     "alina-talent-lab",
     "efes-students",
+    "freelance-kz",
+    "erkin-work",
+    "chikchirik",
   ]);
   assert.ok(!("search" in json[0]));
   assert.match(serialize(selected, "md"), /\[Enbek\]/);

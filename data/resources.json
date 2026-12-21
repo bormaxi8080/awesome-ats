@@ -133,12 +133,16 @@
         "Russian"
       ],
       "aliases": [
-        "Хедхантер Казахстан"
+        "Хедхантер Казахстан",
+        "Удалёнка",
+        "Удалённая работа"
       ],
       "tags": [
         "central-asia",
         "russian-language",
-        "russian-abroad"
+        "russian-abroad",
+        "ru-remote-abroad",
+        "remote"
       ],
       "access": "unknown"
     },
@@ -4648,11 +4652,15 @@
         "Russian"
       ],
       "aliases": [
-        "Праца"
+        "Праца",
+        "Удалёнка",
+        "Удалённая работа"
       ],
       "tags": [
         "russian-language",
-        "russian-abroad"
+        "russian-abroad",
+        "ru-remote-abroad",
+        "remote"
       ],
       "access": "unknown"
     },
@@ -4670,11 +4678,15 @@
         "Russian"
       ],
       "aliases": [
-        "Де Лукру"
+        "Де Лукру",
+        "Удалёнка",
+        "Удалённая работа"
       ],
       "tags": [
         "russian-language",
-        "russian-abroad"
+        "russian-abroad",
+        "ru-remote-abroad",
+        "remote"
       ],
       "access": "unknown"
     },
@@ -4758,11 +4770,15 @@
         "Russian"
       ],
       "aliases": [
-        "Хедхантер Азербайджан"
+        "Хедхантер Азербайджан",
+        "Удалёнка",
+        "Удалённая работа"
       ],
       "tags": [
         "russian-language",
-        "russian-abroad"
+        "russian-abroad",
+        "ru-remote-abroad",
+        "remote"
       ],
       "access": "unknown"
     },
@@ -5052,11 +5068,15 @@
         "Russian"
       ],
       "aliases": [
-        "Тбилиси"
+        "Тбилиси",
+        "Удалёнка",
+        "Удалённая работа"
       ],
       "tags": [
         "russian-language",
-        "russian-abroad"
+        "russian-abroad",
+        "ru-remote-abroad",
+        "remote"
       ],
       "access": "unknown"
     },
@@ -6854,6 +6874,441 @@
         "ru-internships-abroad"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "fuzz-by",
+      "name": "Fuzz.by",
+      "url": "https://fuzz.by/",
+      "summary": "Filter client requests by trade. Online work and local household services share the same board.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фазз",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "bydoit",
+      "name": "ByDoIt",
+      "url": "https://by.doit.by/",
+      "summary": "Find short assignments or offer services as an independent contractor in Belarus.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Самозанятые",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "freelance-moldova",
+      "name": "Freelance Moldova",
+      "url": "https://freelance-moldova.com/jobs",
+      "summary": "Browse client briefs and check how payment will be arranged directly with the customer.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фриланс Молдова",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "anqello-am",
+      "name": "Anqello Armenia",
+      "url": "https://www.anqello.com/ru/freelance-jobs-armenia",
+      "summary": "Start with the Armenia guide and follow the freelance search for design, marketing and software projects.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Анкелло",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "scw-az",
+      "name": "SCW-Freelance",
+      "url": "https://fl.scw.az/",
+      "summary": "Offer services in design, development or translation and review the terms for payments in manat.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фриланс Азербайджан",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "promfree-ge",
+      "name": "PROMFREE",
+      "url": "https://promfree.ge/ru/orders",
+      "summary": "Search service requests in Georgia and agree on scope and payment directly with the client.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Промфри",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "freelance-kz",
+      "name": "Freelance.kz",
+      "url": "https://freelance.kz/ru/jobs/all",
+      "summary": "Browse client projects by skill and check whether the budget covers a task or an entire project.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фриланс Казахстан",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "erkin-work",
+      "name": "Erkin Work",
+      "url": "https://erkinwork.kz/ru/",
+      "summary": "Explore service categories and freelance profiles for technology and business work.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Еркін",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "chikchirik",
+      "name": "ChikChirik",
+      "url": "https://chikchirik.kz/",
+      "summary": "App for creative assignments in video, photography, design and social media. Confirm whether a shoot requires travel.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "ЧикЧирик",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "freelance-kg",
+      "name": "Фриланс КГ",
+      "url": "https://freelance.kg/orders",
+      "summary": "Browse client tasks in Kyrgyzstan. The project list requires JavaScript.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Freelance.kg",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "mohir-tj",
+      "name": "Mohir",
+      "url": "https://mohir.tj/jobs",
+      "summary": "Compare project budgets, required skills and work arrangements for freelance briefs in Tajikistan.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Мохир",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "up-tm",
+      "name": "UP Ecosystem",
+      "url": "https://up-tm.com/",
+      "summary": "The Turkmenistan platform combines services, freelancer profiles and vacancies. Choose the services section for project work.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фриланс Туркменистан",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "free-uz",
+      "name": "Free.uz",
+      "url": "https://free.uz/ru/jobs/all",
+      "summary": "Browse project requests in Uzbekistan and check the status. Completed orders also appear in the feed.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фриланс Узбекистан",
+        "Фриланс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ita-remote-am",
+      "name": "ITA Jobs",
+      "url": "https://jobs.ita.am/ru/vacancies/remote",
+      "summary": "Search roles advertised as accessible from Armenia. Check the hiring location on the original posting.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Удалёнка",
+        "Удалённая работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-remote-abroad",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hire-kg",
+      "name": "Hire.kg",
+      "url": "https://hire.kg/ru/rabota-online",
+      "summary": "Compare online jobs in Kyrgyzstan and check the expected hours.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Удалёнка",
+        "Удалённая работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-remote-abroad",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hh-remote-tj",
+      "name": "HeadHunter Tajikistan",
+      "url": "https://tajikistan.hh.ru/vacancies/udalennaya_rabota",
+      "summary": "Open the remote search for Tajikistan and confirm where each employer hires.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Удалёнка",
+        "Удалённая работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-remote-abroad",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hh-remote-tm",
+      "name": "HeadHunter Turkmenistan",
+      "url": "https://turkmenistan.hh.ru/vacancies/udalennaya_rabota",
+      "summary": "Check remote postings for Turkmenistan and verify location and contract terms.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Удалёнка",
+        "Удалённая работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-remote-abroad",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "isla-uz",
+      "name": "Işla",
+      "url": "https://isla.uz/ru/udalennaya-rabota",
+      "summary": "Search remote roles in Uzbekistan and compare locations and working hours.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Удалёнка",
+        "Удалённая работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-remote-abroad",
+        "remote"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
@@ -6981,6 +7436,31 @@
       "id": "ishkop-sources",
       "name": "Ishkop.uz listing sources",
       "url": "https://ishkop.uz/about"
+    },
+    {
+      "id": "praca-by-remote",
+      "name": "Praca.by · Remote jobs",
+      "url": "https://praca.by/rabota-na-domu/"
+    },
+    {
+      "id": "delucru-remote",
+      "name": "DeLucru.md · Remote jobs",
+      "url": "https://www.delucru.md/ru/jobs/remote"
+    },
+    {
+      "id": "headhunter-azerbaijan-remote",
+      "name": "HeadHunter Azerbaijan · Remote jobs",
+      "url": "https://hh1.az/vacancies/udalennaya_rabota"
+    },
+    {
+      "id": "findjobs-ge-remote",
+      "name": "FindJobs.ge · Remote jobs",
+      "url": "https://findjobs.ge/ru/vacancies/remote/"
+    },
+    {
+      "id": "headhunter-kazakhstan-remote",
+      "name": "HeadHunter Kazakhstan · Remote jobs",
+      "url": "https://almaty.hh.kz/vacancies/udalennaya_rabota"
     }
   ]
 }

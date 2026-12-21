@@ -102,6 +102,7 @@
       "telegram": "Telegram jobs",
       "ru-regions": "Russia · Regions",
       "ru-internships-abroad": "Стажировки вне РФ",
+      "ru-remote-abroad": "Удалёнка вне РФ",
       "russian-abroad": "Russian outside RU",
       "russian-language": "Russian · Русский",
       "browse-without-login": "Public browsing",

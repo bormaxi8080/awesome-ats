@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Verify ten remote search destinations and 13 freelance platforms. Check city defaults, closed projects and onsite service categories.
+- [ ] Revisit Mezgil Kyzmat when active projects appear. Jobber.md dropped its remote filter, so confirm a stable search URL before adding it.
+
 - [x] 2026-12-21 — Repeat the HTTPS check using the 52 new URLs from the built catalogue. All returned HTTP 200. A successful request does not establish that an intake or vacancy remains open.
 - [x] 2026-12-21 — Check program descriptions and locations for 16 Russian-language destinations. Verify Tbilisi and Batumi on the Andersen trainee page and the university route at Converse Bank.
 - [ ] Revisit maib’s student portal for a new intake. Its internship page showed a closed program. Recheck Ipoteka Bank when the 2026 campaign ends.

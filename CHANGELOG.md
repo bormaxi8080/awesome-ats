@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.18
+
+- Add 13 freelance platforms and five remote job sources. Link five existing boards directly to their remote results. Both routes cover ten markets.
+
 ## 2026-12-21.17
 
 - Add 16 internships and student placement programs. Follow links from 15 employers or filter the collection by country. Andersen lists several markets on one application page.
