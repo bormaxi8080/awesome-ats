@@ -6,7 +6,7 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The directory covers **300 resources**, **48 individually tagged markets** and **25 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **313 resources**, **48 individually tagged markets** and **25 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
@@ -50,6 +50,8 @@ The directory covers **300 resources**, **48 individually tagged markets** and *
 - Find boards in [Belarus and Moldova](catalog/regions.md#europe) or the [South Caucasus and Central Asia](catalog/regions.md#caucasus-and-central-asia).
 - [Compare aggregators](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=aggregator) and check the original employer listing.
 - [Browse agencies by market](catalog/sourcing.md#recruiting-agencies-outside-russia) or [filter the agency directory](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=recruiting-agency).
+
+- Browse [local Telegram vacancy feeds](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=telegram-channel) or search by handle, for example `@tashjobs`.
 
 ### Russia and cross-border resources
 

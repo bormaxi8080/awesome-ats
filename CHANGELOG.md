@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.15
+
+- Add 13 public Telegram feeds covering nine markets, including separate searches for Tbilisi and Batumi. Search by city or channel handle.
+
 ## 2026-12-21.14
 
 - Add 13 agencies and three vacancy boards. Follow local searches from ANCOR in Belarus and Kazakhstan and Tanger in Armenia. Distinguish recruitment markets from destination countries.

@@ -15,6 +15,26 @@ Open the public feed to check the date and location. Some channels mix vacancies
 
 The December 2026 check covered recent posts. Individual vacancies can close and channel ownership can change.
 
+### Local Telegram feeds outside Russia
+
+Use the city or the channel handle to find a feed. Check whether a post quotes pay per shift or per month and whether the employer gives a work address.
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Belarus | [Работа Беларусь](https://t.me/s/FindWorkBY) | Browse hiring notices from Belarusian employers, including hospitality openings. |
+| Belarus | [Работа Минск](https://t.me/s/jobsbelarus) | Minsk jobs and part-time work. Compare employer names and experience requirements. |
+| Moldova | [Munca în Chișinău](https://t.me/s/muncainchisinau) | Local hiring and short shifts in Chișinău. Posts appear in Russian and Romanian. |
+| Armenia | [Вакансии в Армении](https://t.me/s/jobs_inarmenia) | Search Armenian vacancies, including service roles in Yerevan. |
+| Azerbaijan | [Вакансии в Баку](https://t.me/s/baku_rabotae) | Browse Baku retail and service jobs. Some employers negotiate pay. |
+| Georgia | [Работа в Тбилиси](https://t.me/s/gruziatbi_vakansii) | Compare Tbilisi jobs by district and schedule. |
+| Georgia | [Работа в Батуми](https://t.me/s/gruziabat_vakansii) | Batumi openings, including field sales and customer-facing work. |
+| Kazakhstan | [JobKZ](https://t.me/s/jobkz_1) | Search professional roles across Kazakhstan, from engineering to sales. |
+| Kazakhstan | [Алматы работа и вакансии](https://t.me/s/alajob) | Almaty vacancies and shift work. The channel also carries unrelated ads. |
+| Kyrgyzstan | [Jobs.bish](https://t.me/s/jobslbish) | Look for shop and service jobs in Bishkek and check shift hours. |
+| Tajikistan | [Работа в Таджикистане](https://t.me/s/workintj) | Compare advertised employers in accounting, sales and technology. |
+| Uzbekistan | [Tash Jobs](https://t.me/s/tashjobs) | Tashkent listings from local businesses and production teams. |
+| Uzbekistan | [CareerUz](https://t.me/s/careeruz) | Browse Tashkent roles including marketing and social media work. |
+
 ### General and agency listings
 
 - [Finder.work — вакансии](https://t.me/s/theyseeku) — Browse jobs across occupations and compare the role with the listing on Finder.

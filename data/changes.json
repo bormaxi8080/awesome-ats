@@ -1,6 +1,17 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Telegram vacancies across nine markets",
+    "text": "Add 13 public Telegram feeds covering nine markets, including separate searches for Tbilisi and Batumi. Search by city or channel handle.",
+    "ids": [
+      "tg-gruziatbi-vakansii",
+      "tg-gruziabat-vakansii",
+      "tg-jobkz-1",
+      "tg-tashjobs"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Recruiting agencies and client vacancies",
     "text": "Add 13 agencies and three vacancy boards. Follow local searches from ANCOR in Belarus and Kazakhstan and Tanger in Armenia. Distinguish recruitment markets from destination countries.",
     "ids": [

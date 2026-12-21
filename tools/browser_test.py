@@ -139,6 +139,8 @@ def exercise(page, url):
         "ancor-kz",
         "ancor-kz-jobs",
         "branson-central-asia",
+        "tg-jobkz-1",
+        "tg-alajob",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

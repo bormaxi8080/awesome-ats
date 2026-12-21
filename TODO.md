@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check 13 public Telegram feeds for recent Russian-language job posts. Keep one of two Tbilisi feeds that repeat the same ads.
+- [ ] Find a current Russian-language vacancy feed for Turkmenistan. The ORLAN preview showed an earlier job fair. A similarly named test channel did not establish local coverage.
+
 - [x] 2026-12-21 — Recheck the built collection. All 47 entries and six related links returned HTTP 200. hh.kz selected Almaty.
 - [x] 2026-12-21 — Check 13 agency pages and three vacancy boards. Branson lists Tajikistan as a sourcing market for European roles.
 - [ ] Find a dedicated agency with a Russian-language page for domestic hiring in Tajikistan. Check Orlan’s vacancy list again when listings appear. Keep its recruitment service searchable.

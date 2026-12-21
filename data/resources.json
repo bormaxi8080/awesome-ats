@@ -5559,6 +5559,338 @@
         "central-asia"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "tg-findworkby",
+      "name": "Работа Беларусь",
+      "url": "https://t.me/s/FindWorkBY",
+      "summary": "Browse hiring notices from Belarusian employers, including hospitality openings.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@FindWorkBY",
+        "Телеграм",
+        "Беларусь"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-jobsbelarus",
+      "name": "Работа Минск",
+      "url": "https://t.me/s/jobsbelarus",
+      "summary": "Minsk jobs and part-time work. Compare employer names and experience requirements.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@jobsbelarus",
+        "Телеграм",
+        "Минск"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-muncainchisinau",
+      "name": "Munca în Chișinău",
+      "url": "https://t.me/s/muncainchisinau",
+      "summary": "Local hiring and short shifts in Chișinău. Posts appear in Russian and Romanian.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@muncainchisinau",
+        "Телеграм",
+        "Кишинёв",
+        "Кишинев"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-jobs-inarmenia",
+      "name": "Вакансии в Армении",
+      "url": "https://t.me/s/jobs_inarmenia",
+      "summary": "Search Armenian vacancies, including service roles in Yerevan.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@jobs_inarmenia",
+        "Телеграм",
+        "Ереван"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-baku-rabotae",
+      "name": "Вакансии в Баку",
+      "url": "https://t.me/s/baku_rabotae",
+      "summary": "Browse Baku retail and service jobs. Some employers negotiate pay.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@baku_rabotae",
+        "Телеграм",
+        "Баку"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-gruziatbi-vakansii",
+      "name": "Работа в Тбилиси",
+      "url": "https://t.me/s/gruziatbi_vakansii",
+      "summary": "Compare Tbilisi jobs by district and schedule.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@gruziatbi_vakansii",
+        "Телеграм",
+        "Тбилиси"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-gruziabat-vakansii",
+      "name": "Работа в Батуми",
+      "url": "https://t.me/s/gruziabat_vakansii",
+      "summary": "Batumi openings, including field sales and customer-facing work.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@gruziabat_vakansii",
+        "Телеграм",
+        "Батуми"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-jobkz-1",
+      "name": "JobKZ",
+      "url": "https://t.me/s/jobkz_1",
+      "summary": "Search professional roles across Kazakhstan, from engineering to sales.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@jobkz_1",
+        "Телеграм",
+        "Астана"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-alajob",
+      "name": "Алматы работа и вакансии",
+      "url": "https://t.me/s/alajob",
+      "summary": "Almaty vacancies and shift work. The channel also carries unrelated ads.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@alajob",
+        "Телеграм",
+        "Алматы"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-jobslbish",
+      "name": "Jobs.bish",
+      "url": "https://t.me/s/jobslbish",
+      "summary": "Look for shop and service jobs in Bishkek and check shift hours.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@jobslbish",
+        "Телеграм",
+        "Бишкек"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-workintj",
+      "name": "Работа в Таджикистане",
+      "url": "https://t.me/s/workintj",
+      "summary": "Compare advertised employers in accounting, sales and technology.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@workintj",
+        "Телеграм",
+        "Душанбе"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-tashjobs",
+      "name": "Tash Jobs",
+      "url": "https://t.me/s/tashjobs",
+      "summary": "Tashkent listings from local businesses and production teams.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@tashjobs",
+        "Телеграм",
+        "Ташкент"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-careeruz",
+      "name": "CareerUz",
+      "url": "https://t.me/s/careeruz",
+      "summary": "Browse Tashkent roles including marketing and social media work.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@careeruz",
+        "Телеграм",
+        "Ташкент"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "telegram"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
