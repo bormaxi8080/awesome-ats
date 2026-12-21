@@ -14,6 +14,22 @@
 | {{finder-work}} | {{finder-work:summary}} |
 | {{gdejob}} | {{gdejob:summary}} |
 
+### Russian-language search across markets
+
+Follow the source link and compare employer, city and posting date before counting two results as distinct openings.
+
+| Market | Search engine | Coverage |
+| --- | --- | --- |
+| Belarus | {{belmeta}} | {{belmeta:summary}} [Sources]({{belmeta-sources:url}}). |
+| Belarus | {{finder-by}} | {{finder-by:summary}} |
+| Georgia | {{findjobs-ge}} | {{findjobs-ge:summary}} [Sources]({{findjobs-ge-sources:url}}). |
+| Kazakhstan | {{qyzmet}} | {{qyzmet:summary}} [Sources]({{qyzmet-sources:url}}). |
+| Kazakhstan | {{finder-kz}} | {{finder-kz:summary}} |
+| Kazakhstan | {{staffing-kz}} | {{staffing-kz:summary}} |
+| Kyrgyzstan | {{finder-kg}} | {{finder-kg:summary}} |
+| Kyrgyzstan | {{staffing-kg}} | {{staffing-kg:summary}} |
+| Uzbekistan | {{ishkop}} | {{ishkop:summary}} [Sources]({{ishkop-sources:url}}). |
+
 ## Employer career pages
 
 | Search service | Coverage and access |

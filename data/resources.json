@@ -4993,6 +4993,210 @@
         "central-asia"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "belmeta",
+      "name": "Belmeta",
+      "url": "https://belmeta.com/",
+      "summary": "Search Belarusian job sites together and follow the original posting.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Белмета"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "finder-by",
+      "name": "Finder Belarus",
+      "url": "https://by.finder.work/",
+      "summary": "Compare board listings, employer sites and public employment sources in Belarus.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Файндер Беларусь"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "findjobs-ge",
+      "name": "FindJobs.ge",
+      "url": "https://findjobs.ge/ru/",
+      "summary": "Search Georgian boards and employer pages. Select direct listings to see only jobs posted on the platform.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Тбилиси"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "qyzmet",
+      "name": "Qyzmet.kz",
+      "url": "https://qyzmet.kz/",
+      "summary": "Search vacancies from several Kazakhstani sites by city or profession.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Қызмет"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "finder-kz",
+      "name": "Finder Kazakhstan",
+      "url": "https://kz.finder.work/",
+      "summary": "Trace openings from employers, public employment services and job boards to the original source.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Файндер Казахстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "staffing-kz",
+      "name": "Staffing Kazakhstan",
+      "url": "https://staffing.kz/",
+      "summary": "Search vacancies collected from employer career pages in Kazakhstan.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Стаффинг Казахстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "finder-kg",
+      "name": "Finder Kyrgyzstan",
+      "url": "https://kg.finder.work/",
+      "summary": "Compare public employment sources, job boards and employers across Kyrgyzstan.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Файндер Кыргызстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "staffing-kg",
+      "name": "Staffing Kyrgyzstan",
+      "url": "https://staffing.kz/kg",
+      "summary": "Find jobs on Kyrgyz employers’ career sites through this country-specific search.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Стаффинг Кыргызстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ishkop",
+      "name": "Ishkop.uz",
+      "url": "https://ishkop.uz/",
+      "summary": "Search Uzbek job sites together and check the original vacancy for application details.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ишкоп"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
@@ -5100,6 +5304,26 @@
       "id": "hr-ge-home",
       "name": "HR.ge homepage",
       "url": "https://www.hr.ge/"
+    },
+    {
+      "id": "belmeta-sources",
+      "name": "Belmeta listing sources",
+      "url": "https://belmeta.com/about"
+    },
+    {
+      "id": "findjobs-ge-sources",
+      "name": "FindJobs.ge listing sources",
+      "url": "https://findjobs.ge/ru/terms/"
+    },
+    {
+      "id": "qyzmet-sources",
+      "name": "Qyzmet.kz listing sources",
+      "url": "https://qyzmet.kz/about"
+    },
+    {
+      "id": "ishkop-sources",
+      "name": "Ishkop.uz listing sources",
+      "url": "https://ishkop.uz/about"
     }
   ]
 }

@@ -56,6 +56,8 @@ Search by city in Russian or English. The public service in St Petersburg also p
 
 ## Caucasus and Central Asia
 
+See also [Russian-language search engines](search.md#russian-language-search-across-markets) for Georgia, Kazakhstan, Kyrgyzstan and Uzbekistan.
+
 | Market | Sources | Distinction |
 | --- | --- | --- |
 | Armenia | [staff.am](https://staff.am/ru) · [CareerCenter.am](https://careercenter.am/ru) · [HR.am](https://www.hr.am/ru/) | Russian interfaces. [Default staff.am edition](https://staff.am/). |

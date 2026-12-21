@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check nine aggregators against their descriptions of listing sources. Link the source policies of Belmeta, FindJobs.ge, Qyzmet and Ishkop.
+- [ ] Recheck local Jooble and Careerjet editions and JobSpider Armenia when public previews are accessible. Verify the actual interface language before inclusion.
+
 - [x] 2026-12-21 — Check Russian pages across ten markets and preserve the original staff.am and HR.ge destinations.
 - [ ] Revisit Joblist.md after maintenance. Verify a Russian search experience on Boss.az before assigning a language. Confirm each posting’s language independently.
 

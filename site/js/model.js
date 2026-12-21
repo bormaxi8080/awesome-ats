@@ -64,12 +64,16 @@ function createDirectory(data) {
     return params.toString();
   }
   function filter(s, saved) {
-    const terms = normalize(s.q.trim()).split(/\s+/).filter(Boolean);
+    // A standalone uppercase market code must not match another market’s domain.
+    const query = s.q.trim();
+    const code = /^[A-Z]{2}$/.test(query) && markets[query] ? query : "";
+    const terms = code ? [] : normalize(query).split(/\s+/).filter(Boolean);
     const list = rows.filter(
       (r) =>
         (!saved || saved.has(r.id)) &&
         (!s.type || r.type === s.type) &&
         (!s.country || r.markets.includes(s.country)) &&
+        (!code || r.markets.includes(code)) &&
         (!s.group || s.group === r.group) &&
         (!s.lang || r.languages.includes(s.lang)) &&
         (!s.access || r.access === s.access) &&

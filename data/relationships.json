@@ -233,5 +233,45 @@
     "from": "headhunter-kazakhstan",
     "to": "headhunter-kyrgyzstan",
     "label": "Other market"
+  },
+  {
+    "from": "belmeta",
+    "to": "belmeta-sources",
+    "label": "Belmeta listing sources"
+  },
+  {
+    "from": "finder-work",
+    "to": "finder-by",
+    "label": "Other market"
+  },
+  {
+    "from": "findjobs-ge",
+    "to": "findjobs-ge-sources",
+    "label": "FindJobs.ge listing sources"
+  },
+  {
+    "from": "qyzmet",
+    "to": "qyzmet-sources",
+    "label": "Qyzmet.kz listing sources"
+  },
+  {
+    "from": "finder-work",
+    "to": "finder-kz",
+    "label": "Other market"
+  },
+  {
+    "from": "finder-work",
+    "to": "finder-kg",
+    "label": "Other market"
+  },
+  {
+    "from": "ishkop",
+    "to": "ishkop-sources",
+    "label": "Ishkop.uz listing sources"
+  },
+  {
+    "from": "staffing-kz",
+    "to": "staffing-kg",
+    "label": "Other market"
   }
 ]

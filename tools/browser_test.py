@@ -70,6 +70,10 @@ def check_support(page, url):
 
 
 def exercise(page, url):
+    page.goto(url + "?collection=russian-abroad&country=GE&type=aggregator")
+    assert "FindJobs.ge" in page.locator(".rname").all_text_contents()
+    page.click('[data-openid="findjobs-ge"]')
+    assert page.locator(".address a").get_attribute("href") == "https://findjobs.ge/ru/"
     page.goto(url + "?collection=ru-regions&q=Тюмень")
     assert "Работа 72" in page.locator(".rname").all_text_contents()
     page.goto(url + "?collection=telegram")
@@ -128,6 +132,9 @@ def exercise(page, url):
         "headhunter-kazakhstan",
         "tg-it-vacancy-relocation",
         "rabota-kz",
+        "qyzmet",
+        "finder-kz",
+        "staffing-kz",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

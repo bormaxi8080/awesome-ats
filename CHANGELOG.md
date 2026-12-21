@@ -2,6 +2,11 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.13
+
+- Match standalone uppercase country codes to market tags. The Kyrgyz section of staffing.kz now appears under `KG` even though its domain ends in .kz.
+- Compare nine aggregators across Belarus, Georgia, Kazakhstan, Kyrgyzstan and Uzbekistan. Country editions of Finder and Staffing link to each other.
+
 ## 2026-12-21.12
 
 - Add 17 job boards and vacancy sections. Open staff.am and HR.ge directly in Russian. Five new country filters cover Belarus, Moldova, Kyrgyzstan, Tajikistan and Turkmenistan.
