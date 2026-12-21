@@ -2,6 +2,12 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.4
+
+- Align the directory palette and fonts with the OSINTech design tokens. Document Codebase Memory setup for contributors.
+
+- Explore Russia on the map or browse Russian-language resources across markets. Seven existing entries now cover Russia. Huntflow links to its English edition.
+
 ## 2026-12-21.3
 
 - Use the OSINTech Yellow badge in the README and directory. Verify the local artwork and new-tab links before publishing.

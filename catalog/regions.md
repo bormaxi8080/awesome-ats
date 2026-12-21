@@ -36,7 +36,7 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Poland | [Pracuj.pl](https://www.pracuj.pl/) | General job board. |
 | Czechia | [Jobs.cz](https://www.jobs.cz/) | General job board. |
 | Ukraine | [Work.ua](https://www.work.ua/) | Nationwide search. |
-| Russian-language technology market | [Хабр Карьера](https://career.habr.com/vacancies) | Technology roles. Check the location in each posting. |
+| Russia | [Хабр Карьера](https://career.habr.com/vacancies) | Search technology jobs by specialization, seniority and location. Check remote work conditions in each listing. |
 
 ## Caucasus and Central Asia
 

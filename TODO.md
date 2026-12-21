@@ -4,6 +4,8 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check seven existing Russian-language entries, both Huntflow editions and the Russian landing pages of hh.kz and hh.uz. Historical cautions remain open.
+
 - [ ] Check the current coverage, filtering claims and privacy terms for ZeroGhostJobs using a small sample of original postings. Preserve the PR attribution. Avoid personal data.
 - [ ] Revisit the historical cautions for E-Staff, SberPodbor and Talantix. Find original sources and dates before changing the wording.
 - [ ] Check the YC company directory and jobs.ac.uk in an interactive browser. Verify useful outbound destinations before inclusion.

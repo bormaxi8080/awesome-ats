@@ -73,3 +73,13 @@ test("exact public hosting domains only", () => {
   ])
     assert.equal(model.identify(raw), null);
 });
+
+test("Russian editions and the Russian market filter independently", () => {
+  const editions = hits("collection=russian-language");
+  assert.deepEqual(editions, hits("lang=Russian"));
+  assert.ok(editions.includes("enbek"));
+  assert.ok(!hits("country=RU").includes("enbek"));
+  assert.ok(hits("country=RU").includes("habr-career"));
+  assert.ok(hits("q=Россия").includes("huntflow"));
+  assert.deepEqual(hits("q=huntflow.ai"), ["huntflow"]);
+});

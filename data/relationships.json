@@ -83,5 +83,10 @@
     "from": "brightermonday",
     "to": "brightermonday-uganda",
     "label": "Uganda edition"
+  },
+  {
+    "from": "huntflow",
+    "to": "huntflow-english",
+    "label": "English edition"
   }
 ]

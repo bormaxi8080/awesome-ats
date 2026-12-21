@@ -68,9 +68,9 @@ These Russian-language entries are grouped by market context. Language alone can
 | Product | Focus |
 | --- | --- |
 | [E-Staff](https://e-staff.ru/) | Recruiting automation, including cloud and on-premises options. |
-| [FriendWork](https://friend.work/) | Manage candidates, vacancies and recruiting clients. |
-| [Huntflow](https://huntflow.ru/) | Candidate database and applicant tracking. |
-| [Potok Recruitment](https://potok.io/recruitment/) | Recruiting and hiring workflow automation. |
+| [FriendWork](https://friend.work/) | Track applicants and vacancies across recruiting teams and client projects. |
+| [Huntflow](https://huntflow.ru/) | Candidate tracking and interview scheduling. [English edition](https://huntflow.ai/). |
+| [Potok Recruitment](https://potok.io/recruitment/) | Manage hiring pipelines and coordinate candidate reviews with hiring managers. |
 | [SberPodbor](https://sberpodbor.ru/) | Recruiting CRM. Historical caution applies, see below. |
 | [Talantix](https://talantix.ru/) | Recruiting CRM. Historical caution applies, see below. |
 

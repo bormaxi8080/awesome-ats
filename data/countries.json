@@ -347,5 +347,15 @@
     "aliases": [
       "Уганда"
     ]
+  },
+  "RU": {
+    "name": "Russia",
+    "region": "Europe",
+    "aliases": [
+      "Россия",
+      "РФ",
+      "Российская Федерация",
+      "Russian Federation"
+    ]
   }
 }

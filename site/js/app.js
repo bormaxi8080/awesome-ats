@@ -99,6 +99,7 @@
       "osint-media": "OSINT & media",
       "start-me": "Start.me",
       "central-asia": "Central Asia",
+      "russian-language": "Russian · Русский",
       "browse-without-login": "Public browsing",
       "on-site": "On-site",
       "public-sector": "Public sector",

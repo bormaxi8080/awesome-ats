@@ -6,13 +6,14 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The December 2026 web edition launched with **178 resources**, **42 individually tagged markets** and **13 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **178 resources**, **43 individually tagged markets** and **14 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
 ## Explore the web edition
 
 - Press `/` to search names, domains and aliases. Try `RecruiterBox`, `Казахстан` or `Start.me`.
+- Explore [Russia](https://bormaxi8080.github.io/awesome-ats/?country=RU) or [Russian-language resources across markets](https://bormaxi8080.github.io/awesome-ats/?collection=russian-language).
 - Open [Kazakhstan](https://bormaxi8080.github.io/awesome-ats/?country=KZ), [aggregators](https://bormaxi8080.github.io/awesome-ats/?type=aggregator), [Start.me collections](https://bormaxi8080.github.io/awesome-ats/?collection=start-me) or [OSINT and media](https://bormaxi8080.github.io/awesome-ats/?collection=osint-media). Copy the address to share a filter.
 - Choose **Trace a listing** and paste a public hostname such as `jobs.ashbyhq.com`. The [host lookup](catalog/career-pages.md#identify-a-hosted-board) runs locally. Use the dedicated field to keep the input out of shared filters.
 - Expand [Workable](https://bormaxi8080.github.io/awesome-ats/?open=workable) and follow its connection to the candidate portal. Compare up to four entries, bookmark a shortlist on this device or export all filtered results as CSV, JSON or Markdown.

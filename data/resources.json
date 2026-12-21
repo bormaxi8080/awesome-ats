@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "resources": [
     {
       "id": "workable",
@@ -54,7 +54,8 @@
         "Еңбек"
       ],
       "tags": [
-        "central-asia"
+        "central-asia",
+        "russian-language"
       ],
       "access": "unknown"
     },
@@ -127,12 +128,15 @@
       "markets": [
         "KZ"
       ],
-      "languages": [],
+      "languages": [
+        "Russian"
+      ],
       "aliases": [
         "Хедхантер Казахстан"
       ],
       "tags": [
-        "central-asia"
+        "central-asia",
+        "russian-language"
       ],
       "access": "unknown"
     },
@@ -743,59 +747,86 @@
       "summary": "Cloud and on-premises recruiting software. The original directory flagged this entry as outdated. Its status needs review.",
       "type": "ATS",
       "section": "ats",
-      "markets": [],
+      "markets": [
+        "RU"
+      ],
       "languages": [
         "Russian"
       ],
-      "aliases": [],
-      "tags": [],
+      "aliases": [
+        "Е-Стафф",
+        "Естафф"
+      ],
+      "tags": [
+        "russian-language"
+      ],
       "access": "unknown"
     },
     {
       "id": "friendwork",
       "name": "FriendWork",
       "url": "https://friend.work/",
-      "summary": "Manage candidates, vacancies and recruiting clients.",
+      "summary": "Track applicants and vacancies across recruiting teams and client projects.",
       "type": "ATS",
       "section": "ats",
-      "markets": [],
+      "markets": [
+        "RU"
+      ],
       "languages": [
         "Russian"
       ],
-      "aliases": [],
-      "tags": [],
+      "aliases": [
+        "Френдворк"
+      ],
+      "tags": [
+        "russian-language"
+      ],
       "access": "unknown"
     },
     {
       "id": "huntflow",
       "name": "Huntflow",
       "url": "https://huntflow.ru/",
-      "summary": "Candidate database and applicant tracking.",
+      "summary": "Track applications, organize candidate records and schedule interviews. An English edition is linked below.",
       "type": "ATS",
       "section": "ats",
-      "markets": [],
-      "languages": [
-        "Russian"
+      "markets": [
+        "RU"
       ],
-      "aliases": [],
-      "tags": [],
+      "languages": [
+        "Russian",
+        "English"
+      ],
+      "aliases": [
+        "Хантфлоу",
+        "huntflow.ai"
+      ],
+      "tags": [
+        "russian-language"
+      ],
       "access": "unknown"
     },
     {
       "id": "potok-recruitment",
       "name": "Potok Recruitment",
       "url": "https://potok.io/recruitment/",
-      "summary": "Recruiting and hiring workflow automation.",
+      "summary": "Manage hiring pipelines and coordinate candidate reviews with hiring managers.",
       "type": "ATS",
       "section": "ats",
-      "markets": [],
+      "markets": [
+        "RU"
+      ],
       "languages": [
         "Russian"
       ],
       "aliases": [
-        "Potok on TalentTech"
+        "Potok on TalentTech",
+        "Поток",
+        "Поток Рекрутмент"
       ],
-      "tags": [],
+      "tags": [
+        "russian-language"
+      ],
       "access": "unknown"
     },
     {
@@ -805,12 +836,18 @@
       "summary": "Recruiting CRM. An earlier safety warning is unresolved and lacks supporting details. Review before sharing personal data.",
       "type": "ATS",
       "section": "ats",
-      "markets": [],
+      "markets": [
+        "RU"
+      ],
       "languages": [
         "Russian"
       ],
-      "aliases": [],
-      "tags": [],
+      "aliases": [
+        "СберПодбор"
+      ],
+      "tags": [
+        "russian-language"
+      ],
       "access": "unknown"
     },
     {
@@ -820,12 +857,18 @@
       "summary": "Recruiting CRM. An earlier safety warning is unresolved and lacks supporting details. Review before sharing personal data.",
       "type": "ATS",
       "section": "ats",
-      "markets": [],
+      "markets": [
+        "RU"
+      ],
       "languages": [
         "Russian"
       ],
-      "aliases": [],
-      "tags": [],
+      "aliases": [
+        "Талантикс"
+      ],
+      "tags": [
+        "russian-language"
+      ],
       "access": "unknown"
     },
     {
@@ -1486,15 +1529,22 @@
       "id": "habr-career",
       "name": "Хабр Карьера",
       "url": "https://career.habr.com/vacancies",
-      "summary": "Technology roles. Check the location in each posting.",
+      "summary": "Search technology jobs by specialization, seniority and location. Check remote work conditions in each listing.",
       "type": "Job board",
       "section": "regions",
-      "markets": [],
+      "markets": [
+        "RU"
+      ],
       "languages": [
         "Russian"
       ],
-      "aliases": [],
-      "tags": [],
+      "aliases": [
+        "Habr Career",
+        "Мой круг"
+      ],
+      "tags": [
+        "russian-language"
+      ],
       "access": "unknown"
     },
     {
@@ -1571,10 +1621,13 @@
       "markets": [
         "UZ"
       ],
-      "languages": [],
+      "languages": [
+        "Russian"
+      ],
       "aliases": [],
       "tags": [
-        "central-asia"
+        "central-asia",
+        "russian-language"
       ],
       "access": "unknown"
     },
@@ -2833,6 +2886,11 @@
       "id": "jira-licensing",
       "name": "Atlassian’s licensing notice",
       "url": "https://www.atlassian.com/licensing/jira-work-management"
+    },
+    {
+      "id": "huntflow-english",
+      "name": "Huntflow in English",
+      "url": "https://huntflow.ai/"
     }
   ]
 }

@@ -3,7 +3,7 @@
 }
 body {
   margin: 0;
-  background: light-dark(#f8faf8, #101719);
+  background: light-dark(#f0f5f3, #101719);
   color-scheme: light dark;
 }
 a {
@@ -20,25 +20,25 @@ summary {
   outline-offset: 2px;
 }
 
+/* OSINTech design-system/tokens.css, adapted for automatic light and dark themes. */
 #atsAtlas {
-  --bg: light-dark(#f8faf8, #101719);
-  --surface: light-dark(#fff, #182123);
-  --ink: light-dark(#122328, #f1f6f4);
-  --sub: light-dark(#50646a, #a7b8bc);
+  --bg: light-dark(#f0f5f3, #101719);
+  --surface: light-dark(#fff, #172124);
+  --ink: light-dark(#142c2a, #f0f5f3);
+  --sub: light-dark(#50646a, #b6c8c8);
   --rule: light-dark(#d7e0df, #2a393d);
   --edge: light-dark(#c1cecf, #415257);
-  --lime: light-dark(#3e7217, #baf481);
-  --sky: light-dark(#096499, #81ceff);
-  --apricot: light-dark(#a14108, #ffbc84);
+  --lime: light-dark(#236543, #c1f583);
+  --sky: light-dark(#096499, #82cdff);
+  --apricot: light-dark(#a14108, #ffbf82);
   --lilac: light-dark(#7141a7, #cfabff);
-  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --mono: "SF Mono", Consolas, "Liberation Mono", monospace;
   container-type: inline-size;
   color: var(--ink);
   background: var(--bg);
   font:
     14px/1.45 -apple-system,
     BlinkMacSystemFont,
-    "Inter",
     "Segoe UI",
     Arial,
     sans-serif;
