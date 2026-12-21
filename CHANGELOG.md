@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.17
+
+- Add 16 internships and student placement programs. Follow links from 15 employers or filter the collection by country. Andersen lists several markets on one application page.
+
 ## 2026-12-21.16
 
 - Add 23 employer portals covering telecommunications, banking, software, industry and commerce. Use the market filter to find the local hiring team.

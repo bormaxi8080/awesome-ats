@@ -97,6 +97,29 @@ Use the city or the channel handle to find a feed. Check whether a post quotes p
 
 [UNICEF Internships](https://www.unicef.org/careers/internships) — Programme information and application routes for students and recent graduates.
 
+### Internships outside Russia
+
+Check the intake date, location and language with the employer. For university placements, ask your career center whether it needs to nominate you before you apply.
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Belarus | [ISsoft — стажировка](https://issoft.by/vacancies/intern/) | Review the training center’s technical prerequisites and internship routes in Minsk. |
+| Moldova | [Microinvest — стажировка](https://microinvest.md/ru/vakansii/stazhirovka-microinvest/) | Compare student placements in lending and branch operations in Chișinău. |
+| Armenia | [Converse Bank — практика](https://conversebank.am/ru/for-students1/) | Start with your university career center for a bank placement. |
+| Armenia | [Evocabank — учебная практика](https://www.evoca.am/ru/practice) | Check the list of partner universities before pursuing bank practice in Armenia. |
+| Armenia | [Viva — программа карьерного развития](https://www.mts.am/ru/about-us/career/internship/career-development-program) | Review the mobile operator’s university partnerships and student placement process. |
+| Azerbaijan | [AccessBank — студентам](https://www.accessbank.az/ru/our-bank/vacancies/students/) | Compare internship periods with university placements in Baku and regional branches. |
+| Georgia, Azerbaijan, Belarus, Kazakhstan | [Andersen Trainee](https://people-andersenlab.com/ru/trainee) | Choose a technical track and check which locations are accepting applications. Georgian offices include Tbilisi and Batumi. |
+| Kazakhstan | [Kolesa Academy](https://kolesa.group/education/academy) | Check the intake for each paid IT track and whether you can attend in person in Almaty. |
+| Kazakhstan | [Байтерек — практика и стажировка](https://jobs.baiterek.gov.kz/praktika/) | Compare internship eligibility with the university nomination process for student practice. |
+| Kazakhstan | [ALINA Talent Lab](https://alina.kz/career/students/) | Explore the group’s training tracks for students and recent graduates. |
+| Kazakhstan | [Efes Kazakhstan — студентам](https://careers.efeskazakhstan.kz/students) | Compare short and long internships with university practice, including the pay terms for each option. |
+| Kyrgyzstan | [DCB Bilim Hub](https://www.dcb.kg/ru/about-bank/vacancy/stazhirovka-v-dcb-bilim-hub) | Bishkek banking program combining classroom training and practical work. Confirm the next start date. |
+| Tajikistan | [zaza — стажировки](https://job.zaza.tj/ru/internship) | Technology placements in Dushanbe for students and beginners aged 18 or older. |
+| Turkmenistan | [Nexia Turkmenistan — стажировка](https://nexia.tm/ru/company/career/probation) | Review placement areas and application instructions for students and graduates in Turkmenistan. |
+| Uzbekistan | [Uzum — стажировки](https://people.uzum.com/career/ru/internship) | Explore paid internships and check the weekly workload against your class schedule. |
+| Uzbekistan | [Ipoteka Bank — стажировки](https://careerpath.ipotekabank.uz/ru/) | Compare the bank’s tracks in product, data, HR and operations. Check the year of the advertised intake. |
+
 ### Student programs in Russia
 
 Start with a multi-employer board or go directly to an employer. Check the application deadline, student status, location and pay for each intake. A program page can remain online between recruitment rounds.

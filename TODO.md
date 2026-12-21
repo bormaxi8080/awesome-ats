@@ -4,6 +4,10 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Repeat the HTTPS check using the 52 new URLs from the built catalogue. All returned HTTP 200. A successful request does not establish that an intake or vacancy remains open.
+- [x] 2026-12-21 — Check program descriptions and locations for 16 Russian-language destinations. Verify Tbilisi and Batumi on the Andersen trainee page and the university route at Converse Bank.
+- [ ] Revisit maib’s student portal for a new intake. Its internship page showed a closed program. Recheck Ipoteka Bank when the 2026 campaign ends.
+
 - [x] 2026-12-21 — Check 23 Russian-language employer destinations across ten markets. Use the local country page when an international employer operates several offices.
 - [ ] Recheck the student and career pages of Eldik Bank after the access restriction. Check Air Astana’s rendered language selector before adding its careers portal.
 

@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Student programs across ten markets",
+    "text": "Add 16 internships and student placement programs. Follow links from 15 employers or filter the collection by country. Andersen lists several markets on one application page.",
+    "ids": [
+      "andersen-trainee",
+      "kolesa-academy",
+      "accessbank-intern",
+      "nexia-intern",
+      "uzum-intern"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Direct hiring across ten markets",
     "text": "Add 23 employer portals covering telecommunications, banking, software, industry and commerce. Use the market filter to find the local hiring team.",
     "ids": [

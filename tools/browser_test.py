@@ -70,6 +70,9 @@ def check_support(page, url):
 
 
 def exercise(page, url):
+    page.goto(url + "?collection=ru-internships-abroad&country=GE")
+    assert "Andersen Trainee" in page.locator(".rname").all_text_contents()
+    assert page.locator('[data-pick="ru-internships-abroad"]').get_attribute("aria-pressed") == "true"
     page.goto(url + "?collection=russian-abroad&country=GE&type=aggregator")
     assert "FindJobs.ge" in page.locator(".rname").all_text_contents()
     page.click('[data-openid="findjobs-ge"]')
@@ -89,6 +92,7 @@ def exercise(page, url):
     page.select_option("#atsKind", "Aggregator")
     assert "Finder" in page.locator(".rname").all_text_contents()
     for source, target, destination in [
+        ("uzum-uz", "uzum-intern", "https://people.uzum.com/career/ru/internship"),
         ("vk-careers", "vk-internships", "https://internship.vk.company/internship"),
         ("tanger-am", "tanger-am-jobs", "https://tanger.am/ru/vacancies"),
         ("finder-work", "tg-theyseeku", "https://t.me/s/theyseeku"),
@@ -146,6 +150,11 @@ def exercise(page, url):
         "baiterek-kz",
         "alina-kz",
         "efes-kz",
+        "andersen-trainee",
+        "kolesa-academy",
+        "baiterek-practice",
+        "alina-talent-lab",
+        "efes-students",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

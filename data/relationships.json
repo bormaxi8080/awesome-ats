@@ -303,5 +303,80 @@
     "from": "finca-kg",
     "to": "finca-tj",
     "label": "Other market"
+  },
+  {
+    "from": "issoft-by",
+    "to": "issoft-intern",
+    "label": "Internships"
+  },
+  {
+    "from": "microinvest-md",
+    "to": "microinvest-intern",
+    "label": "Internships"
+  },
+  {
+    "from": "evoca-am",
+    "to": "evoca-practice",
+    "label": "Internships"
+  },
+  {
+    "from": "viva-am",
+    "to": "viva-intern",
+    "label": "Internships"
+  },
+  {
+    "from": "accessbank-az",
+    "to": "accessbank-intern",
+    "label": "Internships"
+  },
+  {
+    "from": "andersen-ge",
+    "to": "andersen-trainee",
+    "label": "Internships"
+  },
+  {
+    "from": "kolesa-kz",
+    "to": "kolesa-academy",
+    "label": "Internships"
+  },
+  {
+    "from": "baiterek-kz",
+    "to": "baiterek-practice",
+    "label": "Internships"
+  },
+  {
+    "from": "alina-kz",
+    "to": "alina-talent-lab",
+    "label": "Internships"
+  },
+  {
+    "from": "efes-kz",
+    "to": "efes-students",
+    "label": "Internships"
+  },
+  {
+    "from": "dcb-kg",
+    "to": "dcb-bilim",
+    "label": "Internships"
+  },
+  {
+    "from": "zaza-tj",
+    "to": "zaza-intern",
+    "label": "Internships"
+  },
+  {
+    "from": "nexia-tm",
+    "to": "nexia-intern",
+    "label": "Internships"
+  },
+  {
+    "from": "uzum-uz",
+    "to": "uzum-intern",
+    "label": "Internships"
+  },
+  {
+    "from": "ipoteka-uz",
+    "to": "ipoteka-intern",
+    "label": "Internships"
   }
 ]

@@ -6410,6 +6410,450 @@
         "central-asia"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "issoft-intern",
+      "name": "ISsoft — стажировка",
+      "url": "https://issoft.by/vacancies/intern/",
+      "summary": "Review the training center’s technical prerequisites and internship routes in Minsk.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Минск",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "microinvest-intern",
+      "name": "Microinvest — стажировка",
+      "url": "https://microinvest.md/ru/vakansii/stazhirovka-microinvest/",
+      "summary": "Compare student placements in lending and branch operations in Chișinău.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Кишинёв",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "converse-practice",
+      "name": "Converse Bank — практика",
+      "url": "https://conversebank.am/ru/for-students1/",
+      "summary": "Start with your university career center for a bank placement.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Конверс Банк",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "evoca-practice",
+      "name": "Evocabank — учебная практика",
+      "url": "https://www.evoca.am/ru/practice",
+      "summary": "Check the list of partner universities before pursuing bank practice in Armenia.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эвокабанк",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "viva-intern",
+      "name": "Viva — программа карьерного развития",
+      "url": "https://www.mts.am/ru/about-us/career/internship/career-development-program",
+      "summary": "Review the mobile operator’s university partnerships and student placement process.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вива",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "accessbank-intern",
+      "name": "AccessBank — студентам",
+      "url": "https://www.accessbank.az/ru/our-bank/vacancies/students/",
+      "summary": "Compare internship periods with university placements in Baku and regional branches.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "АксессБанк",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "andersen-trainee",
+      "name": "Andersen Trainee",
+      "url": "https://people-andersenlab.com/ru/trainee",
+      "summary": "Choose a technical track and check which locations are accepting applications. Georgian offices include Tbilisi and Batumi.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "GE",
+        "AZ",
+        "BY",
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Андерсен",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "kolesa-academy",
+      "name": "Kolesa Academy",
+      "url": "https://kolesa.group/education/academy",
+      "summary": "Check the intake for each paid IT track and whether you can attend in person in Almaty.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Колёса Академия",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "baiterek-practice",
+      "name": "Байтерек — практика и стажировка",
+      "url": "https://jobs.baiterek.gov.kz/praktika/",
+      "summary": "Compare internship eligibility with the university nomination process for student practice.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Baiterek",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "alina-talent-lab",
+      "name": "ALINA Talent Lab",
+      "url": "https://alina.kz/career/students/",
+      "summary": "Explore the group’s training tracks for students and recent graduates.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Алина",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "efes-students",
+      "name": "Efes Kazakhstan — студентам",
+      "url": "https://careers.efeskazakhstan.kz/students",
+      "summary": "Compare short and long internships with university practice, including the pay terms for each option.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эфес",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "dcb-bilim",
+      "name": "DCB Bilim Hub",
+      "url": "https://www.dcb.kg/ru/about-bank/vacancy/stazhirovka-v-dcb-bilim-hub",
+      "summary": "Bishkek banking program combining classroom training and practical work. Confirm the next start date.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Дос-Кредобанк",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "zaza-intern",
+      "name": "zaza — стажировки",
+      "url": "https://job.zaza.tj/ru/internship",
+      "summary": "Technology placements in Dushanbe for students and beginners aged 18 or older.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Душанбе",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "nexia-intern",
+      "name": "Nexia Turkmenistan — стажировка",
+      "url": "https://nexia.tm/ru/company/career/probation",
+      "summary": "Review placement areas and application instructions for students and graduates in Turkmenistan.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Нексия",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "uzum-intern",
+      "name": "Uzum — стажировки",
+      "url": "https://people.uzum.com/career/ru/internship",
+      "summary": "Explore paid internships and check the weekly workload against your class schedule.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Узум",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ipoteka-intern",
+      "name": "Ipoteka Bank — стажировки",
+      "url": "https://careerpath.ipotekabank.uz/ru/",
+      "summary": "Compare the bank’s tracks in product, data, HR and operations. Check the year of the advertised intake.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ипотека банк",
+        "Стажировки",
+        "Практика",
+        "Internship"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "graduates",
+        "ru-internships-abroad"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [

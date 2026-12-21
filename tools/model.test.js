@@ -43,6 +43,9 @@ test("curated routes include their primary sources", () => {
     ["country=TM&type=employer-careers", "telecom-tm"],
     ["country=GE&type=employer-careers", "andersen-ge"],
     ["collection=russian-abroad&type=employer-careers", "uzum-uz"],
+    ["collection=graduates&country=GE", "andersen-trainee"],
+    ["collection=ru-internships-abroad&country=KG", "dcb-bilim"],
+    ["collection=graduates&country=TM", "nexia-intern"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -101,6 +104,11 @@ test("exports use filtered resources, remove internal search fields and quote ce
     "baiterek-kz",
     "alina-kz",
     "efes-kz",
+    "andersen-trainee",
+    "kolesa-academy",
+    "baiterek-practice",
+    "alina-talent-lab",
+    "efes-students",
   ]);
   assert.ok(!("search" in json[0]));
   assert.match(serialize(selected, "md"), /\[Enbek\]/);
@@ -151,4 +159,22 @@ test("Russian-language sources outside Russia have explicit market coverage", ()
   assert.ok(hits("q=KG").includes("staffing-kg"));
   assert.ok(!hits("q=KZ").includes("staffing-kg"));
   assert.ok(hits("q=staffing.kz").includes("staffing-kg"));
+});
+
+test("student programs have market coverage and employer links stay local", () => {
+  const programs = model.filter(model.read("collection=ru-internships-abroad"));
+  const markets = new Set(programs.flatMap((r) => r.markets));
+  for (const code of ["AM", "AZ", "BY", "GE", "KG", "KZ", "MD", "TJ", "TM", "UZ"]) {
+    assert.ok(markets.has(code), code);
+    assert.ok(hits("country=" + code + "&type=employer-careers").length, code);
+  }
+  for (const program of programs) {
+    assert.ok(program.tags.includes("graduates") && program.tags.includes("russian-abroad"));
+    for (const link of data.relationships.filter((e) => e.to === program.id)) {
+      const source = data.resources.find((r) => r.id === link.from);
+      if (source.type === "Employer careers") {
+        assert.ok(source.markets.some((c) => program.markets.includes(c)), program.id);
+      }
+    }
+  }
 });

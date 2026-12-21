@@ -13,28 +13,28 @@ These pages offer Russian navigation or hiring information. Check the working la
 | Market | Resource | Where to start |
 | --- | --- | --- |
 | Belarus | [A1 Belarus](https://a1.by/ru/career) | Explore telecom, IT and customer-facing positions and routes into a first job. |
-| Belarus | [ISsoft Belarus](https://issoft.by/vacancies/) | Browse software jobs or leave a résumé if no current role fits. |
+| Belarus | [ISsoft Belarus](https://issoft.by/vacancies/) | Browse software jobs or leave a résumé if no current role fits. [Student program](https://issoft.by/vacancies/intern/). |
 | Moldova | [Moldcell](https://moldcell.md/rus/career) | Review the mobile operator’s hiring process and follow its vacancy links. |
 | Moldova | [Orange Moldova](https://www.orange.md/ru/karera) | Start at the local telecom careers page. Some linked material is in Romanian. |
-| Moldova | [Microinvest](https://microinvest.md/ru/vakansii/) | Explore lending and financial services roles by location. |
-| Armenia | [Viva Armenia](https://www.mts.am/ru/about-us/Career/Vacancies/Announcements) | Review vacancy announcements and application instructions at the mobile operator. |
-| Armenia | [Evocabank](https://www.evoca.am/ru/career) | Check bank openings and the selection process for applicants in Armenia. |
+| Moldova | [Microinvest](https://microinvest.md/ru/vakansii/) | Explore lending and financial services roles by location. [Student program](https://microinvest.md/ru/vakansii/stazhirovka-microinvest/). |
+| Armenia | [Viva Armenia](https://www.mts.am/ru/about-us/Career/Vacancies/Announcements) | Review vacancy announcements and application instructions at the mobile operator. [Student program](https://www.mts.am/ru/about-us/career/internship/career-development-program). |
+| Armenia | [Evocabank](https://www.evoca.am/ru/career) | Check bank openings and the selection process for applicants in Armenia. [Student program](https://www.evoca.am/ru/practice). |
 | Azerbaijan | [Azercell](https://www.azercell.com/ru/about-us/career.html) | Explore the telecom operator’s career paths and recruitment information. |
-| Azerbaijan | [AccessBank Azerbaijan](https://www.accessbank.az/ru/our-bank/vacancies/) | Choose between student and professional application routes. |
-| Georgia | [Andersen Georgia](https://people-andersenlab.com/ru/andersen-offices/georgia) | Check openings and office information for Tbilisi and Batumi. Vacancies vary by hiring round. |
+| Azerbaijan | [AccessBank Azerbaijan](https://www.accessbank.az/ru/our-bank/vacancies/) | Choose between student and professional application routes. [Student program](https://www.accessbank.az/ru/our-bank/vacancies/students/). |
+| Georgia | [Andersen Georgia](https://people-andersenlab.com/ru/andersen-offices/georgia) | Check openings and office information for Tbilisi and Batumi. Vacancies vary by hiring round. [Student program](https://people-andersenlab.com/ru/trainee). |
 | Kazakhstan | [Kaspi.kz](https://job.kaspi.kz/) | Browse company openings across Kazakhstan and confirm the hiring city. |
-| Kazakhstan | [Kolesa Group](https://kolesa.group/career/job) | Find roles on the technology and product teams behind Kolesa Group services. |
-| Kazakhstan | [Байтерек](https://jobs.baiterek.gov.kz/) | Search the holding’s vacancies by company and compare employing organizations. |
-| Kazakhstan | [Alina Group](https://alina.kz/career/) | Explore roles in the group’s manufacturing and commercial operations. |
-| Kazakhstan | [Efes Kazakhstan](https://careers.efeskazakhstan.kz/) | Compare office, sales, production and logistics career paths. |
+| Kazakhstan | [Kolesa Group](https://kolesa.group/career/job) | Find roles on the technology and product teams behind Kolesa Group services. [Student program](https://kolesa.group/education/academy). |
+| Kazakhstan | [Байтерек](https://jobs.baiterek.gov.kz/) | Search the holding’s vacancies by company and compare employing organizations. [Student program](https://jobs.baiterek.gov.kz/praktika/). |
+| Kazakhstan | [Alina Group](https://alina.kz/career/) | Explore roles in the group’s manufacturing and commercial operations. [Student program](https://alina.kz/career/students/). |
+| Kazakhstan | [Efes Kazakhstan](https://careers.efeskazakhstan.kz/) | Compare office, sales, production and logistics career paths. [Student program](https://careers.efeskazakhstan.kz/students). |
 | Kyrgyzstan | [FINCA Bank Kyrgyzstan](https://fincabank.kg/career/) | Look for banking roles and check the location of the hiring branch. |
-| Kyrgyzstan | [Дос-Кредобанк](https://www.dcb.kg/ru/about-bank/vacancy) | Browse bank vacancies and application requirements in Kyrgyzstan. |
+| Kyrgyzstan | [Дос-Кредобанк](https://www.dcb.kg/ru/about-bank/vacancy) | Browse bank vacancies and application requirements in Kyrgyzstan. [Student program](https://www.dcb.kg/ru/about-bank/vacancy/stazhirovka-v-dcb-bilim-hub). |
 | Tajikistan | [FINCA Tajikistan](https://finca.tj/career/) | Review the local financial institution’s recruitment page and vacancies. |
-| Tajikistan | [zaza Tajikistan](https://job.zaza.tj/ru/vacancies) | Search the company’s technology openings in Tajikistan. |
+| Tajikistan | [zaza Tajikistan](https://job.zaza.tj/ru/vacancies) | Search the company’s technology openings in Tajikistan. [Student program](https://job.zaza.tj/ru/internship). |
 | Turkmenistan | [Туркментелеком](https://telecom.tm/ru/vacancy) | Select a work location to narrow telecom openings. |
-| Turkmenistan | [Nexia Turkmenistan](https://nexia.tm/ru/company/career/vacancy) | Review local audit and consulting vacancies and candidate requirements. |
-| Uzbekistan | [Uzum](https://people.uzum.com/career/ru/vacancies) | Filter technology, e-commerce and finance roles across Uzum teams. |
-| Uzbekistan | [Ipoteka Bank OTP Group](https://www.ipotekabank.uz/ru/about/karera/) | Explore bank teams and follow the vacancy link for current positions. |
+| Turkmenistan | [Nexia Turkmenistan](https://nexia.tm/ru/company/career/vacancy) | Review local audit and consulting vacancies and candidate requirements. [Student program](https://nexia.tm/ru/company/career/probation). |
+| Uzbekistan | [Uzum](https://people.uzum.com/career/ru/vacancies) | Filter technology, e-commerce and finance roles across Uzum teams. [Student program](https://people.uzum.com/career/ru/internship). |
+| Uzbekistan | [Ipoteka Bank OTP Group](https://www.ipotekabank.uz/ru/about/karera/) | Explore bank teams and follow the vacancy link for current positions. [Student program](https://careerpath.ipotekabank.uz/ru/). |
 
 ### Russia
 
