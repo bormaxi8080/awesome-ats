@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check HTTPS destinations for two student boards and six employer programs. Use the final VK internship URL.
+- [ ] Revisit intake dates before each recruitment season. Retry Grintern after certificate renewal and check whether SberGraduate redirects to the Sber student portal.
+
 - [x] 2026-12-21 — Verify eight agency sites and five distinct job searches over HTTPS. Follow the links from the agency sites to the candidate pages.
 - [ ] Check whether DigitalHR, UNITY and StaffLine offer dedicated client vacancy searches separate from their internal hiring.
 

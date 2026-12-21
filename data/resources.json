@@ -3563,6 +3563,198 @@
         "russian-language"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "futuretoday",
+      "name": "FutureToday",
+      "url": "https://fut.ru/",
+      "summary": "Compare internships from multiple employers and check application windows.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фьюче Тудей",
+        "Фьючер Тудей",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "changellenge",
+      "name": "Changellenge",
+      "url": "https://changellenge.com/vacancy/",
+      "summary": "Browse student vacancies and internships alongside entry-level positions.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Челендж",
+        "Челлендж",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "yandex-internships",
+      "name": "Young&&Yandex",
+      "url": "https://yandex.ru/yaintern/",
+      "summary": "Explore entry routes at Yandex and check the selection process for your field.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Стажировки Яндекса",
+        "Яндекс",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "vk-internships",
+      "name": "Стажировки VK",
+      "url": "https://internship.vk.company/internship",
+      "summary": "Check recruitment rounds and requirements for VK internship tracks.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "VK Internships",
+        "Стажировки ВК",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "avito-start",
+      "name": "Авито Старт",
+      "url": "https://start.avito.ru/",
+      "summary": "Compare internships with training programs at Avito. Check which tracks involve a placement.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Avito Start",
+        "Стажировки Авито",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "sber-students",
+      "name": "Молодёжный портал Сбера",
+      "url": "https://student.sber.ru/",
+      "summary": "Find student programs and early career opportunities at Sber.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Sber Students",
+        "Стажировки Сбера",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "nornickel-students",
+      "name": "Норникель — студентам",
+      "url": "https://career.nornickel.ru/student/",
+      "summary": "Explore practical training and student programs by production site.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Nornickel Students",
+        "Практика Норникель",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "severstal-graduates",
+      "name": "Северсталь — молодым специалистам",
+      "url": "https://career.severstal.com/directions/graduates/",
+      "summary": "Check graduate opportunities at Severstal and the location of each placement.",
+      "type": "Specialist",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Severstal Graduates",
+        "Выпускники Северсталь",
+        "Стажировки"
+      ],
+      "tags": [
+        "russian-language",
+        "graduates"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [

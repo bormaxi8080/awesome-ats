@@ -50,6 +50,24 @@
 
 [UNICEF Internships](https://www.unicef.org/careers/internships) — Programme information and application routes for students and recent graduates.
 
+### Student programs in Russia
+
+Start with a multi-employer board or go directly to an employer. Check the application deadline, student status, location and pay for each intake. A program page can remain online between recruitment rounds.
+
+#### Across employers
+
+- [FutureToday](https://fut.ru/) — Compare internships from multiple employers and check application windows.
+- [Changellenge](https://changellenge.com/vacancy/) — Browse student vacancies and internships alongside entry-level positions.
+
+#### Employer programs
+
+- [Young&&Yandex](https://yandex.ru/yaintern/) — Explore entry routes at Yandex and check the selection process for your field.
+- [Стажировки VK](https://internship.vk.company/internship) — Check recruitment rounds and requirements for VK internship tracks.
+- [Авито Старт](https://start.avito.ru/) — Compare internships with training programs at Avito. Check which tracks involve a placement.
+- [Молодёжный портал Сбера](https://student.sber.ru/) — Find student programs and early career opportunities at Sber.
+- [Норникель — студентам](https://career.nornickel.ru/student/) — Explore practical training and student programs by production site.
+- [Северсталь — молодым специалистам](https://career.severstal.com/directions/graduates/) — Check graduate opportunities at Severstal and the location of each placement.
+
 ## Visa sponsorship
 
 [Arbeitnow · Visa sponsorship](https://www.arbeitnow.com/visa-sponsorship-jobs) — Search German listings tagged for sponsorship. Confirm the conditions with each employer.

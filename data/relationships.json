@@ -153,5 +153,10 @@
     "from": "ventra",
     "to": "ventra-jobs",
     "label": "Client vacancies"
+  },
+  {
+    "from": "yandex-careers",
+    "to": "yandex-internships",
+    "label": "Student programs"
   }
 ]

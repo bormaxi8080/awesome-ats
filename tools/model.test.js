@@ -15,6 +15,8 @@ test("curated routes include their primary sources", () => {
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
     ["collection=graduates", "unicef-internships"],
+    ["collection=graduates&lang=Russian", "futuretoday"],
+    ["collection=graduates&country=RU", "vk-internships"],
     ["collection=visa-sponsorship", "arbeitnow-sponsorship"],
   ]) {
     assert.ok(model.filter(model.read(query)).some((r) => r.id === id));

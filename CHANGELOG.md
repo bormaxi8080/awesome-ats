@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.7
+
+- Add two student job boards and six employer programs. Filter the Graduates collection by language or market and check dates with the employer.
+
 ## 2026-12-21.6
 
 - Add eight recruiting agencies and five vacancy boards. Open an agency profile to find its candidate search where available.

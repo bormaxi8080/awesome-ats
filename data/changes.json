@@ -1,6 +1,17 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Internships and graduate roles in Russia",
+    "text": "Add two student job boards and six employer programs. Filter the Graduates collection by language or market and check dates with the employer.",
+    "ids": [
+      "futuretoday",
+      "changellenge",
+      "yandex-internships",
+      "vk-internships"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Recruiting agencies and client vacancies",
     "text": "Add eight recruiting agencies and five vacancy boards. Open an agency profile to find its candidate search where available.",
     "ids": [
