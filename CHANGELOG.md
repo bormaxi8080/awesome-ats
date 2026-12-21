@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.12
+
+- Add 17 job boards and vacancy sections. Open staff.am and HR.ge directly in Russian. Five new country filters cover Belarus, Moldova, Kyrgyzstan, Tajikistan and Turkmenistan.
+
 ## 2026-12-21.11
 
 - Add 12 public Russian-language Telegram feeds for general, technology, creative and agency roles. Search by handle or follow the links from Finder and Antal.

@@ -21,6 +21,16 @@ test("curated routes include their primary sources", () => {
     ["collection=telegram&q=@product_jobs", "tg-product-jobs"],
     ["type=telegram-channel&lang=Russian", "tg-textodromo"],
     ["collection=remote&type=telegram-channel", "tg-python-vakansii-jobs"],
+    ["collection=russian-abroad&country=BY", "praca-by"],
+    ["collection=russian-abroad&country=MD", "delucru"],
+    ["collection=russian-abroad&country=KG", "headhunter-kyrgyzstan"],
+    ["collection=russian-abroad&country=TJ", "korgar"],
+    ["collection=russian-abroad&country=TM", "flagma-tm"],
+    ["collection=russian-abroad&country=GE", "hr-ge"],
+    ["collection=russian-abroad&country=AM", "staff-am"],
+    ["collection=russian-abroad&country=AZ", "headhunter-azerbaijan"],
+    ["collection=russian-abroad&country=KZ", "enbek"],
+    ["collection=russian-abroad&country=UZ", "ish-uz"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -62,7 +72,10 @@ test("exports use filtered resources, remove internal search fields and quote ce
   const selected = model.filter(model.read("country=KZ"));
   const json = JSON.parse(serialize(selected, "json"));
   assert.deepEqual(json.map((r) => r.id), [
-    "enbek", "headhunter-kazakhstan", "tg-it-vacancy-relocation",
+    "enbek",
+    "headhunter-kazakhstan",
+    "tg-it-vacancy-relocation",
+    "rabota-kz",
   ]);
   assert.ok(!("search" in json[0]));
   assert.match(serialize(selected, "md"), /\[Enbek\]/);

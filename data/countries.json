@@ -357,5 +357,49 @@
       "Российская Федерация",
       "Russian Federation"
     ]
+  },
+  "BY": {
+    "name": "Belarus",
+    "region": "Europe",
+    "aliases": [
+      "Беларусь",
+      "Белоруссия",
+      "Рэспубліка Беларусь"
+    ]
+  },
+  "MD": {
+    "name": "Moldova",
+    "region": "Europe",
+    "aliases": [
+      "Молдова",
+      "Молдавия",
+      "Republica Moldova"
+    ]
+  },
+  "KG": {
+    "name": "Kyrgyzstan",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Кыргызстан",
+      "Киргизия",
+      "Кыргыз Республикасы"
+    ]
+  },
+  "TJ": {
+    "name": "Tajikistan",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Таджикистан",
+      "Тоҷикистон"
+    ]
+  },
+  "TM": {
+    "name": "Turkmenistan",
+    "region": "Caucasus and Central Asia",
+    "aliases": [
+      "Туркменистан",
+      "Туркмения",
+      "Türkmenistan"
+    ]
   }
 }

@@ -101,6 +101,7 @@
       "central-asia": "Central Asia",
       "telegram": "Telegram jobs",
       "ru-regions": "Russia · Regions",
+      "russian-abroad": "Russian outside RU",
       "russian-language": "Russian · Русский",
       "browse-without-login": "Public browsing",
       "on-site": "On-site",

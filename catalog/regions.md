@@ -35,6 +35,8 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Estonia | [CV.ee](https://www.cv.ee/en) | Local listings with English navigation. |
 | Poland | [Pracuj.pl](https://www.pracuj.pl/) | General job board. |
 | Czechia | [Jobs.cz](https://www.jobs.cz/) | General job board. |
+| Belarus | [Работа.by](https://rabota.by/) · [Praca.by](https://praca.by/) | Choose a city before comparing offers. |
+| Moldova | [DeLucru.md](https://www.delucru.md/ru) · [Jobber.md](https://jobber.md/ru/) | Russian interfaces. Check the required working language. |
 | Ukraine | [Work.ua](https://www.work.ua/) | Nationwide search. |
 | Russia | [HeadHunter Russia (hh.ru)](https://hh.ru/) · [SuperJob](https://www.superjob.ru/) · [Авито Работа](https://www.avito.ru/all/vakansii) · [Работа.ру](https://www.rabota.ru/) · [Зарплата.ру](https://zarplata.ru/) | Check the selected city, especially on Работа.ру. See [multi-source search](search.md#multi-source-search). |
 | Russia · Technology | [Хабр Карьера](https://career.habr.com/vacancies) | Search technology jobs by specialization, seniority and location. Check remote work conditions in each listing. [More technology roles](specialties.md#russian-language-technology-jobs). |
@@ -56,11 +58,14 @@ Search by city in Russian or English. The public service in St Petersburg also p
 
 | Market | Sources | Distinction |
 | --- | --- | --- |
-| Armenia | [staff.am](https://staff.am/) | Jobs and employer profiles. |
-| Azerbaijan | [Boss.az](https://boss.az/) | Local job marketplace. |
-| Georgia | [HR.ge](https://www.hr.ge/) · [Jobs.ge](https://www.jobs.ge/) | Local vacancy search. [Access notes](history.md#link-review-notes). |
-| Kazakhstan | [Enbek](https://www.enbek.kz/ru) · [HeadHunter Kazakhstan](https://hh.kz/) | Public exchange and commercial board. Check the city selected on arrival. |
-| Uzbekistan | [HeadHunter Uzbekistan](https://hh.uz/) | Commercial job board. |
+| Armenia | [staff.am](https://staff.am/ru) · [CareerCenter.am](https://careercenter.am/ru) · [HR.am](https://www.hr.am/ru/) | Russian interfaces. [Default staff.am edition](https://staff.am/). |
+| Azerbaijan | [Boss.az](https://boss.az/) · [HeadHunter Azerbaijan](https://hh1.az/vacancies) | HeadHunter offers a Russian search page. |
+| Georgia | [HR.ge](https://www.hr.ge/ru) · [HeadHunter Georgia](https://headhunter.ge/) · [Jobox Georgia](https://jobox.ge/ru/vacancy) · [Jobs.ge](https://www.jobs.ge/) | [Georgian HR.ge edition](https://www.hr.ge/). [Access notes](history.md#link-review-notes). |
+| Kazakhstan | [Enbek](https://www.enbek.kz/ru) · [HeadHunter Kazakhstan](https://hh.kz/) · [Работа.kz](https://rabota.kz/) | Public exchange and commercial boards. Check the city selected on arrival. |
+| Kyrgyzstan | [HeadHunter Kyrgyzstan](https://headhunter.kg/) · [Lalafo Бишкек](https://lalafo.kg/bishkek/rabota) | National search and Bishkek classifieds. |
+| Tajikistan | [Korgar.tj](https://korgar.tj/) · [Somon.tj — вакансии](https://somon.tj/vakansii/) | Compare a job board with local classifieds. |
+| Turkmenistan | [Business Turkmenistan — работа](https://business.com.tm/ru/work/rabota/) · [Flagma Turkmenistan](https://flagma-tm.com/ru/vacancies/) | Check announcement dates and the actual work site. |
+| Uzbekistan | [HeadHunter Uzbekistan](https://hh.uz/) · [ISH.uz](https://ish.uz/ru) | Search in Russian and confirm workplace language requirements. |
 
 ## Middle East and Africa
 

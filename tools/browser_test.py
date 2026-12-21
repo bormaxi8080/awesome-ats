@@ -124,7 +124,10 @@ def exercise(page, url):
     import json
     exported = json.loads(download.value.path().read_text(encoding="utf-8"))
     assert {r["id"] for r in exported} == {
-        "enbek", "headhunter-kazakhstan", "tg-it-vacancy-relocation",
+        "enbek",
+        "headhunter-kazakhstan",
+        "tg-it-vacancy-relocation",
+        "rabota-kz",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

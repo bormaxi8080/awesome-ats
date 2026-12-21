@@ -208,5 +208,30 @@
     "from": "antal-talent-jobs",
     "to": "tg-antalvacancy",
     "label": "Telegram feed"
+  },
+  {
+    "from": "staff-am",
+    "to": "staff-am-home",
+    "label": "staff.am homepage"
+  },
+  {
+    "from": "hr-ge",
+    "to": "hr-ge-home",
+    "label": "HR.ge homepage"
+  },
+  {
+    "from": "headhunter-kazakhstan",
+    "to": "headhunter-azerbaijan",
+    "label": "Other market"
+  },
+  {
+    "from": "headhunter-kazakhstan",
+    "to": "headhunter-georgia",
+    "label": "Other market"
+  },
+  {
+    "from": "headhunter-kazakhstan",
+    "to": "headhunter-kyrgyzstan",
+    "label": "Other market"
   }
 ]

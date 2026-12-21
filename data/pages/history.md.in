@@ -31,6 +31,6 @@ Reviewed on 15 December 2026. These observations describe particular requests an
 
 | Candidate | Observation | Alternative |
 | --- | --- | --- |
-| Jobs.ge | An initial automated request returned 410. The [Georgian homepage]({{jobs-ge:url}}) opened in DuckDuckGo and returned 200 on a follow-up check. | {{hr-ge}} |
+| Jobs.ge | An initial automated request returned 410. The [Georgian homepage]({{jobs-ge:url}}) opened in DuckDuckGo and returned 200 on a follow-up check. | [HR.ge]({{hr-ge-home:url}}) |
 | Remote OK | An initial request looped. {{remote-ok}} opened in DuckDuckGo and returned 200 on a follow-up check. | [Remote boards](remote.md) |
 | Original Spiceworks comparison | The old article in the [archive](../archive/README.md) now redirects to the site homepage. | [Current product directory](ats.md) |

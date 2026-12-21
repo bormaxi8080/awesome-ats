@@ -35,6 +35,8 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Estonia | {{cv-ee}} | {{cv-ee:summary}} |
 | Poland | {{pracuj-pl}} | {{pracuj-pl:summary}} |
 | Czechia | {{jobs-cz}} | {{jobs-cz:summary}} |
+| Belarus | {{rabota-by}} · {{praca-by}} | Choose a city before comparing offers. |
+| Moldova | {{delucru}} · {{jobber-md}} | Russian interfaces. Check the required working language. |
 | Ukraine | {{work-ua}} | {{work-ua:summary}} |
 | Russia | {{headhunter-russia}} · {{superjob}} · {{avito-jobs}} · {{rabota-ru}} · {{zarplata-ru}} | Check the selected city, especially on Работа.ру. See [multi-source search](search.md#multi-source-search). |
 | Russia · Technology | {{habr-career}} | {{habr-career:summary}} [More technology roles](specialties.md#russian-language-technology-jobs). |
@@ -56,11 +58,14 @@ Search by city in Russian or English. The public service in St Petersburg also p
 
 | Market | Sources | Distinction |
 | --- | --- | --- |
-| Armenia | {{staff-am}} | {{staff-am:summary}} |
-| Azerbaijan | {{boss-az}} | {{boss-az:summary}} |
-| Georgia | {{hr-ge}} · {{jobs-ge}} | Local vacancy search. [Access notes](history.md#link-review-notes). |
-| Kazakhstan | {{enbek}} · {{headhunter-kazakhstan}} | Public exchange and commercial board. Check the city selected on arrival. |
-| Uzbekistan | {{headhunter-uzbekistan}} | {{headhunter-uzbekistan:summary}} |
+| Armenia | {{staff-am}} · {{careercenter-am}} · {{hr-am}} | Russian interfaces. [Default staff.am edition]({{staff-am-home:url}}). |
+| Azerbaijan | {{boss-az}} · {{headhunter-azerbaijan}} | HeadHunter offers a Russian search page. |
+| Georgia | {{hr-ge}} · {{headhunter-georgia}} · {{jobox-ge}} · {{jobs-ge}} | [Georgian HR.ge edition]({{hr-ge-home:url}}). [Access notes](history.md#link-review-notes). |
+| Kazakhstan | {{enbek}} · {{headhunter-kazakhstan}} · {{rabota-kz}} | Public exchange and commercial boards. Check the city selected on arrival. |
+| Kyrgyzstan | {{headhunter-kyrgyzstan}} · {{lalafo-bishkek}} | National search and Bishkek classifieds. |
+| Tajikistan | {{korgar}} · {{somon-jobs}} | Compare a job board with local classifieds. |
+| Turkmenistan | {{business-turkmenistan}} · {{flagma-tm}} | Check announcement dates and the actual work site. |
+| Uzbekistan | {{headhunter-uzbekistan}} · {{ish-uz}} | Search in Russian and confirm workplace language requirements. |
 
 ## Middle East and Africa
 

@@ -55,7 +55,8 @@
       ],
       "tags": [
         "central-asia",
-        "russian-language"
+        "russian-language",
+        "russian-abroad"
       ],
       "access": "unknown"
     },
@@ -136,7 +137,8 @@
       ],
       "tags": [
         "central-asia",
-        "russian-language"
+        "russian-language",
+        "russian-abroad"
       ],
       "access": "unknown"
     },
@@ -1550,16 +1552,21 @@
     {
       "id": "staff-am",
       "name": "staff.am",
-      "url": "https://staff.am/",
-      "summary": "Jobs and employer profiles.",
+      "url": "https://staff.am/ru",
+      "summary": "Explore Armenian job listings and company profiles using the Russian interface.",
       "type": "Job board",
       "section": "regions",
       "markets": [
         "AM"
       ],
-      "languages": [],
+      "languages": [
+        "Russian"
+      ],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
       "access": "unknown"
     },
     {
@@ -1580,16 +1587,21 @@
     {
       "id": "hr-ge",
       "name": "HR.ge",
-      "url": "https://www.hr.ge/",
-      "summary": "Georgian vacancies and employer listings.",
+      "url": "https://www.hr.ge/ru",
+      "summary": "Browse Georgian employers with Russian search controls. Individual postings can be in Georgian.",
       "type": "Job board",
       "section": "regions",
       "markets": [
         "GE"
       ],
-      "languages": [],
+      "languages": [
+        "Russian"
+      ],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
       "access": "unknown"
     },
     {
@@ -1627,7 +1639,8 @@
       "aliases": [],
       "tags": [
         "central-asia",
-        "russian-language"
+        "russian-language",
+        "russian-abroad"
       ],
       "access": "unknown"
     },
@@ -4598,6 +4611,388 @@
         "remote"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "rabota-by",
+      "name": "Работа.by",
+      "url": "https://rabota.by/",
+      "summary": "Search by city in Belarus. Check the location if the site opens in Minsk.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Rabota.by"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "praca-by",
+      "name": "Praca.by",
+      "url": "https://praca.by/",
+      "summary": "Look up employers and compare vacancies across Belarus.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Праца"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "delucru",
+      "name": "DeLucru.md",
+      "url": "https://www.delucru.md/ru",
+      "summary": "Browse jobs in Moldova in Russian. Check the language requirements in each posting.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Де Лукру"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "jobber-md",
+      "name": "Jobber.md",
+      "url": "https://jobber.md/ru/",
+      "summary": "Search Moldovan vacancies by occupation and location.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Джоббер"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "careercenter-am",
+      "name": "CareerCenter.am",
+      "url": "https://careercenter.am/ru",
+      "summary": "Browse Armenian vacancies and check the language of each job description.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ереван"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hr-am",
+      "name": "HR.am",
+      "url": "https://www.hr.am/ru/",
+      "summary": "Search by specialization and review employer profiles in Armenia.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эйчар Армения"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "headhunter-azerbaijan",
+      "name": "HeadHunter Azerbaijan",
+      "url": "https://hh1.az/vacancies",
+      "summary": "Browse openings across Azerbaijan and narrow the list by city.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Хедхантер Азербайджан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "headhunter-georgia",
+      "name": "HeadHunter Georgia",
+      "url": "https://headhunter.ge/",
+      "summary": "Compare Georgian job listings by city and employer.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Хедхантер Грузия"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "jobox-ge",
+      "name": "Jobox Georgia",
+      "url": "https://jobox.ge/ru/vacancy",
+      "summary": "Use Russian search controls to browse vacancies in Georgia. Posting languages vary.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Джобокс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabota-kz",
+      "name": "Работа.kz",
+      "url": "https://rabota.kz/",
+      "summary": "Compare vacancies and company profiles across Kazakhstan.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Rabota.kz"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "headhunter-kyrgyzstan",
+      "name": "HeadHunter Kyrgyzstan",
+      "url": "https://headhunter.kg/",
+      "summary": "Search by city and role across Kyrgyzstan.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Хедхантер Кыргызстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "lalafo-bishkek",
+      "name": "Lalafo Бишкек",
+      "url": "https://lalafo.kg/bishkek/rabota",
+      "summary": "The Bishkek classifieds mix résumés with vacancies. Select employer offers.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Лалафо"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "korgar",
+      "name": "Korgar.tj",
+      "url": "https://korgar.tj/",
+      "summary": "Search vacancies in Dushanbe, Khujand and other cities.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Коргар"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "somon-jobs",
+      "name": "Somon.tj — вакансии",
+      "url": "https://somon.tj/vakansii/",
+      "summary": "Browse classified job ads by district and occupation in Tajikistan.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Сомон"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "business-turkmenistan",
+      "name": "Business Turkmenistan — работа",
+      "url": "https://business.com.tm/ru/work/rabota/",
+      "summary": "Read dated vacancy announcements and confirm closing dates with the advertiser.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Бизнес Туркменистан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "flagma-tm",
+      "name": "Flagma Turkmenistan",
+      "url": "https://flagma-tm.com/ru/vacancies/",
+      "summary": "Check the work site and employer on each classified listing.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Флагма Туркменистан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ish-uz",
+      "name": "ISH.uz",
+      "url": "https://ish.uz/ru",
+      "summary": "Use Russian search controls to find openings in Uzbekistan.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Иш уз"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
@@ -4695,6 +5090,16 @@
       "id": "habr-freelance-closure",
       "name": "Хабр Фриланс — closure notice",
       "url": "https://freelance.habr.com/"
+    },
+    {
+      "id": "staff-am-home",
+      "name": "staff.am homepage",
+      "url": "https://staff.am/"
+    },
+    {
+      "id": "hr-ge-home",
+      "name": "HR.ge homepage",
+      "url": "https://www.hr.ge/"
     }
   ]
 }
