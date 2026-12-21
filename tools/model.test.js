@@ -54,6 +54,9 @@ test("curated routes include their primary sources", () => {
     ["collection=ru-cities-abroad&q=Гянджа", "headhunter-azerbaijan"],
     ["collection=ru-cities-abroad&q=Batumi", "jobox-ge"],
     ["collection=ru-cities-abroad&q=Қарағанды", "kaspi-jumys"],
+    ["collection=ru-specialties-abroad&q=туризм", "findjobs-ge"],
+    ["collection=ru-specialties-abroad&q=банки", "banks-kg"],
+    ["collection=ru-specialties-abroad&q=медицина", "hrx-az"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -122,6 +125,9 @@ test("exports use filtered resources, remove internal search fields and quote ce
     "chikchirik",
     "ekaraganda",
     "kaspi-jumys",
+    "fssa-rotations",
+    "workbench-kz",
+    "taylor-kz",
   ]);
   assert.ok(!("search" in json[0]));
   assert.match(serialize(selected, "md"), /\[Enbek\]/);
@@ -188,6 +194,21 @@ test("student programs have market coverage and employer links stay local", () =
       if (source.type === "Employer careers") {
         assert.ok(source.markets.some((c) => program.markets.includes(c)), program.id);
       }
+    }
+  }
+});
+
+test("remote, freelance, city and sector searches cover all ten markets", () => {
+  for (const query of [
+    "collection=ru-remote-abroad",
+    "collection=russian-abroad&type=freelance",
+    "collection=ru-cities-abroad",
+    "collection=ru-specialties-abroad",
+  ]) {
+    const sources = model.filter(model.read(query));
+    assert.ok(sources.every((r) => r.tags.includes("russian-abroad")), query);
+    for (const code of ["AM", "AZ", "BY", "GE", "KG", "KZ", "MD", "TJ", "TM", "UZ"]) {
+      assert.ok(hits(query + "&country=" + code).length, query + " " + code);
     }
   }
 });

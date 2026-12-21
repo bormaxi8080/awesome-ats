@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Sector searches outside Russia",
+    "text": "Add 12 resources and nine related searches for technology, healthcare, tourism, banking, rotational work and international organizations across ten markets.",
+    "ids": [
+      "devby-jobs",
+      "hrx-az",
+      "findjobs-ge",
+      "banks-kg",
+      "fssa-rotations",
+      "un-tm",
+      "stepjob-uz"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "City searches outside Russia",
     "text": "Add 11 regional resources and six city links on existing boards across ten markets. Search by local or transliterated city names.",
     "ids": [

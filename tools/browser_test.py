@@ -70,6 +70,12 @@ def check_support(page, url):
 
 
 def exercise(page, url):
+    page.goto(url + "?collection=ru-cities-abroad&q=Батуми")
+    page.click('[data-openid="jobox-ge"]')
+    assert page.locator('.details a[href="https://jobox.ge/ru/vacancy/batumi"]').count() == 1
+    page.goto(url + "?collection=ru-specialties-abroad&country=MD&q=медицина")
+    page.click('[data-openid="delucru"]')
+    assert page.locator('.details a[href="https://www.delucru.md/ru/jobs/medicine-pharmacy"]').count() == 1
     page.goto(url + "?collection=ru-remote-abroad&country=GE")
     page.click('[data-openid="findjobs-ge"]')
     assert page.locator('.details a[href="https://findjobs.ge/ru/vacancies/remote/"]').count() == 1
@@ -163,6 +169,9 @@ def exercise(page, url):
         "chikchirik",
         "ekaraganda",
         "kaspi-jumys",
+        "fssa-rotations",
+        "workbench-kz",
+        "taylor-kz",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

@@ -104,6 +104,7 @@
       "ru-internships-abroad": "Стажировки вне РФ",
       "ru-remote-abroad": "Удалёнка вне РФ",
       "ru-cities-abroad": "Города вне РФ",
+      "ru-specialties-abroad": "Отрасли вне РФ",
       "russian-abroad": "Russian outside RU",
       "russian-language": "Russian · Русский",
       "browse-without-login": "Public browsing",

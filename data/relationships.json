@@ -438,5 +438,50 @@
     "from": "flagma-tm",
     "to": "flagma-turkmenabat",
     "label": "Flagma · Turkmenabat"
+  },
+  {
+    "from": "delucru",
+    "to": "delucru-health",
+    "label": "Delucru · Medicine and pharmacy"
+  },
+  {
+    "from": "medjob-am",
+    "to": "medjob-armenia",
+    "label": "MedJob.am · Armenia"
+  },
+  {
+    "from": "hrx-az",
+    "to": "hrx-hotels",
+    "label": "HRX · Hospitality"
+  },
+  {
+    "from": "delucru",
+    "to": "delucru-hotels",
+    "label": "Delucru · Hospitality"
+  },
+  {
+    "from": "findjobs-ge",
+    "to": "findjobs-tourism",
+    "label": "FindJobs · Tourism"
+  },
+  {
+    "from": "ita-remote-am",
+    "to": "ita-finance",
+    "label": "ITA Jobs · Finance"
+  },
+  {
+    "from": "findjobs-ge",
+    "to": "findjobs-it",
+    "label": "FindJobs · IT"
+  },
+  {
+    "from": "somon-jobs",
+    "to": "somon-it",
+    "label": "Somon · Dushanbe IT"
+  },
+  {
+    "from": "flagma-tm",
+    "to": "flagma-it",
+    "label": "Flagma · IT"
   }
 ]

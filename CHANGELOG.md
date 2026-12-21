@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.20
+
+- Add 12 resources and nine related searches for technology, healthcare, tourism, banking, rotational work and international organizations across ten markets.
+
 ## 2026-12-21.19
 
 - Add 11 regional resources and six city links on existing boards across ten markets. Search by local or transliterated city names.

@@ -9,6 +9,46 @@
 - [getmatch](https://getmatch.ru/) — Explore technology vacancies and compare compensation for similar roles.
 - [NEWHR Vacancies](https://newhr.org/vacancies) — Find open searches and recruiter contacts. Closed assignments appear in a separate list.
 
+## Sector searches outside Russia
+
+Open a sector link to skip the general search. On the web edition, related searches appear in the source details. Check each posting for working languages and professional qualifications.
+
+### Healthcare and hospitality
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Moldova | [Delucru · Medicine and pharmacy](https://www.delucru.md/ru/jobs/medicine-pharmacy) | Compare pharmacy and clinical roles in Moldova. |
+| Armenia | [MedJob.am · Armenia](https://medjob.am/ru) | Search nationwide or narrow the search to [MedJob.am](https://medjob.am/ru/city/gyumri) in Gyumri. |
+| Azerbaijan | [HRX.az](https://hrx.az/ru/vakansii/medicina-i-farma) | Find medical and pharmaceutical roles in Baku and across Azerbaijan. |
+| Azerbaijan | [HRX · Hospitality](https://hrx.az/ru/vakansii/turizm-oteli-restorany) | Compare restaurant, hotel and tourism vacancies. |
+| Moldova | [Delucru · Hospitality](https://www.delucru.md/ru/jobs/tourism-hotel-staff) | Look for travel and hotel staff roles by location. |
+| Georgia | [FindJobs · Tourism](https://findjobs.ge/ru/vacancies/tourism/) | Check the season and shift schedule for hotel work in Georgia. |
+
+### Finance, field work and international organizations
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Armenia | [ITA Jobs · Finance](https://jobs.ita.am/ru/vacancies/finance) | Check the workplace for each finance job. This category includes office roles. |
+| Kyrgyzstan | [Banks.kg](https://banks.kg/vacancies) | Compare banking vacancies across institutions and check the branch location. |
+| Kazakhstan | [FSSA](https://fssa.kz/vacancies/vahta/) | Review rotational jobs from a recruitment agency. Confirm the shift cycle, travel and accommodation. |
+| Turkmenistan | [UN Turkmenistan](https://turkmenistan.un.org/ru/jobs) | Check UN agency vacancies and closing dates in Turkmenistan. Individual notices may be in English. |
+
+### Technology and telecommunications
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Belarus | [jobs.dev.by](https://jobs.devby.io/) | Search the Belarusian technology job board by role and check the employer profile. |
+| Belarus | [Zorky](https://zorky.work/ru/jobs/country/belarus/minsk) | Start with technology jobs in Minsk and check the work arrangement. |
+| Georgia | [FindJobs · IT](https://findjobs.ge/ru/vacancies/it/) | Search IT and programming vacancies in Georgia. |
+| Kazakhstan | [WorkBench.kz](https://workbench.kz/) | Compare technology jobs by location or look for remote roles. |
+| Kazakhstan | [Taylor](https://taylor.kz/jobs/city/almaty) | Browse IT vacancies in Almaty and check the required experience. |
+| Kyrgyzstan | [DevKG](https://devkg.com/ru/rabota) | Compare technology jobs in Bishkek with remote openings. |
+| Tajikistan | [Dushanbe City IT](https://jobs.dc.tj/it/index.php) | Go directly to Dushanbe City’s technology team for IT roles at the bank. |
+| Tajikistan | [Somon · Dushanbe IT](https://somon.tj/vakansii/it--telekom--kompyuteryi/dushanbe/) | Compare local IT, telecom and computer service ads in Dushanbe. |
+| Turkmenistan | [Flagma · IT](https://flagma-tm.com/ru/vacancies/it-kompyutery-internet/) | Check the job location for IT and internet service listings. |
+| Uzbekistan | [IT-Jobs.uz](https://it-jobs.uz/ru) | Compare office and remote technology roles in Uzbekistan. |
+| Uzbekistan | [StepJob](https://stepjob.uz/ru/vacancies/category/it) | Browse the IT and telecom category and check the employer and city. |
+
 ## Russian-language Telegram channels
 
 Open the public feed to check the date and location. Some channels mix vacancies with ads or candidate profiles. Match the role and recruiter against the employer’s own careers page before sharing personal information.

@@ -4,6 +4,11 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Recheck 41 new resources and 20 related URLs from the built catalogue. All 61 returned HTTP 200 without redirects. Availability of individual jobs varies.
+
+- [x] 2026-12-21 — Verify 21 specialist destinations and test Russian sector searches. Check market coverage for remote, freelance, city and sector collections.
+- [ ] Review language requirements in new UN notices and check FSSA rotation schedules when listings change.
+
 - [x] 2026-12-21 — Check 17 regional destinations. Distinguish city filters, regional searches and the Osh municipal archive.
 - [ ] Recheck the Osh archive for new competitions and review city filters after board redirects.
 
