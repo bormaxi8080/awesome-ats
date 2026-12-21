@@ -4,6 +4,10 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Recheck the built collection. All 47 entries and six related links returned HTTP 200. hh.kz selected Almaty.
+- [x] 2026-12-21 — Check 13 agency pages and three vacancy boards. Branson lists Tajikistan as a sourcing market for European roles.
+- [ ] Find a dedicated agency with a Russian-language page for domestic hiring in Tajikistan. Check Orlan’s vacancy list again when listings appear. Keep its recruitment service searchable.
+
 - [x] 2026-12-21 — Check nine aggregators against their descriptions of listing sources. Link the source policies of Belmeta, FindJobs.ge, Qyzmet and Ishkop.
 - [ ] Recheck local Jooble and Careerjet editions and JobSpider Armenia when public previews are accessible. Verify the actual interface language before inclusion.
 

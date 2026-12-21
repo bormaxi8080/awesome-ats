@@ -19,6 +19,26 @@ For a comparison, ask how the product records data sources, communication prefer
 - {{jcat}} — {{jcat:summary}}
 - {{hrscanner}} — {{hrscanner:summary}}
 
+### Recruiting agencies outside Russia
+
+The country column identifies the agency’s market. Follow a vacancy link to see current searches. Confirm the employer and work location on the original posting.
+
+| Market | Agency | Focus | Vacancy board |
+| --- | --- | --- |
+| Belarus | {{ancor-by}} | {{ancor-by:summary}} | {{ancor-by-jobs}} |
+| Belarus | {{gubanova}} | {{gubanova:summary}} | — |
+| Moldova | {{peoplepartner-md}} | {{peoplepartner-md:summary}} | — |
+| Moldova | {{hr-solutions-md}} | {{hr-solutions-md:summary}} | — |
+| Armenia | {{tanger-am}} | {{tanger-am:summary}} | {{tanger-am-jobs}} |
+| Azerbaijan | {{super-personal-az}} | {{super-personal-az:summary}} | — |
+| Georgia | {{ecom-group-ge}} | {{ecom-group-ge:summary}} | — |
+| Kazakhstan | {{ancor-kz}} | {{ancor-kz:summary}} | {{ancor-kz-jobs}} |
+| Kyrgyzstan | {{alfaleader-kg}} | {{alfaleader-kg:summary}} | — |
+| Turkmenistan | {{orlan-tm}} | {{orlan-tm:summary}} | — |
+| Uzbekistan | {{resurs-uz}} | {{resurs-uz:summary}} | — |
+| Uzbekistan | {{hr-planet-uz}} | {{hr-planet-uz:summary}} | — |
+| Central Asia | {{branson-central-asia}} | {{branson-central-asia:summary}} | — |
+
 ### Recruiting agencies in Russia
 
 Use the agency link for hiring services and the vacancies link for open searches. Check which company will employ you before applying.

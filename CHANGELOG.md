@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.14
+
+- Add 13 agencies and three vacancy boards. Follow local searches from ANCOR in Belarus and Kazakhstan and Tanger in Armenia. Distinguish recruitment markets from destination countries.
+
 ## 2026-12-21.13
 
 - Match standalone uppercase country codes to market tags. The Kyrgyz section of staffing.kz now appears under `KG` even though its domain ends in .kz.

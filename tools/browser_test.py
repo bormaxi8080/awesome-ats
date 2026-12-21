@@ -90,6 +90,7 @@ def exercise(page, url):
     assert "Finder" in page.locator(".rname").all_text_contents()
     for source, target, destination in [
         ("vk-careers", "vk-internships", "https://internship.vk.company/internship"),
+        ("tanger-am", "tanger-am-jobs", "https://tanger.am/ru/vacancies"),
         ("finder-work", "tg-theyseeku", "https://t.me/s/theyseeku"),
         ("ancor", "ancor-jobs", "https://ancor.ru/vacancy/"),
     ]:
@@ -135,6 +136,9 @@ def exercise(page, url):
         "qyzmet",
         "finder-kz",
         "staffing-kz",
+        "ancor-kz",
+        "ancor-kz-jobs",
+        "branson-central-asia",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

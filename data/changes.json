@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Recruiting agencies and client vacancies",
+    "text": "Add 13 agencies and three vacancy boards. Follow local searches from ANCOR in Belarus and Kazakhstan and Tanger in Armenia. Distinguish recruitment markets from destination countries.",
+    "ids": [
+      "ancor-by",
+      "ancor-kz",
+      "tanger-am",
+      "ecom-group-ge",
+      "orlan-tm",
+      "branson-central-asia"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Nine regional job searches",
     "text": "Compare nine aggregators across Belarus, Georgia, Kazakhstan, Kyrgyzstan and Uzbekistan. Country editions of Finder and Staffing link to each other.",
     "ids": [

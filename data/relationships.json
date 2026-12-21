@@ -273,5 +273,30 @@
     "from": "staffing-kz",
     "to": "staffing-kg",
     "label": "Other market"
+  },
+  {
+    "from": "ancor-by",
+    "to": "ancor-by-jobs",
+    "label": "Vacancies"
+  },
+  {
+    "from": "ancor",
+    "to": "ancor-by",
+    "label": "Other market"
+  },
+  {
+    "from": "tanger-am",
+    "to": "tanger-am-jobs",
+    "label": "Vacancies"
+  },
+  {
+    "from": "ancor-kz",
+    "to": "ancor-kz-jobs",
+    "label": "Vacancies"
+  },
+  {
+    "from": "ancor",
+    "to": "ancor-kz",
+    "label": "Other market"
   }
 ]

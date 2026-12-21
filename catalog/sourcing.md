@@ -19,6 +19,26 @@ For a comparison, ask how the product records data sources, communication prefer
 - [JCat](https://www.jcat.ru/) — Publish a vacancy on several job boards from one employer account.
 - [HRscanner](https://www.hrscanner.ru/) — Online assessments for candidates and employees.
 
+### Recruiting agencies outside Russia
+
+The country column identifies the agency’s market. Follow a vacancy link to see current searches. Confirm the employer and work location on the original posting.
+
+| Market | Agency | Focus | Vacancy board |
+| --- | --- | --- |
+| Belarus | [ANCOR Belarus](https://ancor.by/) | Recruitment and staffing services in Belarus. | [ANCOR Belarus — вакансии](https://ancor.by/vacancy/) |
+| Belarus | [Gubanova & Partners](https://gubanova.by/) | Minsk recruitment agency offering candidate search and HR services. | — |
+| Moldova | [PeoplePartner Moldova](https://www.peoplepartner.md/ru/) | Local and international recruitment for employers in Moldova. | — |
+| Moldova | [hr solutions Moldova](https://hrsolution.md/ru) | Specialist, executive and volume hiring in Moldova. | — |
+| Armenia | [Танжер](https://tanger.am/ru) | Yerevan recruiting company with a separate list of client searches. | [Танжер — вакансии](https://tanger.am/ru/vacancies) |
+| Azerbaijan | [Super Personal](https://superpersonal.az/ru/) | Household staffing agency in Baku. | — |
+| Georgia | [E-Com Group](https://ecomgroup.ge/ru/) | Tbilisi-based international recruitment agency. Check the destination country for each assignment. | — |
+| Kazakhstan | [ANCOR Kazakhstan](https://ancor.kz/) | Executive search, project recruitment and staffing services in Kazakhstan. | [ANCOR Kazakhstan — вакансии](https://ancor.kz/vacancy/) |
+| Kyrgyzstan | [Alfaleader](https://alfaleader.kg/) | Bishkek training center and recruitment agency. Look for the personnel selection section. | — |
+| Turkmenistan | [Orlan](https://orlan.org/web/index.php/hr) | Ashgabat recruitment agency offering candidate sourcing and assessment. | — |
+| Uzbekistan | [Resurs Recruitment Personnel](https://resurs.uz/) | Recruitment services for employers in Tashkent. | — |
+| Uzbekistan | [HR Planet](https://hrplanet.uz/) | Tashkent agency recruiting technology, sales and management staff. | — |
+| Central Asia | [Branson International Recruitment](https://branson-recruitment.kz/employers/) | Kazakhstan-based agency sourcing candidates in Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan for European employers. The four markets describe recruitment origins. | — |
+
 ### Recruiting agencies in Russia
 
 Use the agency link for hiring services and the vacancies link for open searches. Check which company will employ you before applying.

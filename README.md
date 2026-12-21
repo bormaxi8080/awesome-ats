@@ -6,7 +6,7 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The directory covers **284 resources**, **48 individually tagged markets** and **25 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **300 resources**, **48 individually tagged markets** and **25 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
@@ -43,7 +43,15 @@ The directory covers **284 resources**, **48 individually tagged markets** and *
 
 ## Russia and Russian-language resources
 
-Browse [Russian-language sources outside Russia](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad) in [Belarus and Moldova](catalog/regions.md#europe), the [South Caucasus and Central Asia](catalog/regions.md#caucasus-and-central-asia). Search for an uppercase market code such as `KG` or [compare aggregators](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=aggregator). A Russian interface does not guarantee Russian-language vacancies.
+### Beyond Russia
+
+[Russian-language sources outside Russia](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad) cover ten markets. Choose a country or search for an uppercase market code such as `KG`. Check the working language in each vacancy.
+
+- Find boards in [Belarus and Moldova](catalog/regions.md#europe) or the [South Caucasus and Central Asia](catalog/regions.md#caucasus-and-central-asia).
+- [Compare aggregators](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=aggregator) and check the original employer listing.
+- [Browse agencies by market](catalog/sourcing.md#recruiting-agencies-outside-russia) or [filter the agency directory](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=recruiting-agency).
+
+### Russia and cross-border resources
 
 Browse [Telegram vacancy feeds](https://bormaxi8080.github.io/awesome-ats/?collection=telegram) or choose a [channel by profession](catalog/specialties.md#russian-language-telegram-channels). Search for a handle such as `@product_jobs`.
 

@@ -56,6 +56,8 @@ Search by city in Russian or English. The public service in St Petersburg also p
 
 ## Caucasus and Central Asia
 
+Check [recruiting agencies](sourcing.md#recruiting-agencies-outside-russia) for agency-led searches. Some agencies recruit locally for roles abroad.
+
 See also [Russian-language search engines](search.md#russian-language-search-across-markets) for Georgia, Kazakhstan, Kyrgyzstan and Uzbekistan.
 
 | Market | Sources | Distinction |

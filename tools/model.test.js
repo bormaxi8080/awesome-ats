@@ -35,6 +35,8 @@ test("curated routes include their primary sources", () => {
     ["country=KG&type=aggregator", "staffing-kg"],
     ["collection=russian-abroad&type=aggregator", "belmeta"],
     ["q=staffing.kz/kg", "staffing-kg"],
+    ["collection=russian-abroad&type=recruiting-agency&country=GE", "ecom-group-ge"],
+    ["collection=russian-abroad&type=recruiting-agency&country=TJ", "branson-central-asia"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -83,6 +85,9 @@ test("exports use filtered resources, remove internal search fields and quote ce
     "qyzmet",
     "finder-kz",
     "staffing-kz",
+    "ancor-kz",
+    "ancor-kz-jobs",
+    "branson-central-asia",
   ]);
   assert.ok(!("search" in json[0]));
   assert.match(serialize(selected, "md"), /\[Enbek\]/);
@@ -122,4 +127,15 @@ test("Russian editions and the Russian market filter independently", () => {
   assert.ok(hits("country=RU").includes("habr-career"));
   assert.ok(hits("q=Россия").includes("huntflow"));
   assert.deepEqual(hits("q=huntflow.ai"), ["huntflow"]);
+});
+
+test("Russian-language sources outside Russia have explicit market coverage", () => {
+  const sources = model.filter(model.read("collection=russian-abroad"));
+  for (const row of sources) {
+    assert.ok(row.languages.includes("Russian"), row.id);
+    assert.ok(row.markets.length && !row.markets.includes("RU"), row.id);
+  }
+  assert.ok(hits("q=KG").includes("staffing-kg"));
+  assert.ok(!hits("q=KZ").includes("staffing-kg"));
+  assert.ok(hits("q=staffing.kz").includes("staffing-kg"));
 });

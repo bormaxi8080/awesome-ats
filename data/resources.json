@@ -5197,6 +5197,368 @@
         "central-asia"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "ancor-by",
+      "name": "ANCOR Belarus",
+      "url": "https://ancor.by/",
+      "summary": "Recruitment and staffing services in Belarus.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Анкор Беларусь"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ancor-by-jobs",
+      "name": "ANCOR Belarus — вакансии",
+      "url": "https://ancor.by/vacancy/",
+      "summary": "Browse the agency’s listings in Belarus. Confirm the hiring company and the application deadline.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Анкор Беларусь"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "gubanova",
+      "name": "Gubanova & Partners",
+      "url": "https://gubanova.by/",
+      "summary": "Minsk recruitment agency offering candidate search and HR services.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Губанова"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "peoplepartner-md",
+      "name": "PeoplePartner Moldova",
+      "url": "https://www.peoplepartner.md/ru/",
+      "summary": "Local and international recruitment for employers in Moldova.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Пипл Партнер"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hr-solutions-md",
+      "name": "hr solutions Moldova",
+      "url": "https://hrsolution.md/ru",
+      "summary": "Specialist, executive and volume hiring in Moldova.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Кишинёв"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tanger-am",
+      "name": "Танжер",
+      "url": "https://tanger.am/ru",
+      "summary": "Yerevan recruiting company with a separate list of client searches.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Tanger"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tanger-am-jobs",
+      "name": "Танжер — вакансии",
+      "url": "https://tanger.am/ru/vacancies",
+      "summary": "Browse the agency’s listings in Armenia. Confirm the hiring company and the application deadline.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Tanger"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "super-personal-az",
+      "name": "Super Personal",
+      "url": "https://superpersonal.az/ru/",
+      "summary": "Household staffing agency in Baku.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Супер Персонал"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ecom-group-ge",
+      "name": "E-Com Group",
+      "url": "https://ecomgroup.ge/ru/",
+      "summary": "Tbilisi-based international recruitment agency. Check the destination country for each assignment.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Тбилиси"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ancor-kz",
+      "name": "ANCOR Kazakhstan",
+      "url": "https://ancor.kz/",
+      "summary": "Executive search, project recruitment and staffing services in Kazakhstan.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Анкор Казахстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ancor-kz-jobs",
+      "name": "ANCOR Kazakhstan — вакансии",
+      "url": "https://ancor.kz/vacancy/",
+      "summary": "Browse the agency’s listings in Kazakhstan. Confirm the hiring company and the application deadline.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Анкор Казахстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "alfaleader-kg",
+      "name": "Alfaleader",
+      "url": "https://alfaleader.kg/",
+      "summary": "Bishkek training center and recruitment agency. Look for the personnel selection section.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Альфалидер"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "orlan-tm",
+      "name": "Orlan",
+      "url": "https://orlan.org/web/index.php/hr",
+      "summary": "Ashgabat recruitment agency offering candidate sourcing and assessment.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Орлан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "resurs-uz",
+      "name": "Resurs Recruitment Personnel",
+      "url": "https://resurs.uz/",
+      "summary": "Recruitment services for employers in Tashkent.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ресурс"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hr-planet-uz",
+      "name": "HR Planet",
+      "url": "https://hrplanet.uz/",
+      "summary": "Tashkent agency recruiting technology, sales and management staff.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эйчар Планет"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "branson-central-asia",
+      "name": "Branson International Recruitment",
+      "url": "https://branson-recruitment.kz/employers/",
+      "summary": "Kazakhstan-based agency sourcing candidates in Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan for European employers. The four markets describe recruitment origins.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "KZ",
+        "KG",
+        "TJ",
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Брансон"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
