@@ -38,6 +38,8 @@ The country column identifies the agency’s market. Follow a vacancy link to se
 | Uzbekistan | [Resurs Recruitment Personnel](https://resurs.uz/) | Recruitment services for employers in Tashkent. | — |
 | Uzbekistan | [HR Planet](https://hrplanet.uz/) | Tashkent agency recruiting technology, sales and management staff. | — |
 | Central Asia | [Branson International Recruitment](https://branson-recruitment.kz/employers/) | Kazakhstan-based agency sourcing candidates in Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan for European employers. The four markets describe recruitment origins. | — |
+| Poland and the Netherlands | [Tvojarabota](https://tvojarabota.pl/ru/glavnaya/) | Choose Poland or the Netherlands and check the employing company with the agency. | — |
+| Netherlands | [Nieuwe Werkers](https://nieuwewerkers.nl/ru/werk-zoeken/) | Register for placement in logistics or production. The agency describes sample roles separately from current openings. | — |
 
 ### Recruiting agencies in Russia
 

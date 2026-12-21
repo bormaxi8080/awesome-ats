@@ -2,9 +2,48 @@
 
 [Awesome ATS](../README.md) · [Public employment portals](public.md) · [Global search engines](search.md) · [Specialist boards](specialties.md)
 
-[Americas](#americas) · [Europe](#europe) · [Caucasus and Central Asia](#caucasus-and-central-asia) · [Middle East and Africa](#middle-east-and-africa) · [South and East Asia](#south-and-east-asia) · [Oceania](#oceania)
+[Russian-language searches](#russian-language-searches) · [Americas](#americas) · [Europe](#europe) · [Caucasus and Central Asia](#caucasus-and-central-asia) · [Middle East and Africa](#middle-east-and-africa) · [South and East Asia](#south-and-east-asia) · [Oceania](#oceania)
 
 Choose the market where the employer can hire you. National site coverage and work eligibility are separate questions. Lists are selective. A regional service may default to your current location.
+
+## Russian-language searches
+
+These boards offer Russian navigation or vacancy notices. Check the language of the job itself and where the employer can hire. For additional routes, compare [aggregators](search.md#russian-language-search-across-markets), [recruiters](sourcing.md#recruiting-agencies-outside-russia), [direct employers](career-pages.md#employer-portals-outside-russia) and [Telegram feeds](specialties.md#local-telegram-feeds-outside-russia).
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Serbia | [Radim.rs](https://radim.rs/) | Search Serbian employers advertising to Russian speakers and compare company profiles. |
+| Montenegro | [Monte.work](https://monte.work/) | Browse local hospitality, teaching and service vacancies by occupation. |
+| Bulgaria | [Zaplata.bg](https://www.zaplata.bg/ru/) | Use the Russian interface to search Bulgarian listings. Job descriptions can be in Bulgarian. |
+| Bulgaria | [Nexus Point](https://www.nexuspoint.bg/ru/jobs) | Compare logistics, construction and hospitality jobs by city. |
+| Romania | [RabotaGo Romania](https://rabotago.com/countries/romania) | Start with the Romanian results and narrow by region before contacting a recruiter. |
+| Poland | [99 by CleanWhale](https://99.cleanwhale.pl/ru/jobs/) | Browse the jobs section of the local classifieds separately from housing and services. |
+| Czechia | [JobsPrague](https://jobsprague.cz/rabota/praga) | Search Prague vacancies by occupation. Check the workplace when switching to the wider European feed. |
+| Latvia | [CV.lv](https://www.cv.lv/ru) | Search Latvian vacancies and set up alerts using the Russian navigation. |
+| Latvia | [SS.lv](https://www.ss.lv/ru/work/are-required/) | Open the hiring section by occupation to avoid mixing offers with job seeker ads. |
+| Lithuania | [CVonline.lt](https://www.cvonline.lt/ru) | Explore Lithuanian employers and vacancy alerts in the Russian edition. |
+| Estonia | [BIGRU.ee](https://bigru.ee/rabota/vakansii/) | Check whether an Estonian classified offers work or advertises a candidate’s services. |
+| Estonia | [CV.ee · Русский](https://www.cv.ee/ru) | Switch to the Russian edition of [CV.ee](https://www.cv.ee/en) for search and alerts. |
+| Germany | [OKRabota.de](https://okrabota.de/) | Compare local job ads in Russian and check the work address and shift length. |
+| Germany | [JobMESH Germany](https://jobmesh.de/ru-germany/jobs) | Start with the guide for Russian speakers and check the German requirements in the linked offers. |
+| Netherlands | [Nieuwe Werkers](https://nieuwewerkers.nl/ru/werk-zoeken/) · [Tvojarabota](https://tvojarabota.pl/ru/glavnaya/) | Compare [agency placement options](sourcing.md#recruiting-agencies-outside-russia) and confirm the worksite. |
+| Portugal | [HeadHunter Portugal](https://portugal.hh.ru/vacancies) | Compare Portugal listings and confirm where the employer accepts remote applicants. |
+| Spain | [Trud.es](https://trud.es/) | Browse vacancies separately from résumés on this Spanish board for Russian speakers. |
+| Spain | [Elcontacto](https://elcontacto.ru/ispaniya/rabota/) | Check the city and posting date in the employment section of this community board. |
+| Cyprus | [CyprusJobs.eu](https://cyprusjobs.eu/ru) | Compare openings by city, including Limassol and Nicosia. |
+| Cyprus | [CyprusJobs.com](https://www.cyprusjobs.com/ru/listing) | Browse the listings in Russian and check the language of the original job description. |
+| Türkiye | [Turkish Club](https://turkish.club/ru/jobs) | Separate direct employers from agencies and compare salary terms. |
+| Israel | [НаРаботу](https://narabotu.co.il/ru/) | Browse Israeli vacancies and check the level of Hebrew requested by the employer. |
+| Israel | [WORK Israel](https://work.co.il/ru/) | Use the Russian filters to compare openings by field and location. |
+| Israel | [Workis](https://workis.co.il/) | Look for direct hiring notices and confirm which company will sign the contract. |
+| United Arab Emirates | [Friends Energy Dubai](https://friends.energy/city/dubai/jobs) | Select vacancies to exclude candidate profiles from the Dubai results. |
+| Thailand | [HeadHunter Thailand](https://thailand.hh.ru/vacancies) | Check the city and whether a role calls for local presence in Thailand. |
+| Indonesia | [HeadHunter Indonesia](https://indonesia.hh.ru/vacancies) | Compare Indonesia postings and check the island and work arrangement before applying. |
+| Vietnam | [VietnamLife](https://vietnamlife.life/jobs/) | Look for local openings in Nha Trang and Da Nang and check the posting date. |
+| Vietnam | [eno.vn](https://eno.vn/ru/c/jobs) | Browse employment classifieds and confirm the hiring business and city. |
+| United States | [Нашли](https://nashli.us/) | Start with New York jobs advertised in Russian and compare locations across boroughs. |
+| United States | [RUMesto](https://rumesto.com/catalog/job/) | Use the US community portal’s jobs category and verify the state and employer. |
+| Canada | [CanaOne](https://canaone.ca/rabota/kanada/) | Switch from Canada to a specific city such as Toronto or Vancouver before comparing offers. |
 
 ## Americas
 
@@ -32,7 +71,7 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Finland | [Duunitori](https://duunitori.fi/) | Finnish-language job search. |
 | Norway | [FINN Jobb](https://www.finn.no/job/) · [Jobbnorge](https://www.jobbnorge.no/) | Local vacancy boards. |
 | Sweden | [Platsbanken](https://arbetsformedlingen.se/platsbanken/) | Search vacancies through the Swedish Public Employment Service. |
-| Estonia | [CV.ee](https://www.cv.ee/en) | Local listings with English navigation. |
+| Estonia | [CV.ee](https://www.cv.ee/en) | Browse the Estonian board in English or follow the Russian edition in the related links. |
 | Poland | [Pracuj.pl](https://www.pracuj.pl/) | General job board. |
 | Czechia | [Jobs.cz](https://www.jobs.cz/) | General job board. |
 | Belarus | [Работа.by](https://rabota.by/) · [Praca.by](https://praca.by/) | Choose a city before comparing offers. |

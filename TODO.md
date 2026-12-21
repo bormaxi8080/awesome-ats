@@ -4,6 +4,10 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Verify 35 websites, 15 public Telegram feeds and the Russian edition of CV.ee. All 51 URLs returned HTTP 200 without redirects. Check vacancy language separately from navigation.
+- [ ] Revisit the Montenegro and Bali HeadHunter routes if they stop redirecting to Moscow. Keep the deleted Montework Telegram feed separate from the active Monte.work board.
+- [ ] Recheck the Workmarket.cz Russian edition after the TLS error and look for additional local boards in Romania and Montenegro.
+
 - [x] 2026-12-21 — Recheck 41 new resources and 20 related URLs from the built catalogue. All 61 returned HTTP 200 without redirects. Availability of individual jobs varies.
 
 - [x] 2026-12-21 — Verify 21 specialist destinations and test Russian sector searches. Check market coverage for remote, freelance, city and sector collections.

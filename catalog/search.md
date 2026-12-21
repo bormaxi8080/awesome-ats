@@ -29,6 +29,7 @@ Follow the source link and compare employer, city and posting date before counti
 | Kyrgyzstan | [Finder Kyrgyzstan](https://kg.finder.work/) | Compare public employment sources, job boards and employers across Kyrgyzstan. |
 | Kyrgyzstan | [Staffing Kyrgyzstan](https://staffing.kz/kg) | Find jobs on Kyrgyz employers’ career sites through this country-specific search. |
 | Uzbekistan | [Ishkop.uz](https://ishkop.uz/) | Search Uzbek job sites together and check the original vacancy for application details. [Sources](https://ishkop.uz/about). |
+| Lithuania | [Darbix](https://www.darbix.lt/ru/rabota-dlya-russkogovoryashchikh/) | Check the original listing behind each Lithuanian search result for Russian speakers. |
 
 ## Employer career pages
 

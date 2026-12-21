@@ -74,6 +74,21 @@ Use the city or the channel handle to find a feed. Check whether a post quotes p
 | Tajikistan | [Работа в Таджикистане](https://t.me/s/workintj) | Compare advertised employers in accounting, sales and technology. |
 | Uzbekistan | [Tash Jobs](https://t.me/s/tashjobs) | Tashkent listings from local businesses and production teams. |
 | Uzbekistan | [CareerUz](https://t.me/s/careeruz) | Browse Tashkent roles including marketing and social media work. |
+| Serbia | [Вакансии Сербии](https://t.me/s/serbia_vacancies) | Check Belgrade service, retail and skilled trade posts for the district and shift. |
+| Serbia | [Вакансии в Сербии](https://t.me/s/serbiawork) | Compare local education and marketing roles with remote posts. |
+| Czechia | [Работа в Праге и Чехии](https://t.me/s/czech_info_rabota) | Check hotel and courier vacancies in Prague and Plzeň. Posts appear in several languages. |
+| Lithuania | [Работа в Литве](https://t.me/s/darbas_lt) | Compare seasonal food production and packing shifts by town. |
+| Germany | [Work in Germany](https://t.me/s/germanworks) | Search for German occupation titles alongside Russian descriptions of trade and kitchen roles. |
+| Germany | [Работа в Германии](https://t.me/s/arbeiten_in_deutsch) | Check local notices for hotel, care and construction work around Berlin. |
+| Spain | [Работа в Испании](https://t.me/s/rabotavispanii) | Check the city and pay period on warehouse and hospitality posts. |
+| Cyprus | [CY IT HR Vacancy](https://t.me/s/cyithr) | Look for Cyprus technology and marketing posts. Check office expectations and working languages. |
+| Türkiye | [Турция. Работа](https://t.me/s/job_in_turkiye) | Compare restaurant and office vacancies in Antalya and other Turkish cities. |
+| Israel | [Есть работа в Израиле](https://t.me/s/estrabota_israel) | Search northern Israel for manufacturing and electronics jobs and verify the shift pattern. |
+| United Arab Emirates | [Работа в Дубае и ОАЭ](https://t.me/s/WorkingDubai) | Browse teaching, administration and restaurant posts by hashtag. |
+| United Arab Emirates | [Работа в Дубае](https://t.me/s/rabotai_dubai) | Check the named employer for hotel and property management roles. |
+| Vietnam | [Работа во Вьетнаме](https://t.me/s/nha_trang_rabota_vakansii) | Check the city on food service, teaching and delivery vacancies across Vietnam. |
+| United States | [Работа в Нью-Йорке](https://t.me/s/JobsInNewYork) | Check the state in each post. The feed includes Brooklyn jobs and listings outside New York. |
+| Canada | [Вакансии в Канаде](https://t.me/s/vacanciesincanada) | Compare roles in food retail, facilities and education. Check the province on the original posting. |
 
 ### General and agency listings
 

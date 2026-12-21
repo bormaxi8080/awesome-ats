@@ -70,6 +70,15 @@ def check_support(page, url):
 
 
 def exercise(page, url):
+    page.goto(url + "?collection=ru-world")
+    assert page.locator('[data-pick="ru-world"]').get_attribute("aria-pressed") == "true"
+    page.click('[data-go="country"]')
+    page.locator('path[data-market="RS"]').dispatch_event("click")
+    assert "country=RS" in page.url
+    assert "Radim.rs" in page.locator(".rname").all_text_contents()
+    page.goto(url + "?collection=ru-world&country=EE")
+    page.click('[data-openid="cv-ee"]')
+    assert page.locator('.details a[href="https://www.cv.ee/ru"]').count() == 1
     page.goto(url + "?collection=ru-cities-abroad&q=Батуми")
     page.click('[data-openid="jobox-ge"]')
     assert page.locator('.details a[href="https://jobox.ge/ru/vacancy/batumi"]').count() == 1

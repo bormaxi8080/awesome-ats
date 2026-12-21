@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.21
+
+- Add 35 websites and 15 Telegram feeds across Europe, the Middle East, Southeast Asia and North America. Link the Russian edition of CV.ee from its existing card. Add 14 markets to the map and country filters.
+
 ## 2026-12-21.20
 
 - Add 12 resources and nine related searches for technology, healthcare, tourism, banking, rotational work and international organizations across ten markets.

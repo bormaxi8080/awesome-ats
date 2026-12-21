@@ -35,6 +35,8 @@ These pages offer Russian navigation or hiring information. Check the working la
 | Turkmenistan | [Nexia Turkmenistan](https://nexia.tm/ru/company/career/vacancy) | Review local audit and consulting vacancies and candidate requirements. [Student program](https://nexia.tm/ru/company/career/probation). |
 | Uzbekistan | [Uzum](https://people.uzum.com/career/ru/vacancies) | Filter technology, e-commerce and finance roles across Uzum teams. [Student program](https://people.uzum.com/career/ru/internship). |
 | Uzbekistan | [Ipoteka Bank OTP Group](https://www.ipotekabank.uz/ru/about/karera/) | Explore bank teams and follow the vacancy link for current positions. [Student program](https://careerpath.ipotekabank.uz/ru/). |
+| Portugal | [Portugues.pt](https://portugues.pt/vacancies) | Review the Lisbon language school’s own positions and the languages required for administrative work. |
+| Thailand | [GoGo Phuket](https://gogophuket.com/ru/jobs/) | Check the operator’s instructor and guide roles in Phuket for language and driving requirements. |
 
 ### Russia
 

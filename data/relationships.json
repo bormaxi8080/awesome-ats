@@ -483,5 +483,10 @@
     "from": "flagma-tm",
     "to": "flagma-it",
     "label": "Flagma · IT"
+  },
+  {
+    "from": "cv-ee",
+    "to": "cv-ee-ru",
+    "label": "CV.ee · Русский"
   }
 ]

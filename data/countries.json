@@ -401,5 +401,121 @@
       "Туркмения",
       "Türkmenistan"
     ]
+  },
+  "RS": {
+    "name": "Serbia",
+    "region": "Europe",
+    "aliases": [
+      "Сербия",
+      "Srbija",
+      "Србија"
+    ]
+  },
+  "ME": {
+    "name": "Montenegro",
+    "region": "Europe",
+    "aliases": [
+      "Черногория",
+      "Crna Gora",
+      "Црна Гора"
+    ]
+  },
+  "BG": {
+    "name": "Bulgaria",
+    "region": "Europe",
+    "aliases": [
+      "Болгария",
+      "България"
+    ]
+  },
+  "RO": {
+    "name": "Romania",
+    "region": "Europe",
+    "aliases": [
+      "Румыния",
+      "România"
+    ]
+  },
+  "LV": {
+    "name": "Latvia",
+    "region": "Europe",
+    "aliases": [
+      "Латвия",
+      "Latvija"
+    ]
+  },
+  "LT": {
+    "name": "Lithuania",
+    "region": "Europe",
+    "aliases": [
+      "Литва",
+      "Lietuva"
+    ]
+  },
+  "NL": {
+    "name": "Netherlands",
+    "region": "Europe",
+    "aliases": [
+      "Нидерланды",
+      "Nederland",
+      "Голландия"
+    ]
+  },
+  "PT": {
+    "name": "Portugal",
+    "region": "Europe",
+    "aliases": [
+      "Португалия"
+    ]
+  },
+  "CY": {
+    "name": "Cyprus",
+    "region": "Europe",
+    "aliases": [
+      "Кипр",
+      "Κύπρος",
+      "Kıbrıs"
+    ]
+  },
+  "TR": {
+    "name": "Türkiye",
+    "region": "Europe",
+    "aliases": [
+      "Турция",
+      "Turkey",
+      "Turkiye"
+    ]
+  },
+  "IL": {
+    "name": "Israel",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "Израиль",
+      "ישראל"
+    ]
+  },
+  "AE": {
+    "name": "United Arab Emirates",
+    "region": "Middle East and Africa",
+    "aliases": [
+      "ОАЭ",
+      "UAE",
+      "Объединённые Арабские Эмираты"
+    ]
+  },
+  "ID": {
+    "name": "Indonesia",
+    "region": "South and East Asia",
+    "aliases": [
+      "Индонезия"
+    ]
+  },
+  "VN": {
+    "name": "Vietnam",
+    "region": "South and East Asia",
+    "aliases": [
+      "Вьетнам",
+      "Việt Nam"
+    ]
   }
 }

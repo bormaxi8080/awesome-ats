@@ -57,6 +57,12 @@ test("curated routes include their primary sources", () => {
     ["collection=ru-specialties-abroad&q=туризм", "findjobs-ge"],
     ["collection=ru-specialties-abroad&q=банки", "banks-kg"],
     ["collection=ru-specialties-abroad&q=медицина", "hrx-az"],
+    ["collection=ru-world&q=ОАЭ", "friends-dubai"],
+    ["collection=ru-world&q=Белград", "radim-rs"],
+    ["collection=ru-world&q=Пхукет", "gogo-phuket"],
+    ["collection=ru-world&q=@cyithr", "tg-cyithr"],
+    ["collection=ru-world&q=Черногория", "monte-work"],
+    ["collection=ru-world&q=Việt Nam", "eno-vn"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -211,4 +217,19 @@ test("remote, freelance, city and sector searches cover all ten markets", () => 
       assert.ok(hits(query + "&country=" + code).length, query + " " + code);
     }
   }
+});
+
+test("Russian-language world collection supports country and source filters", () => {
+  const query = "collection=ru-world";
+  const countries = "RS ME BG PL CZ RO LV LT EE DE NL PT ES CY TR IL AE TH ID VN US CA";
+  for (const code of countries.split(" ")) {
+    assert.ok(hits(query + "&country=" + code).length, code);
+  }
+  for (const row of model.filter(model.read(query))) {
+    assert.ok(row.tags.includes("russian-abroad"), row.id);
+    assert.ok(row.languages.includes("Russian"), row.id);
+    assert.ok(row.markets.every((c) => countries.split(" ").includes(c)), row.id);
+  }
+  assert.ok(hits(query + "&country=NL&type=recruiting-agency").includes("nieuwe-werkers"));
+  assert.ok(hits(query + "&country=CA&type=telegram-channel").includes("tg-vacanciesincanada"));
 });

@@ -1475,15 +1475,22 @@
       "id": "cv-ee",
       "name": "CV.ee",
       "url": "https://www.cv.ee/en",
-      "summary": "Local listings with English navigation.",
+      "summary": "Browse the Estonian board in English or follow the Russian edition in the related links.",
       "type": "Job board",
       "section": "regions",
       "markets": [
         "EE"
       ],
-      "languages": [],
+      "languages": [
+        "English",
+        "Russian"
+      ],
       "aliases": [],
-      "tags": [],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
       "access": "unknown"
     },
     {
@@ -7945,6 +7952,1258 @@
         "ru-specialties-abroad"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "radim-rs",
+      "name": "Radim.rs",
+      "url": "https://radim.rs/",
+      "summary": "Search Serbian employers advertising to Russian speakers and compare company profiles.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RS"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Белград",
+        "Belgrade"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "monte-work",
+      "name": "Monte.work",
+      "url": "https://monte.work/",
+      "summary": "Browse local hospitality, teaching and service vacancies by occupation.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "ME"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Черногория работа",
+        "Montenegro jobs"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "zaplata-bg",
+      "name": "Zaplata.bg",
+      "url": "https://www.zaplata.bg/ru/",
+      "summary": "Use the Russian interface to search Bulgarian listings. Job descriptions can be in Bulgarian.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Заплата",
+        "София",
+        "Sofia"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "nexus-bg",
+      "name": "Nexus Point",
+      "url": "https://www.nexuspoint.bg/ru/jobs",
+      "summary": "Compare logistics, construction and hospitality jobs by city.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Несебр",
+        "Nessebar"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabotago-ro",
+      "name": "RabotaGo Romania",
+      "url": "https://rabotago.com/countries/romania",
+      "summary": "Start with the Romanian results and narrow by region before contacting a recruiter.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RO"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Бухарест",
+        "Bucharest"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cleanwhale-pl",
+      "name": "99 by CleanWhale",
+      "url": "https://99.cleanwhale.pl/ru/jobs/",
+      "summary": "Browse the jobs section of the local classifieds separately from housing and services.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "PL"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Польша работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "jobsprague",
+      "name": "JobsPrague",
+      "url": "https://jobsprague.cz/rabota/praga",
+      "summary": "Search Prague vacancies by occupation. Check the workplace when switching to the wider European feed.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Прага",
+        "Praha"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cv-lv",
+      "name": "CV.lv",
+      "url": "https://www.cv.lv/ru",
+      "summary": "Search Latvian vacancies and set up alerts using the Russian navigation.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "LV"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Рига",
+        "Riga"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ss-lv",
+      "name": "SS.lv",
+      "url": "https://www.ss.lv/ru/work/are-required/",
+      "summary": "Open the hiring section by occupation to avoid mixing offers with job seeker ads.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "LV"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "СС Латвия"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cvonline-lt",
+      "name": "CVonline.lt",
+      "url": "https://www.cvonline.lt/ru",
+      "summary": "Explore Lithuanian employers and vacancy alerts in the Russian edition.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "LT"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вильнюс",
+        "Vilnius"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "bigru-ee",
+      "name": "BIGRU.ee",
+      "url": "https://bigru.ee/rabota/vakansii/",
+      "summary": "Check whether an Estonian classified offers work or advertises a candidate’s services.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "EE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Таллин",
+        "Tallinn"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "okrabota-de",
+      "name": "OKRabota.de",
+      "url": "https://okrabota.de/",
+      "summary": "Compare local job ads in Russian and check the work address and shift length.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "DE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "ОК Работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "jobmesh-de",
+      "name": "JobMESH Germany",
+      "url": "https://jobmesh.de/ru-germany/jobs",
+      "summary": "Start with the guide for Russian speakers and check the German requirements in the linked offers.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "DE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Русскоговорящие",
+        "Deutsch"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hh-pt",
+      "name": "HeadHunter Portugal",
+      "url": "https://portugal.hh.ru/vacancies",
+      "summary": "Compare Portugal listings and confirm where the employer accepts remote applicants.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "PT"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Лиссабон",
+        "Lisbon"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "trud-es",
+      "name": "Trud.es",
+      "url": "https://trud.es/",
+      "summary": "Browse vacancies separately from résumés on this Spanish board for Russian speakers.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "ES"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Труд Испания"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "elcontacto-es",
+      "name": "Elcontacto",
+      "url": "https://elcontacto.ru/ispaniya/rabota/",
+      "summary": "Check the city and posting date in the employment section of this community board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "ES"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эль Контакто"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cyprusjobs-eu",
+      "name": "CyprusJobs.eu",
+      "url": "https://cyprusjobs.eu/ru",
+      "summary": "Compare openings by city, including Limassol and Nicosia.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Лимасол",
+        "Лимассол",
+        "Limassol",
+        "Никосия"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "cyprusjobs-com",
+      "name": "CyprusJobs.com",
+      "url": "https://www.cyprusjobs.com/ru/listing",
+      "summary": "Browse the listings in Russian and check the language of the original job description.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Кипр вакансии"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "turkish-club",
+      "name": "Turkish Club",
+      "url": "https://turkish.club/ru/jobs",
+      "summary": "Separate direct employers from agencies and compare salary terms.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TR"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Турция вакансии"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "narabotu-il",
+      "name": "НаРаботу",
+      "url": "https://narabotu.co.il/ru/",
+      "summary": "Browse Israeli vacancies and check the level of Hebrew requested by the employer.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "IL"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "NaRabotu Israel"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "work-il",
+      "name": "WORK Israel",
+      "url": "https://work.co.il/ru/",
+      "summary": "Use the Russian filters to compare openings by field and location.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "IL"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Работа Израиль"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "workis-il",
+      "name": "Workis",
+      "url": "https://workis.co.il/",
+      "summary": "Look for direct hiring notices and confirm which company will sign the contract.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "IL"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Воркис"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "friends-dubai",
+      "name": "Friends Energy Dubai",
+      "url": "https://friends.energy/city/dubai/jobs",
+      "summary": "Select vacancies to exclude candidate profiles from the Dubai results.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "AE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Дубай",
+        "Dubai"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hh-th",
+      "name": "HeadHunter Thailand",
+      "url": "https://thailand.hh.ru/vacancies",
+      "summary": "Check the city and whether a role calls for local presence in Thailand.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TH"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Пхукет",
+        "Phuket",
+        "Бангкок",
+        "Bangkok"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "hh-id",
+      "name": "HeadHunter Indonesia",
+      "url": "https://indonesia.hh.ru/vacancies",
+      "summary": "Compare Indonesia postings and check the island and work arrangement before applying.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "ID"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Бали",
+        "Bali"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "vietnamlife",
+      "name": "VietnamLife",
+      "url": "https://vietnamlife.life/jobs/",
+      "summary": "Look for local openings in Nha Trang and Da Nang and check the posting date.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "VN"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Нячанг",
+        "Дананг",
+        "Nha Trang",
+        "Da Nang"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "eno-vn",
+      "name": "eno.vn",
+      "url": "https://eno.vn/ru/c/jobs",
+      "summary": "Browse employment classifieds and confirm the hiring business and city.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "VN"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вьетнам вакансии"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "nashli-us",
+      "name": "Нашли",
+      "url": "https://nashli.us/",
+      "summary": "Start with New York jobs advertised in Russian and compare locations across boroughs.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "US"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Nashli",
+        "Нью-Йорк",
+        "New York"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rumesto-us",
+      "name": "RUMesto",
+      "url": "https://rumesto.com/catalog/job/",
+      "summary": "Use the US community portal’s jobs category and verify the state and employer.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "US"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "РуМесто"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "canaone-ca",
+      "name": "CanaOne",
+      "url": "https://canaone.ca/rabota/kanada/",
+      "summary": "Switch from Canada to a specific city such as Toronto or Vancouver before comparing offers.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "CA"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Торонто",
+        "Ванкувер",
+        "Монреаль",
+        "Toronto",
+        "Vancouver",
+        "Montreal"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "darbix-lt",
+      "name": "Darbix",
+      "url": "https://www.darbix.lt/ru/rabota-dlya-russkogovoryashchikh/",
+      "summary": "Check the original listing behind each Lithuanian search result for Russian speakers.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "LT"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Русскоговорящие",
+        "Darbas Lietuvoje"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tvojarabota-pl",
+      "name": "Tvojarabota",
+      "url": "https://tvojarabota.pl/ru/glavnaya/",
+      "summary": "Choose Poland or the Netherlands and check the employing company with the agency.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "PL",
+        "NL"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Твоя работа",
+        "Краков",
+        "Kraków"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "nieuwe-werkers",
+      "name": "Nieuwe Werkers",
+      "url": "https://nieuwewerkers.nl/ru/werk-zoeken/",
+      "summary": "Register for placement in logistics or production. The agency describes sample roles separately from current openings.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "NL"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Логистика",
+        "Производство"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "portugues-pt",
+      "name": "Portugues.pt",
+      "url": "https://portugues.pt/vacancies",
+      "summary": "Review the Lisbon language school’s own positions and the languages required for administrative work.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "PT"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Лиссабон",
+        "Lisboa",
+        "Lisbon"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "gogo-phuket",
+      "name": "GoGo Phuket",
+      "url": "https://gogophuket.com/ru/jobs/",
+      "summary": "Check the operator’s instructor and guide roles in Phuket for language and driving requirements.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "TH"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Пхукет",
+        "Гид",
+        "Инструктор"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-serbia-vacancies",
+      "name": "Вакансии Сербии",
+      "url": "https://t.me/s/serbia_vacancies",
+      "summary": "Check Belgrade service, retail and skilled trade posts for the district and shift.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "RS"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@serbia_vacancies",
+        "Телеграм",
+        "Белград",
+        "Belgrade"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-serbiawork",
+      "name": "Вакансии в Сербии",
+      "url": "https://t.me/s/serbiawork",
+      "summary": "Compare local education and marketing roles with remote posts.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "RS"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@serbiawork",
+        "Телеграм",
+        "Нови-Сад",
+        "Novi Sad"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-czech-info-rabota",
+      "name": "Работа в Праге и Чехии",
+      "url": "https://t.me/s/czech_info_rabota",
+      "summary": "Check hotel and courier vacancies in Prague and Plzeň. Posts appear in several languages.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "CZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@czech_info_rabota",
+        "Телеграм",
+        "Прага",
+        "Пльзень",
+        "Plzeň"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-darbas-lt",
+      "name": "Работа в Литве",
+      "url": "https://t.me/s/darbas_lt",
+      "summary": "Compare seasonal food production and packing shifts by town.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "LT"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@darbas_lt",
+        "Телеграм",
+        "Дарбас"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-germanworks",
+      "name": "Work in Germany",
+      "url": "https://t.me/s/germanworks",
+      "summary": "Search for German occupation titles alongside Russian descriptions of trade and kitchen roles.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "DE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@germanworks",
+        "Телеграм",
+        "Работа в Германии"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-arbeiten-in-deutsch",
+      "name": "Работа в Германии",
+      "url": "https://t.me/s/arbeiten_in_deutsch",
+      "summary": "Check local notices for hotel, care and construction work around Berlin.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "DE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@arbeiten_in_deutsch",
+        "Телеграм",
+        "Берлин",
+        "Berlin"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-rabotavispanii",
+      "name": "Работа в Испании",
+      "url": "https://t.me/s/rabotavispanii",
+      "summary": "Check the city and pay period on warehouse and hospitality posts.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "ES"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@rabotavispanii",
+        "Телеграм",
+        "Испания работа"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-cyithr",
+      "name": "CY IT HR Vacancy",
+      "url": "https://t.me/s/cyithr",
+      "summary": "Look for Cyprus technology and marketing posts. Check office expectations and working languages.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "CY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@cyithr",
+        "Телеграм",
+        "Лимасол",
+        "Лимассол",
+        "Limassol",
+        "ИТ"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-job-in-turkiye",
+      "name": "Турция. Работа",
+      "url": "https://t.me/s/job_in_turkiye",
+      "summary": "Compare restaurant and office vacancies in Antalya and other Turkish cities.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "TR"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@job_in_turkiye",
+        "Телеграм",
+        "Анталья",
+        "Antalya",
+        "Стамбул",
+        "Istanbul"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-estrabota-israel",
+      "name": "Есть работа в Израиле",
+      "url": "https://t.me/s/estrabota_israel",
+      "summary": "Search northern Israel for manufacturing and electronics jobs and verify the shift pattern.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "IL"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@estrabota_israel",
+        "Телеграм",
+        "Кирьят-Ата"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-workingdubai",
+      "name": "Работа в Дубае и ОАЭ",
+      "url": "https://t.me/s/WorkingDubai",
+      "summary": "Browse teaching, administration and restaurant posts by hashtag.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "AE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@WorkingDubai",
+        "Телеграм",
+        "Дубай",
+        "Dubai"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-rabotai-dubai",
+      "name": "Работа в Дубае",
+      "url": "https://t.me/s/rabotai_dubai",
+      "summary": "Check the named employer for hotel and property management roles.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "AE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@rabotai_dubai",
+        "Телеграм",
+        "Дубай",
+        "Dubai"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-nha-trang-rabota-vakansii",
+      "name": "Работа во Вьетнаме",
+      "url": "https://t.me/s/nha_trang_rabota_vakansii",
+      "summary": "Check the city on food service, teaching and delivery vacancies across Vietnam.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "VN"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@nha_trang_rabota_vakansii",
+        "Телеграм",
+        "Нячанг",
+        "Дананг",
+        "Nha Trang",
+        "Da Nang"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-jobsinnewyork",
+      "name": "Работа в Нью-Йорке",
+      "url": "https://t.me/s/JobsInNewYork",
+      "summary": "Check the state in each post. The feed includes Brooklyn jobs and listings outside New York.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "US"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@JobsInNewYork",
+        "Телеграм",
+        "Нью-Йорк",
+        "New York",
+        "Бруклин"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-vacanciesincanada",
+      "name": "Вакансии в Канаде",
+      "url": "https://t.me/s/vacanciesincanada",
+      "summary": "Compare roles in food retail, facilities and education. Check the province on the original posting.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "CA"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "@vacanciesincanada",
+        "Телеграм",
+        "Работа в Канаде"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-world",
+        "telegram"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
@@ -8172,6 +9431,11 @@
       "id": "flagma-it",
       "name": "Flagma · IT",
       "url": "https://flagma-tm.com/ru/vacancies/it-kompyutery-internet/"
+    },
+    {
+      "id": "cv-ee-ru",
+      "name": "CV.ee · Русский",
+      "url": "https://www.cv.ee/ru"
     }
   ]
 }
