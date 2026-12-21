@@ -36,8 +36,21 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Poland | [Pracuj.pl](https://www.pracuj.pl/) | General job board. |
 | Czechia | [Jobs.cz](https://www.jobs.cz/) | General job board. |
 | Ukraine | [Work.ua](https://www.work.ua/) | Nationwide search. |
-| Russia | [HeadHunter Russia (hh.ru)](https://hh.ru/) · [SuperJob](https://www.superjob.ru/) · [Авито Работа](https://www.avito.ru/all/vakansii) · [Работа.ру](https://www.rabota.ru/) | Check the selected city, especially on Работа.ру. See [multi-source search](search.md#multi-source-search). |
+| Russia | [HeadHunter Russia (hh.ru)](https://hh.ru/) · [SuperJob](https://www.superjob.ru/) · [Авито Работа](https://www.avito.ru/all/vakansii) · [Работа.ру](https://www.rabota.ru/) · [Зарплата.ру](https://zarplata.ru/) | Check the selected city, especially on Работа.ру. See [multi-source search](search.md#multi-source-search). |
 | Russia · Technology | [Хабр Карьера](https://career.habr.com/vacancies) | Search technology jobs by specialization, seniority and location. Check remote work conditions in each listing. [More technology roles](specialties.md#russian-language-technology-jobs). |
+
+### Local job sources in Russia
+
+Search by city in Russian or English. The public service in St Petersburg also provides local office contacts.
+
+| Area | Source | Where to start |
+| --- | --- | --- |
+| St Petersburg | [Служба занятости Санкт-Петербурга](https://www.r21.spb.ru/main.htm) | Find local employment centers and support for jobseekers, including people moving to the city. |
+| Vologda | [Работа в Вологде](https://www.rabota-vologda.ru/) | Browse local vacancies and check the employer and posting date. |
+| Ekaterinburg | [Работа Град](https://www.rabotagrad.ru/) | Browse the city’s occupational categories. Some have very few listings. |
+| Tyumen | [Работа 72](https://rabota72.ru/) | Look up employers in Tyumen and browse their vacancies by occupation. |
+| Omsk | [Работа-Омск](https://rabota-omsk.ru/) | Compare openings in the city and the surrounding region by pay and work arrangement. |
+| Abakan and Khakassia | [Работа 19](https://rabota19.ru/) | Filter by schedule or limit results to vacancies from the regional employment center. |
 
 ## Caucasus and Central Asia
 

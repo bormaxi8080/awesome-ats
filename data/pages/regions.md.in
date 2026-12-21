@@ -36,8 +36,21 @@ Choose the market where the employer can hire you. National site coverage and wo
 | Poland | {{pracuj-pl}} | {{pracuj-pl:summary}} |
 | Czechia | {{jobs-cz}} | {{jobs-cz:summary}} |
 | Ukraine | {{work-ua}} | {{work-ua:summary}} |
-| Russia | {{headhunter-russia}} · {{superjob}} · {{avito-jobs}} · {{rabota-ru}} | Check the selected city, especially on Работа.ру. See [multi-source search](search.md#multi-source-search). |
+| Russia | {{headhunter-russia}} · {{superjob}} · {{avito-jobs}} · {{rabota-ru}} · {{zarplata-ru}} | Check the selected city, especially on Работа.ру. See [multi-source search](search.md#multi-source-search). |
 | Russia · Technology | {{habr-career}} | {{habr-career:summary}} [More technology roles](specialties.md#russian-language-technology-jobs). |
+
+### Local job sources in Russia
+
+Search by city in Russian or English. The public service in St Petersburg also provides local office contacts.
+
+| Area | Source | Where to start |
+| --- | --- | --- |
+| St Petersburg | {{spb-employment}} | {{spb-employment:summary}} |
+| Vologda | {{rabota-vologda}} | {{rabota-vologda:summary}} |
+| Ekaterinburg | {{rabota-grad}} | {{rabota-grad:summary}} |
+| Tyumen | {{rabota72}} | {{rabota72:summary}} |
+| Omsk | {{rabota-omsk}} | {{rabota-omsk:summary}} |
+| Abakan and Khakassia | {{rabota19}} | {{rabota19:summary}} |
 
 ## Caucasus and Central Asia
 

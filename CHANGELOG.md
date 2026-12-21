@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.10
+
+- Search five local boards and the St Petersburg public employment service by city. Зарплата.ру joins the national job boards.
+
 ## 2026-12-21.9
 
 - Add two Russian-language remote boards and four freelance marketplaces. Find direct searches on hh.ru, SuperJob and FL.ru. Record the closure of Хабр Фриланс.

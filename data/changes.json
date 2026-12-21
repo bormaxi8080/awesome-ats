@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-21",
+    "title": "City and regional job sources",
+    "text": "Search five local boards and the St Petersburg public employment service by city. Зарплата.ру joins the national job boards.",
+    "ids": [
+      "spb-employment",
+      "rabota-vologda",
+      "rabota-grad",
+      "rabota72",
+      "rabota-omsk",
+      "rabota19"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Remote jobs and freelance projects",
     "text": "Add two Russian-language remote boards and four freelance marketplaces. Find direct searches on hh.ru, SuperJob and FL.ru. Record the closure of Хабр Фриланс.",
     "ids": [

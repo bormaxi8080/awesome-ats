@@ -11,6 +11,7 @@ A public employment service can advertise private-sector vacancies. A government
 | Americas | [Canada · Job Bank](https://www.jobbank.gc.ca/home) · [Mexico · Portal del Empleo](https://www.empleo.gob.mx/) · [Chile · BNE](https://www.bne.cl/home) |
 | Europe | [EURES](https://eures.europa.eu/index_en) · [UK · Find a job](https://www.gov.uk/find-a-job) · [France Travail](https://www.francetravail.fr/accueil/) · [Germany · Jobsuche](https://www.arbeitsagentur.de/jobsuche/) · [Denmark · Jobnet](https://jobnet.dk/) |
 | Asia | [Kazakhstan · Enbek](https://www.enbek.kz/ru) · [India · National Career Service](https://ncs.gov.in/) · [Singapore · MyCareersFuture](https://www.mycareersfuture.gov.sg/) · [Japan · Hello Work](https://www.hellowork.mhlw.go.jp/) |
+| Russia · St Petersburg | [Служба занятости Санкт-Петербурга](https://www.r21.spb.ru/main.htm) |
 | Oceania | [Workforce Australia](https://www.workforceaustralia.gov.au/) |
 
 ## Government and institutional employers

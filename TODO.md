@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check five local boards, the St Petersburg employment service and Зарплата.ру. Keep national boards outside the regional collection.
+- [ ] Revisit FarPost after the verification screen and check rendered listings on Ykt.ru. Recheck posting volume on Работа Град.
+
 - [x] 2026-12-21 — Check six remote and freelance destinations, three search links and the Habr Freelance closure notice. SuperJob may ask for a CAPTCHA.
 - [ ] Recheck Weblancer, YouDo and Freelancehunt after HTTP 403 responses. Verify contractor fees and residency limits separately.
 

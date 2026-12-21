@@ -4137,6 +4137,181 @@
         "russian-language"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "zarplata-ru",
+      "name": "Зарплата.ру",
+      "url": "https://zarplata.ru/",
+      "summary": "Choose a city before searching vacancies on this national board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Zarplata.ru",
+        "Зарплата ру"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "spb-employment",
+      "name": "Служба занятости Санкт-Петербурга",
+      "url": "https://www.r21.spb.ru/main.htm",
+      "summary": "Find local employment centers and support for jobseekers, including people moving to the city.",
+      "type": "Public",
+      "section": "public",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Санкт-Петербург",
+        "СПб",
+        "Петербург",
+        "St Petersburg",
+        "Saint Petersburg"
+      ],
+      "tags": [
+        "russian-language",
+        "ru-regions",
+        "public-sector"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabota-vologda",
+      "name": "Работа в Вологде",
+      "url": "https://www.rabota-vologda.ru/",
+      "summary": "Browse local vacancies and check the employer and posting date.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вологда",
+        "Вологодская область",
+        "Rabota Vologda",
+        "Vologda"
+      ],
+      "tags": [
+        "russian-language",
+        "ru-regions"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabota-grad",
+      "name": "Работа Град",
+      "url": "https://www.rabotagrad.ru/",
+      "summary": "Browse the city’s occupational categories. Some have very few listings.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Екатеринбург",
+        "Yekaterinburg",
+        "RabotaGrad",
+        "Ekaterinburg"
+      ],
+      "tags": [
+        "russian-language",
+        "ru-regions"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabota72",
+      "name": "Работа 72",
+      "url": "https://rabota72.ru/",
+      "summary": "Look up employers in Tyumen and browse their vacancies by occupation.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Тюмень",
+        "Работа72",
+        "Rabota72",
+        "Tyumen"
+      ],
+      "tags": [
+        "russian-language",
+        "ru-regions"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabota-omsk",
+      "name": "Работа-Омск",
+      "url": "https://rabota-omsk.ru/",
+      "summary": "Compare openings in the city and the surrounding region by pay and work arrangement.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Омск",
+        "Омская область",
+        "Rabota Omsk",
+        "Omsk"
+      ],
+      "tags": [
+        "russian-language",
+        "ru-regions"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "rabota19",
+      "name": "Работа 19",
+      "url": "https://rabota19.ru/",
+      "summary": "Filter by schedule or limit results to vacancies from the regional employment center.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Абакан",
+        "Хакасия",
+        "Работа19",
+        "Rabota19",
+        "Abakan and Khakassia"
+      ],
+      "tags": [
+        "russian-language",
+        "ru-regions"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
