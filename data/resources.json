@@ -3285,6 +3285,284 @@
         "russian-language"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "ancor",
+      "name": "ANCOR",
+      "url": "https://ancor.ru/",
+      "summary": "Recruitment and staffing services across industries.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Анкор"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ancor-jobs",
+      "name": "ANCOR Jobs",
+      "url": "https://ancor.ru/vacancy/",
+      "summary": "Search client openings across Russia by region and occupation.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Анкор"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "antal-talent",
+      "name": "Antal Talent",
+      "url": "https://antaltalent.ru/",
+      "summary": "Recruitment for specialist and management positions.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Антал Таланты",
+        "Антал"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "antal-talent-jobs",
+      "name": "Antal Talent Jobs",
+      "url": "https://antaltalent.ru/vacancies/",
+      "summary": "Browse specialist and management searches by function.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Антал Таланты"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "get-experts",
+      "name": "get experts",
+      "url": "https://getexperts.ru/",
+      "summary": "Recruitment, HR consulting and labor market research.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Гет Экспертс",
+        "getexperts"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "get-experts-jobs",
+      "name": "get experts Jobs",
+      "url": "https://getexperts.ru/jobs/",
+      "summary": "Browse current client searches and check the location in each brief.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Гет Экспертс"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "coleman",
+      "name": "Coleman Group",
+      "url": "https://www.coleman.ru/",
+      "summary": "Recruitment and staffing services for employers.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Колман",
+        "Коулман"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "coleman-jobs",
+      "name": "Coleman Group Jobs",
+      "url": "https://www.coleman.ru/search-work/",
+      "summary": "Search vacancies handled by Coleman recruiters.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Колман"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ventra",
+      "name": "Ventra",
+      "url": "https://ventra.ru/",
+      "summary": "Recruitment process outsourcing and staffing for business operations.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вентра"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ventra-jobs",
+      "name": "Ventra Jobs",
+      "url": "https://ventra.ru/career/vacancies/",
+      "summary": "Check the hiring organization and assignment terms in each posting.",
+      "type": "Job board",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии Вентра"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "digitalhr",
+      "name": "DigitalHR",
+      "url": "https://agency.digitalhr.ru/",
+      "summary": "Recruiting agency specializing in technology and digital teams.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Диджитал Эйчар",
+        "Digital HR"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "unity-recruitment",
+      "name": "UNITY",
+      "url": "https://unity.ru/ru/",
+      "summary": "Recruitment and outsourced hiring processes.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Юнити"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "staffline",
+      "name": "StaffLine",
+      "url": "https://staffline.ru/",
+      "summary": "Moscow recruitment agency for companies hiring specialists and managers.",
+      "type": "Recruiting agency",
+      "section": "sourcing",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Стаффлайн",
+        "Стафф Лайн"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [

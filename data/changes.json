@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Recruiting agencies and client vacancies",
+    "text": "Add eight recruiting agencies and five vacancy boards. Open an agency profile to find its candidate search where available.",
+    "ids": [
+      "ancor",
+      "antal-talent",
+      "get-experts",
+      "coleman",
+      "ventra"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "22 new resources",
     "text": "Find jobs on hh.ru and Avito, compare listings across three aggregators and explore engineering teams on Habr. NEWHR connects its recruiting services to vacancies and research.",
     "ids": [

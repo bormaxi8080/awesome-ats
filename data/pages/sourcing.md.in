@@ -19,6 +19,21 @@ For a comparison, ask how the product records data sources, communication prefer
 - {{jcat}} — {{jcat:summary}}
 - {{hrscanner}} — {{hrscanner:summary}}
 
+### Recruiting agencies in Russia
+
+Use the agency link for hiring services and the vacancies link for open searches. Check which company will employ you before applying.
+
+| Agency | Hiring services | Candidate search |
+| --- | --- | --- |
+| {{ancor}} | {{ancor:summary}} | {{ancor-jobs}} |
+| {{antal-talent}} | {{antal-talent:summary}} | {{antal-talent-jobs}} |
+| {{get-experts}} | {{get-experts:summary}} | {{get-experts-jobs}} |
+| {{coleman}} | {{coleman:summary}} | {{coleman-jobs}} |
+| {{ventra}} | {{ventra:summary}} | {{ventra-jobs}} |
+| {{digitalhr}} | {{digitalhr:summary}} | — |
+| {{unity-recruitment}} | {{unity-recruitment:summary}} | — |
+| {{staffline}} | {{staffline:summary}} | — |
+
 ## Learning and adjacent tools
 
 - [Tech Sourcing Essentials by Erin Mathew]({{tech-sourcing-essentials:url}}) collects technical recruiting tutorials, communities and training.

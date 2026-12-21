@@ -19,6 +19,21 @@ For a comparison, ask how the product records data sources, communication prefer
 - [JCat](https://www.jcat.ru/) — Publish a vacancy on several job boards from one employer account.
 - [HRscanner](https://www.hrscanner.ru/) — Online assessments for candidates and employees.
 
+### Recruiting agencies in Russia
+
+Use the agency link for hiring services and the vacancies link for open searches. Check which company will employ you before applying.
+
+| Agency | Hiring services | Candidate search |
+| --- | --- | --- |
+| [ANCOR](https://ancor.ru/) | Recruitment and staffing services across industries. | [ANCOR Jobs](https://ancor.ru/vacancy/) |
+| [Antal Talent](https://antaltalent.ru/) | Recruitment for specialist and management positions. | [Antal Talent Jobs](https://antaltalent.ru/vacancies/) |
+| [get experts](https://getexperts.ru/) | Recruitment, HR consulting and labor market research. | [get experts Jobs](https://getexperts.ru/jobs/) |
+| [Coleman Group](https://www.coleman.ru/) | Recruitment and staffing services for employers. | [Coleman Group Jobs](https://www.coleman.ru/search-work/) |
+| [Ventra](https://ventra.ru/) | Recruitment process outsourcing and staffing for business operations. | [Ventra Jobs](https://ventra.ru/career/vacancies/) |
+| [DigitalHR](https://agency.digitalhr.ru/) | Recruiting agency specializing in technology and digital teams. | — |
+| [UNITY](https://unity.ru/ru/) | Recruitment and outsourced hiring processes. | — |
+| [StaffLine](https://staffline.ru/) | Moscow recruitment agency for companies hiring specialists and managers. | — |
+
 ## Learning and adjacent tools
 
 - [Tech Sourcing Essentials by Erin Mathew](https://start.me/p/nRgAej/tech-sourcing-essentials) collects technical recruiting tutorials, communities and training.

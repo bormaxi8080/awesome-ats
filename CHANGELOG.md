@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.6
+
+- Add eight recruiting agencies and five vacancy boards. Open an agency profile to find its candidate search where available.
+
 ## 2026-12-21.5
 
 - Add 22 resources, bringing the directory to 200. Find jobs on hh.ru and Avito, compare listings across three aggregators and explore engineering teams on Habr. NEWHR connects its recruiting services to vacancies and research.

@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Verify eight agency sites and five distinct job searches over HTTPS. Follow the links from the agency sites to the candidate pages.
+- [ ] Check whether DigitalHR, UNITY and StaffLine offer dedicated client vacancy searches separate from their internal hiring.
+
 - [x] 2026-12-21 — Check HTTPS destinations and page titles for 22 new resources. Confirm the Habr feed redirect and Avito’s all-regions destination. Работа.ру selected Almaty in one location. SuperJob sometimes returned a CAPTCHA.
 - [ ] Retry Работа России and T-Bank careers after TLS failures, Huntica after DNS failure, Ozon after repeated redirects and VK after a 404. Confirm canonical destinations before listing.
 - [ ] Check individual NEWHR searches and freelance payment eligibility before adding country filters to those resources.

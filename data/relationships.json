@@ -128,5 +128,30 @@
     "from": "newhr",
     "to": "newhr-research",
     "label": "Research"
+  },
+  {
+    "from": "ancor",
+    "to": "ancor-jobs",
+    "label": "Client vacancies"
+  },
+  {
+    "from": "antal-talent",
+    "to": "antal-talent-jobs",
+    "label": "Client vacancies"
+  },
+  {
+    "from": "get-experts",
+    "to": "get-experts-jobs",
+    "label": "Client vacancies"
+  },
+  {
+    "from": "coleman",
+    "to": "coleman-jobs",
+    "label": "Client vacancies"
+  },
+  {
+    "from": "ventra",
+    "to": "ventra-jobs",
+    "label": "Client vacancies"
   }
 ]
