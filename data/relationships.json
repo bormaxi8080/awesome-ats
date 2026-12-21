@@ -298,5 +298,10 @@
     "from": "ancor",
     "to": "ancor-kz",
     "label": "Other market"
+  },
+  {
+    "from": "finca-kg",
+    "to": "finca-tj",
+    "label": "Other market"
   }
 ]

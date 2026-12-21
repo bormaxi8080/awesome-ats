@@ -141,6 +141,11 @@ def exercise(page, url):
         "branson-central-asia",
         "tg-jobkz-1",
         "tg-alajob",
+        "kaspi-kz",
+        "kolesa-kz",
+        "baiterek-kz",
+        "alina-kz",
+        "efes-kz",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

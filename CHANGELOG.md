@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.16
+
+- Add 23 employer portals covering telecommunications, banking, software, industry and commerce. Use the market filter to find the local hiring team.
+
 ## 2026-12-21.15
 
 - Add 13 public Telegram feeds covering nine markets, including separate searches for Tbilisi and Batumi. Search by city or channel handle.

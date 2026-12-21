@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check 23 Russian-language employer destinations across ten markets. Use the local country page when an international employer operates several offices.
+- [ ] Recheck the student and career pages of Eldik Bank after the access restriction. Check Air Astana’s rendered language selector before adding its careers portal.
+
 - [x] 2026-12-21 — Check 13 public Telegram feeds for recent Russian-language job posts. Keep one of two Tbilisi feeds that repeat the same ads.
 - [ ] Find a current Russian-language vacancy feed for Turkmenistan. The ORLAN preview showed an earlier job fair. A similarly named test channel did not establish local coverage.
 

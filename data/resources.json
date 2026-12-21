@@ -5891,6 +5891,525 @@
         "telegram"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "a1-by",
+      "name": "A1 Belarus",
+      "url": "https://a1.by/ru/career",
+      "summary": "Explore telecom, IT and customer-facing positions and routes into a first job.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "А1 Беларусь"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "issoft-by",
+      "name": "ISsoft Belarus",
+      "url": "https://issoft.by/vacancies/",
+      "summary": "Browse software jobs or leave a résumé if no current role fits.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "ИСофт Минск"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "moldcell-md",
+      "name": "Moldcell",
+      "url": "https://moldcell.md/rus/career",
+      "summary": "Review the mobile operator’s hiring process and follow its vacancy links.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Молдселл"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "orange-md",
+      "name": "Orange Moldova",
+      "url": "https://www.orange.md/ru/karera",
+      "summary": "Start at the local telecom careers page. Some linked material is in Romanian.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Оранж Молдова"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "microinvest-md",
+      "name": "Microinvest",
+      "url": "https://microinvest.md/ru/vakansii/",
+      "summary": "Explore lending and financial services roles by location.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Микроинвест"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "viva-am",
+      "name": "Viva Armenia",
+      "url": "https://www.mts.am/ru/about-us/Career/Vacancies/Announcements",
+      "summary": "Review vacancy announcements and application instructions at the mobile operator.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вива"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "evoca-am",
+      "name": "Evocabank",
+      "url": "https://www.evoca.am/ru/career",
+      "summary": "Check bank openings and the selection process for applicants in Armenia.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эвокабанк"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "azercell-az",
+      "name": "Azercell",
+      "url": "https://www.azercell.com/ru/about-us/career.html",
+      "summary": "Explore the telecom operator’s career paths and recruitment information.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Азерсель"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "accessbank-az",
+      "name": "AccessBank Azerbaijan",
+      "url": "https://www.accessbank.az/ru/our-bank/vacancies/",
+      "summary": "Choose between student and professional application routes.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "AZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "АксессБанк"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "andersen-ge",
+      "name": "Andersen Georgia",
+      "url": "https://people-andersenlab.com/ru/andersen-offices/georgia",
+      "summary": "Check openings and office information for Tbilisi and Batumi. Vacancies vary by hiring round.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "GE"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Андерсен Грузия"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "kaspi-kz",
+      "name": "Kaspi.kz",
+      "url": "https://job.kaspi.kz/",
+      "summary": "Browse company openings across Kazakhstan and confirm the hiring city.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Каспи"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "kolesa-kz",
+      "name": "Kolesa Group",
+      "url": "https://kolesa.group/career/job",
+      "summary": "Find roles on the technology and product teams behind Kolesa Group services.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Колёса Групп"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "baiterek-kz",
+      "name": "Байтерек",
+      "url": "https://jobs.baiterek.gov.kz/",
+      "summary": "Search the holding’s vacancies by company and compare employing organizations.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Baiterek"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "alina-kz",
+      "name": "Alina Group",
+      "url": "https://alina.kz/career/",
+      "summary": "Explore roles in the group’s manufacturing and commercial operations.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Алина Групп"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "efes-kz",
+      "name": "Efes Kazakhstan",
+      "url": "https://careers.efeskazakhstan.kz/",
+      "summary": "Compare office, sales, production and logistics career paths.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Эфес"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "finca-kg",
+      "name": "FINCA Bank Kyrgyzstan",
+      "url": "https://fincabank.kg/career/",
+      "summary": "Look for banking roles and check the location of the hiring branch.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "ФИНКА Банк Кыргызстан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "dcb-kg",
+      "name": "Дос-Кредобанк",
+      "url": "https://www.dcb.kg/ru/about-bank/vacancy",
+      "summary": "Browse bank vacancies and application requirements in Kyrgyzstan.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Doscredobank"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "finca-tj",
+      "name": "FINCA Tajikistan",
+      "url": "https://finca.tj/career/",
+      "summary": "Review the local financial institution’s recruitment page and vacancies.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "ФИНКА Таджикистан"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "zaza-tj",
+      "name": "zaza Tajikistan",
+      "url": "https://job.zaza.tj/ru/vacancies",
+      "summary": "Search the company’s technology openings in Tajikistan.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Заза"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "telecom-tm",
+      "name": "Туркментелеком",
+      "url": "https://telecom.tm/ru/vacancy",
+      "summary": "Select a work location to narrow telecom openings.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Turkmentelecom"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "nexia-tm",
+      "name": "Nexia Turkmenistan",
+      "url": "https://nexia.tm/ru/company/career/vacancy",
+      "summary": "Review local audit and consulting vacancies and candidate requirements.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Нексия"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "uzum-uz",
+      "name": "Uzum",
+      "url": "https://people.uzum.com/career/ru/vacancies",
+      "summary": "Filter technology, e-commerce and finance roles across Uzum teams.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Узум"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ipoteka-uz",
+      "name": "Ipoteka Bank OTP Group",
+      "url": "https://www.ipotekabank.uz/ru/about/karera/",
+      "summary": "Explore bank teams and follow the vacancy link for current positions.",
+      "type": "Employer careers",
+      "section": "career-pages",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ипотека банк"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [

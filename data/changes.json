@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Direct hiring across ten markets",
+    "text": "Add 23 employer portals covering telecommunications, banking, software, industry and commerce. Use the market filter to find the local hiring team.",
+    "ids": [
+      "a1-by",
+      "andersen-ge",
+      "kaspi-kz",
+      "telecom-tm",
+      "uzum-uz"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Telegram vacancies across nine markets",
     "text": "Add 13 public Telegram feeds covering nine markets, including separate searches for Tbilisi and Batumi. Search by city or channel handle.",
     "ids": [
