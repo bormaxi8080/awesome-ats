@@ -9,6 +9,33 @@
 - [getmatch](https://getmatch.ru/) — Explore technology vacancies and compare compensation for similar roles.
 - [NEWHR Vacancies](https://newhr.org/vacancies) — Find open searches and recruiter contacts. Closed assignments appear in a separate list.
 
+## Russian-language Telegram channels
+
+Open the public feed to check the date and location. Some channels mix vacancies with ads or candidate profiles. Match the role and recruiter against the employer’s own careers page before sharing personal information.
+
+The December 2026 check covered recent posts. Individual vacancies can close and channel ownership can change.
+
+### General and agency listings
+
+- [Finder.work — вакансии](https://t.me/s/theyseeku) — Browse jobs across occupations and compare the role with the listing on Finder.
+- [Вакансии, работа и карьера с Антал](https://t.me/s/antalvacancy) — Agency searches include office, specialist and management positions. Check the contract duration.
+- [Вакансии для хороших людей](https://t.me/s/vdhl_good) — Editorial, cultural and administrative openings. Check whether the role requires local attendance.
+
+### Technology, games and product
+
+- [ITPosition](https://t.me/s/itposition) — Find engineering roles by stack, seniority and work arrangement.
+- [Python Jobs](https://t.me/s/python_vakansii_jobs) — Look for Python development roles. Some remote posts restrict residence or time zone.
+- [IT Digital — РФ, Казахстан и релокация](https://t.me/s/it_vacancy_relocation) — Compare roles in Russia, Kazakhstan and Uzbekistan. Confirm relocation support with the employer.
+- [Game Development Jobs](https://t.me/s/devjobs) — Game development, art and project contracts. The feed also includes profiles of people seeking work.
+- [Вакансии для продактов и проджектов](https://t.me/s/product_jobs) — Product and project management openings with role and experience requirements.
+
+### Design, marketing and writing
+
+- [ИЩУ\_ДИЗАЙНЕРА](https://t.me/s/designer_ru) — Design opportunities and team hiring announcements alongside community posts.
+- [Marketing Jobs](https://t.me/s/marketing_jobs) — Marketing and social media roles mixed with career advice.
+- [Текстодром](https://t.me/s/textodromo) — Writing, editing, translation, localization and social media assignments.
+- [Freelance Choice](https://t.me/s/freelancechoice) — Copywriting briefs and creative roles, including remote assignments.
+
 ## Startups and early careers
 
 - [Wellfound](https://wellfound.com/jobs) — startup teams and open roles.

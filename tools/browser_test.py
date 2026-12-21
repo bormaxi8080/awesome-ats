@@ -70,6 +70,13 @@ def check_support(page, url):
 
 
 def exercise(page, url):
+    page.goto(url + "?collection=ru-regions&q=Тюмень")
+    assert "Работа 72" in page.locator(".rname").all_text_contents()
+    page.goto(url + "?collection=telegram")
+    assert page.locator('[data-pick="telegram"]').get_attribute("aria-pressed") == "true"
+    page.fill("#atsQuery", "@product_jobs")
+    page.click('[data-openid="tg-product-jobs"]')
+    assert page.locator(".address a").get_attribute("href") == "https://t.me/s/product_jobs"
     page.goto(url + "?collection=russian-language")
     assert page.locator('[data-pick="russian-language"]').get_attribute("aria-pressed") == "true"
     page.click('[data-go="country"]')
@@ -79,6 +86,7 @@ def exercise(page, url):
     assert "Finder" in page.locator(".rname").all_text_contents()
     for source, target, destination in [
         ("vk-careers", "vk-internships", "https://internship.vk.company/internship"),
+        ("finder-work", "tg-theyseeku", "https://t.me/s/theyseeku"),
         ("ancor", "ancor-jobs", "https://ancor.ru/vacancy/"),
     ]:
         page.goto(url + "?open=" + source)
@@ -115,7 +123,9 @@ def exercise(page, url):
         page.click('[data-export="json"]')
     import json
     exported = json.loads(download.value.path().read_text(encoding="utf-8"))
-    assert {r["id"] for r in exported} == {"enbek", "headhunter-kazakhstan"}
+    assert {r["id"] for r in exported} == {
+        "enbek", "headhunter-kazakhstan", "tg-it-vacancy-relocation",
+    }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:
         page.fill("#atsQuery", key.replace("-", " "))

@@ -18,6 +18,9 @@ test("curated routes include their primary sources", () => {
     ["collection=ru-regions&q=Тюмень", "rabota72"],
     ["collection=ru-regions&q=Tyumen", "rabota72"],
     ["collection=ru-regions&type=public", "spb-employment"],
+    ["collection=telegram&q=@product_jobs", "tg-product-jobs"],
+    ["type=telegram-channel&lang=Russian", "tg-textodromo"],
+    ["collection=remote&type=telegram-channel", "tg-python-vakansii-jobs"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -58,7 +61,9 @@ const { serialize } = require("../site/js/features.js");
 test("exports use filtered resources, remove internal search fields and quote cells", () => {
   const selected = model.filter(model.read("country=KZ"));
   const json = JSON.parse(serialize(selected, "json"));
-  assert.equal(json.length, 2);
+  assert.deepEqual(json.map((r) => r.id), [
+    "enbek", "headhunter-kazakhstan", "tg-it-vacancy-relocation",
+  ]);
   assert.ok(!("search" in json[0]));
   assert.match(serialize(selected, "md"), /\[Enbek\]/);
   assert.ok(serialize([{ name: '=SUM(1,2)"' }], "csv").includes('"\'=SUM(1,2)"""'));

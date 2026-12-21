@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.11
+
+- Add 12 public Russian-language Telegram feeds for general, technology, creative and agency roles. Search by handle or follow the links from Finder and Antal.
+
 ## 2026-12-21.10
 
 - Search five local boards and the St Petersburg public employment service by city. Зарплата.ру joins the national job boards.

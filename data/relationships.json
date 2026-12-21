@@ -198,5 +198,15 @@
     "from": "fl-ru",
     "to": "fl-projects",
     "label": "FL.ru project feed"
+  },
+  {
+    "from": "finder-work",
+    "to": "tg-theyseeku",
+    "label": "Telegram feed"
+  },
+  {
+    "from": "antal-talent-jobs",
+    "to": "tg-antalvacancy",
+    "label": "Telegram feed"
   }
 ]

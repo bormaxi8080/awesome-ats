@@ -99,6 +99,7 @@
       "osint-media": "OSINT & media",
       "start-me": "Start.me",
       "central-asia": "Central Asia",
+      "telegram": "Telegram jobs",
       "ru-regions": "Russia · Regions",
       "russian-language": "Russian · Русский",
       "browse-without-login": "Public browsing",

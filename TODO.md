@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Read public previews of 12 Telegram channels and confirm December job posts. The IT Digital relocation channel names Russia and Kazakhstan and also lists openings in Tashkent. Exclude dormant feeds and channels that have stopped accepting vacancies.
+- [ ] Recheck channel names, recent job posts and links to original employers during the next review. Flag repurposed handles even when HTTP still returns 200.
+
 - [x] 2026-12-21 — Check five local boards, the St Petersburg employment service and Зарплата.ру. Keep national boards outside the regional collection.
 - [ ] Revisit FarPost after the verification screen and check rendered listings on Ykt.ru. Recheck posting volume on Работа Град.
 

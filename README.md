@@ -6,7 +6,7 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The directory covers **246 resources**, **43 individually tagged markets** and **19 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **258 resources**, **43 individually tagged markets** and **19 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
@@ -42,6 +42,8 @@ The directory covers **246 resources**, **43 individually tagged markets** and *
 | Check an older product name | [Renamed and retired products](catalog/history.md) |
 
 ## Russia and Russian-language resources
+
+Browse [Telegram vacancy feeds](https://bormaxi8080.github.io/awesome-ats/?collection=telegram) or choose a [channel by profession](catalog/specialties.md#russian-language-telegram-channels). Search for a handle such as `@product_jobs`.
 
 Search [local job sources in Russia](https://bormaxi8080.github.io/awesome-ats/?collection=ru-regions) by city, for example `Тюмень` or `Tyumen`. See the [city directory](catalog/regions.md#local-job-sources-in-russia).
 

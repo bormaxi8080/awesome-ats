@@ -4312,6 +4312,292 @@
         "ru-regions"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "tg-theyseeku",
+      "name": "Finder.work — вакансии",
+      "url": "https://t.me/s/theyseeku",
+      "summary": "Browse jobs across occupations and compare the role with the listing on Finder.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Файндер",
+        "@theyseeku",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-antalvacancy",
+      "name": "Вакансии, работа и карьера с Антал",
+      "url": "https://t.me/s/antalvacancy",
+      "summary": "Agency searches include office, specialist and management positions. Check the contract duration.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "RU"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Antal Talent",
+        "Антал Таланты",
+        "@antalvacancy",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-vdhl-good",
+      "name": "Вакансии для хороших людей",
+      "url": "https://t.me/s/vdhl_good",
+      "summary": "Editorial, cultural and administrative openings. Check whether the role requires local attendance.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "ВДХЛ",
+        "VDHL",
+        "@vdhl_good",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-itposition",
+      "name": "ITPosition",
+      "url": "https://t.me/s/itposition",
+      "summary": "Find engineering roles by stack, seniority and work arrangement.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Вакансии программистов",
+        "@itposition",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-python-vakansii-jobs",
+      "name": "Python Jobs",
+      "url": "https://t.me/s/python_vakansii_jobs",
+      "summary": "Look for Python development roles. Some remote posts restrict residence or time zone.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Питон",
+        "Python вакансии",
+        "@python_vakansii_jobs",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-it-vacancy-relocation",
+      "name": "IT Digital — РФ, Казахстан и релокация",
+      "url": "https://t.me/s/it_vacancy_relocation",
+      "summary": "Compare roles in Russia, Kazakhstan and Uzbekistan. Confirm relocation support with the employer.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [
+        "RU",
+        "KZ",
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "IT relocation",
+        "Релокация",
+        "@it_vacancy_relocation",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-devjobs",
+      "name": "Game Development Jobs",
+      "url": "https://t.me/s/devjobs",
+      "summary": "Game development, art and project contracts. The feed also includes profiles of people seeking work.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Геймдев",
+        "Разработка игр",
+        "@devjobs",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-product-jobs",
+      "name": "Вакансии для продактов и проджектов",
+      "url": "https://t.me/s/product_jobs",
+      "summary": "Product and project management openings with role and experience requirements.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Product Jobs",
+        "Управление продуктом",
+        "@product_jobs",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-designer-ru",
+      "name": "ИЩУ_ДИЗАЙНЕРА",
+      "url": "https://t.me/s/designer_ru",
+      "summary": "Design opportunities and team hiring announcements alongside community posts.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ищу дизайнера",
+        "Дизайн",
+        "@designer_ru",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-marketing-jobs",
+      "name": "Marketing Jobs",
+      "url": "https://t.me/s/marketing_jobs",
+      "summary": "Marketing and social media roles mixed with career advice.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Маркетинг",
+        "Вакансии маркетологов",
+        "@marketing_jobs",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-textodromo",
+      "name": "Текстодром",
+      "url": "https://t.me/s/textodromo",
+      "summary": "Writing, editing, translation, localization and social media assignments.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Textodromo",
+        "Переводчики",
+        "Редакторы",
+        "@textodromo",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "tg-freelancechoice",
+      "name": "Freelance Choice",
+      "url": "https://t.me/s/freelancechoice",
+      "summary": "Copywriting briefs and creative roles, including remote assignments.",
+      "type": "Telegram channel",
+      "section": "specialties",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Копирайтинг",
+        "Копирайтер",
+        "@freelancechoice",
+        "Телеграм"
+      ],
+      "tags": [
+        "russian-language",
+        "telegram",
+        "remote"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
