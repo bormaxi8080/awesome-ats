@@ -2,6 +2,68 @@
 
 Record evidence and date before changing market, language or access fields. Leave unsupported fields unknown. Keep the historical archive intact.
 
+## Roadmap after stage 7
+
+The baseline at `2026-12-21.21` is 443 resources across 62 markets. Of the 278 Russian-language resources, 191 cover 32 markets outside Russia. Stage 7 added 50 resources across 22 countries. Keep reviewing the deferred links below.
+
+Start the critical link checks from stage 14 before the next expansion. Keep the stage numbers for tracking. The estimates below count new resources after verification and deduplication. Use 500+, 750+ and eventually 1,000+ as planning milestones. Never fill a quota with duplicates or unverified entries.
+
+### Collections
+
+- [ ] **8 · International remote work and freelance** (+35–50). Build a Global Remote collection. Separate worldwide roles from EMEA, EU, APAC and Americas restrictions. Cover contracting, freelance, part-time, project work, asynchronous teams and published pay. Record eligible locations, time zones and required overlap only when stated.
+- [ ] **9 · Direct employer portals** (+50–80). Find official careers pages for major technology companies, banks, fintech, telecom, cybersecurity, e-commerce, AI and data science, consulting, industry and energy. Connect each employer to verified ATS listings. Distinguish office locations from hiring markets. Use the employer research below to identify candidates.
+- [ ] **10 · Specialist boards** (+40–60). Cover cybersecurity, OSINT and threat intelligence, digital forensics, AI, ML and data science, finance, AML, KYC and compliance, law and LegalTech, game development, design and creative work, marketing, PR and sales, medicine and pharmaceuticals, research and education, engineering and manufacturing, NGOs and international organizations.
+- [ ] **11 · Relocation and visa sponsorship** (+25–40). Track sponsorship, relocation packages, work permit assistance, remote-first teams, English-speaking and Russian-speaking roles, and acceptance of international applicants separately. Cite the scope and date of each benefit. Check whether it applies to a specific vacancy or the whole employer.
+- [ ] **12 · Candidate tools and AI services** (+30–50). Include résumé builders, ATS compatibility checks, résumé tailoring, cover letters, application trackers, interview preparation, salary research, employer reviews and fraud checks. Describe cost, account requirements and document uploads for each feature.
+- [ ] **13 · OSINT and hard-to-find vacancies** (+20–35). Document public ATS searches, reusable Google, Bing and DuckDuckGo queries, discovery of employer career pages and RSS monitoring. Cover public company records, legal entity checks, name changes, acquisitions and warning signs of recruitment fraud.
+
+### Engineering and product priorities
+
+- [ ] **14 · Critical** — Review existing link-check workflows and schedule recurring checks for every active destination. Record last check date, scope, final URL and result per card. Distinguish timeouts, rate limits, login walls, empty results and redirects to unrelated markets. Queue uncertain results for manual review and retain verification history.
+- [ ] **14 · High** — Detect duplicates, aliases, domain changes and broken relationships. Compare normalized URLs and product identity. Review matches before merging, preserve stable IDs and keep an audit trail.
+- [ ] **15 · High** — Localize the complete web interface in Russian and English. Add country and profession pages and filters for vacancy language and eligibility by country. Distinguish interface language, posting language and working language. Keep unknown values visible.
+- [ ] **15 · Medium** — Extend saved items into user collections. Add RSS for new resources, market coverage statistics and a documented public JSON API. Reuse existing exports and test saved links and filter combinations.
+- [ ] **15 · Low** — Evaluate an installable PWA and offline browsing with a visible snapshot date and refresh behavior.
+
+### Requirements for every implementation stage
+
+- [ ] Check the current branch, release convention and CodeBase Memory index before structural work. Connect or refresh the index as needed. Keep local graph files out of the repository.
+- [ ] Follow [contribution rules](CONTRIBUTING.md) and [data conventions](data/README.md). Audit existing cards, earlier names and domains first. Keep one primary entry per product and link alternate editions, filtered searches and related services from it.
+- [ ] Verify every destination before inclusion and recheck the built URLs. Inspect content, language, location, restrictions and recent postings. For Telegram, review the public feed and ownership. Record evidence and date, preserve unknowns and put blocked or stale candidates in the manual queue.
+- [ ] If interactive browsing is needed, use a separate DuckDuckGo window on the secondary monitor. Leave existing windows and tabs untouched and close the work window when finished.
+- [ ] Follow the OSINTech brand guide in `bormaxi8080/osintech-brand` for web, documentation and visual changes. Check responsive layouts, keyboard navigation, search aliases, map coverage and exports where affected.
+- [ ] Follow project versioning. Update VERSION, CHANGELOG, web history, README counts and this backlog for each release. Rebuild generated pages from source. Preserve the archive and migration ledger.
+- [ ] Run validation, link checks, Python and JavaScript tests, WebKit and brand checks. Commit and push each completed stage to GitHub. Confirm Actions succeeded and compare the published catalogue with the local build.
+
+## Research leads for future review
+
+These links come from a submitted research note. Dates, sizes, access conditions and selection criteria below are claims to verify. On 2026-12-21 all 21 submitted URLs returned HTTP 200. This check covered page responses only. Table rows, form availability and post contents remain unverified.
+
+### Standalone Airtable review
+
+- [ ] Inspect the [separately submitted Airtable view](https://airtable.com/appQWRUJA8s7JBJHn/shrMHsqzD0ZqyPEk1/tbl1pl43Iie3wA76Z/viw6F0Nb6DOmFq8mP). Record the table name, purpose, available fields, row access, filters, update date and unique resources. Compare it with the 900-resource view below. They share a base and share ID but have different table and view IDs. Keep both tasks open until the contents are compared.
+
+### NEWHR and Hello New Job employer research
+
+- [ ] Review the supplied account of Kira Kuzmenko’s research into international technology companies with Russian-speaking or Eastern European roots. Start with the [400-company project page](https://hellonewjob.org/post/400-companies-from-hellonewjob). Compare the editions below, document additions and removals and verify whether the rows are readable beyond the title or embed.
+
+| Reported release | Reported size | Source to inspect |
+| --- | ---: | --- |
+| March 2023 | 50 | [Airtable](https://airtable.com/shr79MvPTcBBOmNaM/tbl7NmlBT3u4aOseY/viwnKTrMx76CTLXC7) |
+| April 2023 | 200 | [Airtable](https://airtable.com/apprBJ9l2CVkioJ8I/shr1aPoPcWthHqCxB/tblk3YFaWOqtMnb7R/viwA0vLlAS21vkGv0) |
+| September 2023 | 300 | [Airtable](https://airtable.com/appd3bITXfTJ1Dg81/shrIzetdwN2GQZ5dJ/tbl6vqeIRroSvCI7a/viwmsXkTvv0qezdvj) |
+| January 2024 | 400 | [Airtable embed](https://airtable.com/embed/appeUaq03QhH6Nx3v/shrUNL8lG6zekaNqi) |
+| October 2024 | 500+ | [Email request page](https://hellonewjob.org/#500companies) |
+
+- [ ] Look for an official public link to the 500+ edition and any later release. The submitted note did not confirm full row access for the four earlier editions, a public URL for the 500+ table or the Facebook source. Record access limits without submitting contact details.
+- [ ] Cross-check Kira’s posts against the release dates and counts. Review [18 April 2023, 200 companies](https://t.me/kirafound/1009), the [LinkedIn post](https://ru.linkedin.com/posts/kirakuzmenko_200-русскоязычных-компаний-вышедших-на-мировой-activity-7054102285273939968-u2wt), [15 September 2023, 300 companies](https://t.me/kirafound/1276), [18 December 2023, project overview](https://t.me/kirafound/1441), [1 July 2024, global tech jobs](https://t.me/kirafound/1699), [13 August 2024, 400 companies](https://t.me/kirafound/1765) and [24 July 2025, 500 companies](https://t.me/kirafound/2088).
+- [ ] Read the [NEWHR methodology on VC.ru, 19 April 2023](https://vc.ru/hr/670182-spisok-200-russkoyazychnyh-kompaniy-vyshedshih-na-mirovoy-rynok-opisanie-rynkov-produktov-i-napravleniy) and team announcements for [50](https://t.me/hellonewjob/11), [200](https://t.me/newhr/233) and [500+ employers](https://t.me/hellonewjob/590). Check how public sources, founder or management background and the share of Russian-speaking staff informed selection. Verify working language independently.
+- [ ] For each candidate, compare company and product names, markets, countries, industries, business lines, technology stack, hiring specialties, remote policies and current vacancies with official sources. Find the direct careers page and ATS, check for rebrands and duplicates, and record evidence before stage 9.
+
+### Hello New Job worldwide job search directory
+
+- [ ] Review the [900-resource Airtable view](https://airtable.com/appQWRUJA8s7JBJHn/shrMHsqzD0ZqyPEk1/tblvIBp9Y86Xae4k5/viwpcGOZ7CoxupF7B), [project description](https://hellonewjob.org/post/900job-boards-by-hello-new-job) and [collection methodology](https://t.me/kirafound/1082). Compare with the standalone view and existing catalogue. Group unique candidates by market, occupation, language and work arrangement for stages 8–13. Check reuse terms and verify each original destination before proposing additions.
+
 ## Open investigations
 
 - [x] 2026-12-21 — Verify 35 websites, 15 public Telegram feeds and the Russian edition of CV.ee. All 51 URLs returned HTTP 200 without redirects. Check vacancy language separately from navigation.
