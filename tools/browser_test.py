@@ -43,22 +43,15 @@ def check_support(page, url):
     page.goto(url)
     header = page.locator("header .support-link")
     footer = page.locator("section.support a")
-    assert footer.evaluate("""async link => {
-        const badge = new Image();
-        badge.src = getComputedStyle(link, "::after").backgroundImage.slice(5, -2);
-        await badge.decode();
-        return badge.naturalWidth === 196 && link.offsetWidth === 196;
-    }""")
-    assert not page.locator('img[src*="buy-me-a-coffee"]').count()
     for scheme in ("light", "dark"):
         page.emulate_media(color_scheme=scheme)
         for width in (320, 390, 480, 481, 671, 800, 801, 1200):
             page.set_viewport_size({"width": width, "height": 800})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, scheme)
-            assert header.locator("svg").is_visible()
-            assert header.locator("span").is_visible() == (width > 480)
             for button in (header, footer):
                 assert button.is_visible()
+                assert button.locator("img").evaluate("img => img.naturalWidth === 200")
+                assert button.bounding_box()["height"] >= 44
                 assert button.get_attribute("href") == target
                 assert button.get_attribute("target") == "_blank"
                 assert {"noopener", "noreferrer"} <= set(button.get_attribute("rel").split())

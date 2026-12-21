@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.3
+
+- Use the OSINTech Yellow badge in the README and directory. Verify the local artwork and new-tab links before publishing.
+
 ## 2026-12-21.2
 
 - Add a browser favicon and an Apple touch icon using the same OSINTech mark.

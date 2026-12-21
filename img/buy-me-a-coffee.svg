@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="196" height="48" viewBox="0 0 196 48" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="48" viewBox="0 0 200 48" role="img" aria-labelledby="title">
   <title id="title">Buy me a coffee</title>
-  <rect width="196" height="48" rx="10" fill="#ffdd00"/>
-  <g stroke="#161616" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path fill="#fff" d="M16 18h18l-2 17c0 3-14 3-14 0z"/>
-    <path fill="#161616" d="M17 23q4-2 8 0t8 0l-1 8q-7 3-14 0z"/>
-    <path fill="#fff" d="m16 15 2-4q7-2 14 0l2 4m-20 0h22v4H14z"/>
+  <rect width="200" height="48" rx="9" fill="#ffdd00"/>
+  <g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 20h20v6a10 10 0 0 1-20 0zM38 21h2a4 4 0 0 1 0 8h-2M17 37h24"/>
+    <path d="M24 16c3-3-3-4 0-7m7 7c3-3-3-4 0-7" stroke-width="1.8"/>
   </g>
-  <text x="47" y="30" fill="#161616" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Buy me a coffee</text>
+  <text x="55" y="30" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#111">Buy me a coffee</text>
 </svg>

@@ -936,24 +936,6 @@ summary {
   color: var(--sub);
   align-self: center;
 }
-#atsAtlas .support-link {
-  display: inline-flex;
-  align-items: center;
-  align-self: center;
-  justify-content: center;
-  gap: 7px;
-  min-height: 34px;
-  padding: 0 12px;
-  border: 1px solid color-mix(in srgb, var(--lime) 60%, var(--bg));
-  border-radius: 8px;
-  background: color-mix(in srgb, var(--lime) 6%, var(--bg));
-  color: var(--lime);
-  font-weight: 600;
-}
-#atsAtlas .support-link:hover {
-  color: var(--bg);
-  background: var(--lime);
-}
 #atsAtlas .support {
   display: flex;
   flex-wrap: wrap;
@@ -977,47 +959,10 @@ summary {
   color: var(--sub);
   line-height: 1.55;
 }
-#atsAtlas .support a {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 196px;
-  height: 48px;
-  border-radius: 10px;
-}
-/* Keep the link readable if the decorative badge cannot load. */
-#atsAtlas .support a::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("./buy-me-a-coffee.svg") center / contain no-repeat;
-}
-#atsAtlas .support a:hover {
-  box-shadow: 0 0 0 3px color-mix(in srgb, #ffdd00 30%, transparent);
-}
 @container (max-width: 800px) {
   #atsAtlas .brand small,
   #atsAtlas .brand em {
     display: none;
-  }
-}
-@container (max-width: 480px) {
-  #atsAtlas .support-link {
-    min-width: 36px;
-    min-height: 36px;
-    padding: 0;
-  }
-  #atsAtlas .support-link svg {
-    display: block;
-  }
-  #atsAtlas .support-link span {
-    display: none;
-  }
-}
-@media (pointer: coarse) {
-  #atsAtlas .support-link {
-    min-width: 44px;
-    min-height: 44px;
   }
 }
 #atsAtlas .foot {
@@ -1210,3 +1155,8 @@ summary {
   font-size: 13px;
   color: var(--sub);
 }
+a.os-coffee { display:inline-flex; align-items:center; justify-content:center; min-height:44px; max-width:100%; border-radius:8px }
+a.os-coffee img { display:block; width:170px; max-width:100%; height:auto; border-radius:8px }
+a.os-coffee:focus-visible { outline:3px solid currentColor; outline-offset:3px }
+#atsAtlas .top, #atsAtlas .top nav { flex-wrap:wrap; row-gap:8px; padding-block:6px }
+#atsAtlas .support-link img { width:150px }
