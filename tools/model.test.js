@@ -13,6 +13,8 @@ test("curated routes include their primary sources", () => {
     ["q=Норильский+никель", "nornickel-careers"],
     ["collection=russian-language", "habr"],
     ["collection=russian-language", "newhr"],
+    ["collection=russian-language&type=remote", "remote-job-ru"],
+    ["collection=russian-language&type=freelance", "freelance-ru"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],

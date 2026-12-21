@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-21",
+    "title": "Remote jobs and freelance projects",
+    "text": "Add two Russian-language remote boards and four freelance marketplaces. Find direct searches on hh.ru, SuperJob and FL.ru. Record the closure of Хабр Фриланс.",
+    "ids": [
+      "remote-job-ru",
+      "distantsiya",
+      "freelance-ru",
+      "kadrof",
+      "workzilla",
+      "workspace-tenders"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Direct employer listings in Russia",
     "text": "Add 12 employer portals and connect five of them to student programs. The Russian-language collection now includes 65 resources.",
     "ids": [

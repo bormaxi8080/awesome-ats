@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check six remote and freelance destinations, three search links and the Habr Freelance closure notice. SuperJob may ask for a CAPTCHA.
+- [ ] Recheck Weblancer, YouDo and Freelancehunt after HTTP 403 responses. Verify contractor fees and residency limits separately.
+
 - [ ] Retry UNITY from another network. On 2026-12-21 the Russian page returned HTTP 200 during initial checks and was readable via web search. Later direct requests timed out. The other 32 new destinations returned HTTP 200 on the final pass.
 
 - [x] 2026-12-21 — Check 12 employer destinations and connect five employer portals to student programs. Keep Avito’s corporate portal separate from its classifieds.

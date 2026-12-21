@@ -3256,8 +3256,8 @@
         "Russian"
       ],
       "aliases": [
-        "Фриланс.ру",
-        "ФЛ.ру"
+        "ФЛ.ру",
+        "Free-lance.ru"
       ],
       "tags": [
         "russian-language"
@@ -4016,6 +4016,127 @@
         "russian-language"
       ],
       "access": "unknown"
+    },
+    {
+      "id": "remote-job-ru",
+      "name": "Remote-job.ru",
+      "url": "https://remote-job.ru/search",
+      "summary": "Search remote vacancies by specialization and experience. Check the posting date and the employer’s location.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Удалённая работа",
+        "Удаленка"
+      ],
+      "tags": [
+        "russian-language",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "distantsiya",
+      "name": "Дистанция",
+      "url": "https://distantsiya.ru/",
+      "summary": "Select vacancies to separate remote openings from résumés and events.",
+      "type": "Remote",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Distantsiya",
+        "Дистанционная работа",
+        "Удалёнка"
+      ],
+      "tags": [
+        "russian-language",
+        "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "freelance-ru",
+      "name": "Freelance.ru",
+      "url": "https://freelance.ru/task",
+      "summary": "Browse the task feed for project briefs and ongoing freelance assignments.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Фриланс.ру"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "kadrof",
+      "name": "Kadrof.ru",
+      "url": "https://www.kadrof.ru/work",
+      "summary": "Compare freelance projects with longer remote engagements. Check how each client quotes pay.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Кадроф"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "workzilla",
+      "name": "Workzilla",
+      "url": "https://work-zilla.com/",
+      "summary": "Find short client tasks. Check the terms for contractors before choosing a subscription.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Воркзилла",
+        "Work-Zilla"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "workspace-tenders",
+      "name": "Workspace — тендеры",
+      "url": "https://workspace.ru/tenders/",
+      "summary": "Review digital project briefs and check whether the client accepts individual contractors or requires an agency.",
+      "type": "Freelance",
+      "section": "remote",
+      "markets": [],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Воркспейс",
+        "Workspace Tenders"
+      ],
+      "tags": [
+        "russian-language"
+      ],
+      "access": "unknown"
     }
   ],
   "references": [
@@ -4093,6 +4214,26 @@
       "id": "habr-feed",
       "name": "Habr articles in Russian",
       "url": "https://habr.com/ru/"
+    },
+    {
+      "id": "hh-remote",
+      "name": "Remote vacancies on hh.ru",
+      "url": "https://hh.ru/vacancies/udalennaya_rabota"
+    },
+    {
+      "id": "superjob-remote",
+      "name": "Remote vacancies on SuperJob",
+      "url": "https://www.superjob.ru/vakansii/na-domu.html"
+    },
+    {
+      "id": "fl-projects",
+      "name": "FL.ru project feed",
+      "url": "https://www.fl.ru/projects/"
+    },
+    {
+      "id": "habr-freelance-closure",
+      "name": "Хабр Фриланс — closure notice",
+      "url": "https://freelance.habr.com/"
     }
   ]
 }

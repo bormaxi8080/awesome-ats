@@ -19,6 +19,7 @@ Use this index when a job application or an old comparison mentions an unfamilia
 
 | Product | Evidence |
 | --- | --- |
+| Хабр Фриланс | [Хабр Фриланс — closure notice](https://freelance.habr.com/). [Хабр Карьера](https://career.habr.com/vacancies) remains a separate job board. |
 | Freshteam | [Freshworks sunset notice](https://support.freshteam.com/support/solutions/articles/19000162935-freshteam-sunset-support-faqs) lists 7 June 2026 as the end of renewals. Access and export windows depend on the subscription end date. |
 | Jira Work Management | [Atlassian’s licensing notice](https://www.atlassian.com/licensing/jira-work-management) says separate subscriptions are no longer sold. Its features are available in Jira, a general project management tool. |
 

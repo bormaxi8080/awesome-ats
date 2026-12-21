@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.9
+
+- Add two Russian-language remote boards and four freelance marketplaces. Find direct searches on hh.ru, SuperJob and FL.ru. Record the closure of Хабр Фриланс.
+
 ## 2026-12-21.8
 
 - Add 12 employer portals and connect five of them to student programs. The Russian-language collection now includes 65 resources.

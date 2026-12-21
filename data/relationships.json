@@ -183,5 +183,20 @@
     "from": "severstal-careers",
     "to": "severstal-graduates",
     "label": "Student programs"
+  },
+  {
+    "from": "headhunter-russia",
+    "to": "hh-remote",
+    "label": "Remote vacancies on hh.ru"
+  },
+  {
+    "from": "superjob",
+    "to": "superjob-remote",
+    "label": "Remote vacancies on SuperJob"
+  },
+  {
+    "from": "fl-ru",
+    "to": "fl-projects",
+    "label": "FL.ru project feed"
   }
 ]
