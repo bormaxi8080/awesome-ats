@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-21.19
+
+- Add 11 regional resources and six city links on existing boards across ten markets. Search by local or transliterated city names.
+
 ## 2026-12-21.18
 
 - Add 13 freelance platforms and five remote job sources. Link five existing boards directly to their remote results. Both routes cover ten markets.

@@ -6,7 +6,7 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The directory covers **370 resources**, **48 individually tagged markets** and **30 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **381 resources**, **48 individually tagged markets** and **36 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
@@ -51,6 +51,7 @@ The directory covers **370 resources**, **48 individually tagged markets** and *
 - [Compare aggregators](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=aggregator) and check the original employer listing.
 - [Browse agencies by market](catalog/sourcing.md#recruiting-agencies-outside-russia) or [filter the agency directory](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=recruiting-agency).
 - Explore [remote searches by market](https://bormaxi8080.github.io/awesome-ats/?collection=ru-remote-abroad) and [freelance marketplaces](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=freelance). The [remote directory](catalog/remote.md#remote-searches-outside-russia) links straight to filtered results.
+- Search [by city](https://bormaxi8080.github.io/awesome-ats/?collection=ru-cities-abroad) or jump to the [local vacancy pages](catalog/regions.md#city-searches-outside-russia). Try `Гродно` or `Bălți`.
 - Browse [local Telegram vacancy feeds](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=telegram-channel) or search by handle, for example `@tashjobs`.
 - Search [employer portals by country](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=employer-careers) or browse the [employer directory](catalog/career-pages.md#employer-portals-outside-russia).
 - Compare [internships and student placements](https://bormaxi8080.github.io/awesome-ats/?collection=ru-internships-abroad) and review [application routes](catalog/specialties.md#internships-outside-russia).

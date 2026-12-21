@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-21",
+    "title": "City searches outside Russia",
+    "text": "Add 11 regional resources and six city links on existing boards across ten markets. Search by local or transliterated city names.",
+    "ids": [
+      "myjob-grodno",
+      "zarplata-md",
+      "jobox-ge",
+      "kaspi-jumys",
+      "osh-city",
+      "ishbor-uz"
+    ]
+  },
+  {
+    "date": "2026-12-21",
     "title": "Remote work and freelance briefs",
     "text": "Add 13 freelance platforms and five remote job sources. Link five existing boards directly to their remote results. Both routes cover ten markets.",
     "ids": [

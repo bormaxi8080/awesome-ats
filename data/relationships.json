@@ -403,5 +403,40 @@
     "from": "headhunter-kazakhstan",
     "to": "headhunter-kazakhstan-remote",
     "label": "HeadHunter Kazakhstan · Remote jobs"
+  },
+  {
+    "from": "delucru",
+    "to": "delucru-balti",
+    "label": "Delucru · Bălți"
+  },
+  {
+    "from": "headhunter-azerbaijan",
+    "to": "hh-ganja",
+    "label": "HeadHunter · Ganja"
+  },
+  {
+    "from": "jobox-ge",
+    "to": "jobox-batumi",
+    "label": "Jobox · Batumi"
+  },
+  {
+    "from": "kaspi-jumys",
+    "to": "kaspi-kz",
+    "label": "Jobs at Kaspi"
+  },
+  {
+    "from": "hire-kg",
+    "to": "hire-osh",
+    "label": "Hire.kg · Osh"
+  },
+  {
+    "from": "somon-jobs",
+    "to": "somon-khujand",
+    "label": "Somon · Khujand"
+  },
+  {
+    "from": "flagma-tm",
+    "to": "flagma-turkmenabat",
+    "label": "Flagma · Turkmenabat"
   }
 ]

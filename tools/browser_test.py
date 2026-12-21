@@ -161,6 +161,8 @@ def exercise(page, url):
         "freelance-kz",
         "erkin-work",
         "chikchirik",
+        "ekaraganda",
+        "kaspi-jumys",
     }
     page.click("#atsClear")
     for key in ["workable", "ashby", "frappe-hr", "greenhouse"]:

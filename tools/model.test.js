@@ -49,6 +49,11 @@ test("curated routes include their primary sources", () => {
     ["collection=ru-remote-abroad&country=GE", "findjobs-ge"],
     ["collection=russian-abroad&type=freelance&country=AM", "anqello-am"],
     ["collection=ru-remote-abroad&country=TM", "hh-remote-tm"],
+    ["collection=ru-cities-abroad&q=Гродно", "myjob-grodno"],
+    ["collection=ru-cities-abroad&q=Bălți", "zarplata-md"],
+    ["collection=ru-cities-abroad&q=Гянджа", "headhunter-azerbaijan"],
+    ["collection=ru-cities-abroad&q=Batumi", "jobox-ge"],
+    ["collection=ru-cities-abroad&q=Қарағанды", "kaspi-jumys"],
     ["country=UG", "fuzu"],
     ["country=SE", "platsbanken"],
     ["collection=start-me", "osintech"],
@@ -115,6 +120,8 @@ test("exports use filtered resources, remove internal search fields and quote ce
     "freelance-kz",
     "erkin-work",
     "chikchirik",
+    "ekaraganda",
+    "kaspi-jumys",
   ]);
   assert.ok(!("search" in json[0]));
   assert.match(serialize(selected, "md"), /\[Enbek\]/);

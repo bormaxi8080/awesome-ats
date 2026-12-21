@@ -71,6 +71,30 @@ See also [Russian-language search engines](search.md#russian-language-search-acr
 | Turkmenistan | [Business Turkmenistan — работа](https://business.com.tm/ru/work/rabota/) · [Flagma Turkmenistan](https://flagma-tm.com/ru/vacancies/) | Check announcement dates and the actual work site. |
 | Uzbekistan | [HeadHunter Uzbekistan](https://hh.uz/) · [ISH.uz](https://ish.uz/ru) | Search in Russian and confirm workplace language requirements. |
 
+## City searches outside Russia
+
+Use the city links for local listings. On classifieds sites, check whether the advertiser is hiring or looking for work. A city filter can return no current openings.
+
+| Market | Resource | Where to start |
+| --- | --- | --- |
+| Belarus | [MyJOB.by](https://myjob.by/cities/grodno) | Search vacancies in Grodno and check the work address in each listing. |
+| Belarus | [Город Гомель](https://gorod-gomel.by/vakansii/) | Browse local recruitment notices on the Gomel city portal. |
+| Moldova | [Zarplata.md](https://www.zarplata.md/ru/balti) | Compare offers in Bălți and check the pay period before comparing salaries. |
+| Moldova | [Delucru · Bălți](https://www.delucru.md/ru/jobs/balti) | Check a second local feed for Bălți. |
+| Armenia | [MedJob.am](https://medjob.am/ru/city/gyumri) | Find healthcare vacancies in Gyumri. Check licensing and language requirements with the clinic. |
+| Azerbaijan | [HeadHunter · Ganja](https://gjandzha.hh1.az/vacancies) | Check the work location when a listing covers several cities. |
+| Georgia | [Jobox · Batumi](https://jobox.ge/ru/vacancy/batumi) | Compare seasonal and year-round work in Batumi. |
+| Kazakhstan | [eKaraganda](https://gbo.ekaraganda.kz/group/rabota) | Separate employer ads from résumés on the Karaganda classifieds board. |
+| Kazakhstan | [Kaspi Работа](https://jumys.kaspi.kz/karaganda/rabota/vakansii/) | Browse local employers in Karaganda on the Kaspi marketplace. Kaspi lists its own openings separately. |
+| Kyrgyzstan | [Мэрия Оша](https://oshcity.gov.kg/ru/category/vakansii/) | Check the application deadline in each municipal competition notice in the Osh archive. |
+| Kyrgyzstan | [Hire.kg · Osh](https://hire.kg/ru/rabota-osh) | Search beyond municipal jobs in Osh. |
+| Tajikistan | [OLA.TJ](https://ola.tj/xudzand/category/vakansii) | Review local vacancy ads in Khujand and verify the employer before sharing documents. |
+| Tajikistan | [Somon · Khujand](https://somon.tj/vakansii/hudzhand/) | Compare Khujand listings across the two classifieds boards. |
+| Turkmenistan | [ISGAR](https://isgar.com.tm/ru/vacancies) | Choose a region such as Mary or Ashgabat before searching. Sign in to apply. |
+| Turkmenistan | [Flagma · Turkmenabat](https://flagma-tm.com/ru/vacancies/turkmenabad/) | Check the actual worksite for jobs advertised in Turkmenabat. |
+| Uzbekistan | [Ishbor](https://ishbor.uz/ru/rabota/samarqand/) | Start with Samarkand city and check the neighborhood in each ad. |
+| Uzbekistan | [IshMart](https://ishmart.uz/ru/jobs/samarqand) | Widen the search to the Samarkand region and check commuting distances. |
+
 ## Middle East and Africa
 
 | Market | Sources | Distinction |

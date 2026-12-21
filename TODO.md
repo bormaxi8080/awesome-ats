@@ -4,6 +4,9 @@ Record evidence and date before changing market, language or access fields. Leav
 
 ## Open investigations
 
+- [x] 2026-12-21 — Check 17 regional destinations. Distinguish city filters, regional searches and the Osh municipal archive.
+- [ ] Recheck the Osh archive for new competitions and review city filters after board redirects.
+
 - [x] 2026-12-21 — Verify ten remote search destinations and 13 freelance platforms. Check city defaults, closed projects and onsite service categories.
 - [ ] Revisit Mezgil Kyzmat when active projects appear. Jobber.md dropped its remote filter, so confirm a stable search URL before adding it.
 

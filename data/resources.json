@@ -4680,13 +4680,17 @@
       "aliases": [
         "Де Лукру",
         "Удалёнка",
-        "Удалённая работа"
+        "Удалённая работа",
+        "Бельцы",
+        "Bălți",
+        "Balti"
       ],
       "tags": [
         "russian-language",
         "russian-abroad",
         "ru-remote-abroad",
-        "remote"
+        "remote",
+        "ru-cities-abroad"
       ],
       "access": "unknown"
     },
@@ -4772,13 +4776,17 @@
       "aliases": [
         "Хедхантер Азербайджан",
         "Удалёнка",
-        "Удалённая работа"
+        "Удалённая работа",
+        "Гянджа",
+        "Ganja",
+        "Gəncə"
       ],
       "tags": [
         "russian-language",
         "russian-abroad",
         "ru-remote-abroad",
-        "remote"
+        "remote",
+        "ru-cities-abroad"
       ],
       "access": "unknown"
     },
@@ -4818,11 +4826,14 @@
         "Russian"
       ],
       "aliases": [
-        "Джобокс"
+        "Джобокс",
+        "Батуми",
+        "Batumi"
       ],
       "tags": [
         "russian-language",
-        "russian-abroad"
+        "russian-abroad",
+        "ru-cities-abroad"
       ],
       "access": "unknown"
     },
@@ -4932,12 +4943,16 @@
         "Russian"
       ],
       "aliases": [
-        "Сомон"
+        "Сомон",
+        "Худжанд",
+        "Khujand",
+        "Хуҷанд"
       ],
       "tags": [
         "russian-language",
         "russian-abroad",
-        "central-asia"
+        "central-asia",
+        "ru-cities-abroad"
       ],
       "access": "unknown"
     },
@@ -4978,12 +4993,16 @@
         "Russian"
       ],
       "aliases": [
-        "Флагма Туркменистан"
+        "Флагма Туркменистан",
+        "Туркменабад",
+        "Turkmenabat",
+        "Türkmenabat"
       ],
       "tags": [
         "russian-language",
         "russian-abroad",
-        "central-asia"
+        "central-asia",
+        "ru-cities-abroad"
       ],
       "access": "unknown"
     },
@@ -7221,14 +7240,17 @@
       ],
       "aliases": [
         "Удалёнка",
-        "Удалённая работа"
+        "Удалённая работа",
+        "Ош",
+        "Osh"
       ],
       "tags": [
         "russian-language",
         "russian-abroad",
         "central-asia",
         "ru-remote-abroad",
-        "remote"
+        "remote",
+        "ru-cities-abroad"
       ],
       "access": "unknown"
     },
@@ -7307,6 +7329,293 @@
         "central-asia",
         "ru-remote-abroad",
         "remote"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "myjob-grodno",
+      "name": "MyJOB.by",
+      "url": "https://myjob.by/cities/grodno",
+      "summary": "Search vacancies in Grodno and check the work address in each listing.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Гродно",
+        "Grodno",
+        "Hrodna"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "gorod-gomel",
+      "name": "Город Гомель",
+      "url": "https://gorod-gomel.by/vakansii/",
+      "summary": "Browse local recruitment notices on the Gomel city portal.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "BY"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Гомель",
+        "Gomel",
+        "Homiel"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "zarplata-md",
+      "name": "Zarplata.md",
+      "url": "https://www.zarplata.md/ru/balti",
+      "summary": "Compare offers in Bălți and check the pay period before comparing salaries.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "MD"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Зарплата Молдова",
+        "Бельцы",
+        "Bălți",
+        "Balti"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "medjob-am",
+      "name": "MedJob.am",
+      "url": "https://medjob.am/ru/city/gyumri",
+      "summary": "Find healthcare vacancies in Gyumri. Check licensing and language requirements with the clinic.",
+      "type": "Specialist",
+      "section": "regions",
+      "markets": [
+        "AM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Гюмри",
+        "Gyumri",
+        "Медицина"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ekaraganda",
+      "name": "eKaraganda",
+      "url": "https://gbo.ekaraganda.kz/group/rabota",
+      "summary": "Separate employer ads from résumés on the Karaganda classifieds board.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Караганда",
+        "Karaganda",
+        "Қарағанды"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "kaspi-jumys",
+      "name": "Kaspi Работа",
+      "url": "https://jumys.kaspi.kz/karaganda/rabota/vakansii/",
+      "summary": "Browse local employers in Karaganda on the Kaspi marketplace. Kaspi lists its own openings separately.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "KZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Караганда",
+        "Karaganda",
+        "Қарағанды",
+        "Kaspi Jumys"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "osh-city",
+      "name": "Мэрия Оша",
+      "url": "https://oshcity.gov.kg/ru/category/vakansii/",
+      "summary": "Check the application deadline in each municipal competition notice in the Osh archive.",
+      "type": "Public",
+      "section": "regions",
+      "markets": [
+        "KG"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ош",
+        "Osh"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-cities-abroad",
+        "public-sector"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ola-tj",
+      "name": "OLA.TJ",
+      "url": "https://ola.tj/xudzand/category/vakansii",
+      "summary": "Review local vacancy ads in Khujand and verify the employer before sharing documents.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TJ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Худжанд",
+        "Khujand",
+        "Хуҷанд"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "isgar-tm",
+      "name": "ISGAR",
+      "url": "https://isgar.com.tm/ru/vacancies",
+      "summary": "Choose a region such as Mary or Ashgabat before searching. Sign in to apply.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "TM"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Ашхабад",
+        "Ashgabat",
+        "Мары",
+        "Mary",
+        "Туркменабад",
+        "Turkmenabat"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ishbor-uz",
+      "name": "Ishbor",
+      "url": "https://ishbor.uz/ru/rabota/samarqand/",
+      "summary": "Start with Samarkand city and check the neighborhood in each ad.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Самарканд",
+        "Samarkand",
+        "Samarqand"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-cities-abroad"
+      ],
+      "access": "unknown"
+    },
+    {
+      "id": "ishmart-uz",
+      "name": "IshMart",
+      "url": "https://ishmart.uz/ru/jobs/samarqand",
+      "summary": "Widen the search to the Samarkand region and check commuting distances.",
+      "type": "Job board",
+      "section": "regions",
+      "markets": [
+        "UZ"
+      ],
+      "languages": [
+        "Russian"
+      ],
+      "aliases": [
+        "Самарканд",
+        "Samarkand",
+        "Samarqand"
+      ],
+      "tags": [
+        "russian-language",
+        "russian-abroad",
+        "central-asia",
+        "ru-cities-abroad"
       ],
       "access": "unknown"
     }
@@ -7461,6 +7770,36 @@
       "id": "headhunter-kazakhstan-remote",
       "name": "HeadHunter Kazakhstan · Remote jobs",
       "url": "https://almaty.hh.kz/vacancies/udalennaya_rabota"
+    },
+    {
+      "id": "delucru-balti",
+      "name": "Delucru · Bălți",
+      "url": "https://www.delucru.md/ru/jobs/balti"
+    },
+    {
+      "id": "hh-ganja",
+      "name": "HeadHunter · Ganja",
+      "url": "https://gjandzha.hh1.az/vacancies"
+    },
+    {
+      "id": "jobox-batumi",
+      "name": "Jobox · Batumi",
+      "url": "https://jobox.ge/ru/vacancy/batumi"
+    },
+    {
+      "id": "hire-osh",
+      "name": "Hire.kg · Osh",
+      "url": "https://hire.kg/ru/rabota-osh"
+    },
+    {
+      "id": "somon-khujand",
+      "name": "Somon · Khujand",
+      "url": "https://somon.tj/vakansii/hudzhand/"
+    },
+    {
+      "id": "flagma-turkmenabat",
+      "name": "Flagma · Turkmenabat",
+      "url": "https://flagma-tm.com/ru/vacancies/turkmenabad/"
     }
   ]
 }
