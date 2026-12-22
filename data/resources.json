@@ -2512,7 +2512,7 @@
       "id": "feedtidy-companies",
       "name": "Feedtidy: companies by ATS",
       "url": "https://feedtidy.vercel.app/companies/",
-      "summary": "Look up which European employers use a given ATS. A partial list with links to career pages.",
+      "summary": "Look up which European employers use a given ATS. A partial list with links to career pages. Its maker also sells a job data tool.",
       "type": "Directory",
       "section": "directories",
       "markets": [

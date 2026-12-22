@@ -11,7 +11,7 @@ Use these collections to discover sources. A directory entry can lead to another
 | [Jobboard Finder](https://jobboardfinder.com/) | Which boards cover my industry and location? The directory offers paid promotion. |
 | [jobRank](https://www.jobrank.org/) | Which sites operate in a country or region? A ranking is a discovery aid, not a quality check. |
 | [JobBoardSearch](https://jobboardsearch.com/) | Is there a smaller, specialized community for this profession? |
-| [Feedtidy: companies by ATS](https://feedtidy.vercel.app/companies/) | Which European employers use a given ATS? A partial list with links to career pages. |
+| [Feedtidy: companies by ATS](https://feedtidy.vercel.app/companies/) | Which European employers use a given ATS? A partial list with links to career pages. Its maker also sells a job data tool. |
 
 ## Start.me collections
 
