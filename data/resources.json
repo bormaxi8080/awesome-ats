@@ -2509,6 +2509,25 @@
       "access": "unknown"
     },
     {
+      "id": "feedtidy-companies",
+      "name": "Feedtidy: companies by ATS",
+      "url": "https://feedtidy.vercel.app/companies/",
+      "summary": "Look up which European employers use a given ATS. A partial list with links to career pages.",
+      "type": "Directory",
+      "section": "directories",
+      "markets": [
+        "europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "aliases": [],
+      "tags": [
+        "directories"
+      ],
+      "access": "free"
+    },
+    {
       "id": "awesome-job-boards",
       "name": "Awesome Job Boards",
       "url": "https://github.com/tramcar/awesome-job-boards",
