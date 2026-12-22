@@ -2,6 +2,10 @@
 
 [Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
+## 2026-12-22.1
+
+- Add Feedtidy, a free directory of European employers grouped by hiring platform. Its publisher also sells a job data tool.
+
 ## 2026-12-21.21
 
 - Add 35 websites and 15 Telegram feeds across Europe, the Middle East, Southeast Asia and North America. Link the Russian edition of CV.ee from its existing card. Add 14 markets to the map and country filters.

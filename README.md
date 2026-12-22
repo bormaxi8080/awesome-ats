@@ -6,7 +6,7 @@ A curated global directory of applicant tracking systems, employer career pages,
 
 **[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
-The directory covers **443 resources**, **62 individually tagged markets** and **46 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
+The directory covers **444 resources**, **62 individually tagged markets** and **46 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
 [![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
 
