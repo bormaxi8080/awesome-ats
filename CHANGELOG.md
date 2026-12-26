@@ -1,6 +1,6 @@
 # Changes
 
-[Interactive directory](https://bormaxi8080.github.io/awesome-ats/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
+[Interactive directory](https://ats.osintech.dev/) · [Earlier product names and retirements](catalog/history.md) · [Research queue](TODO.md)
 
 ## 2026-12-22.1
 

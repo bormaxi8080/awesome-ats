@@ -4,19 +4,19 @@
 
 A curated global directory of applicant tracking systems, employer career pages, job boards and job search engines.
 
-**[Open the interactive catalogue](https://bormaxi8080.github.io/awesome-ats/)** · [Download JSON](https://bormaxi8080.github.io/awesome-ats/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
+**[Open the interactive catalogue](https://ats.osintech.dev/)** · [Download JSON](https://ats.osintech.dev/catalog.json) · [What’s new](CHANGELOG.md) · [Research backlog](TODO.md) · [☕ Support OSINTech](https://buymeacoffee.com/osintech)
 
 The directory covers **444 resources**, **62 individually tagged markets** and **46 supporting references**. Some entries cover several markets or a broader region. The [earlier directory](archive/README.md) remains available.
 
-[![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://bormaxi8080.github.io/awesome-ats/)
+[![Search, filters and tagged resources in the Awesome ATS directory](img/catalogue.png)](https://ats.osintech.dev/)
 
 ## Explore the web edition
 
 - Press `/` to search names, domains and aliases. Try `RecruiterBox`, `Казахстан` or `Start.me`.
-- Explore [Russia](https://bormaxi8080.github.io/awesome-ats/?country=RU) or [Russian-language resources across markets](https://bormaxi8080.github.io/awesome-ats/?collection=russian-language).
-- Open [Kazakhstan](https://bormaxi8080.github.io/awesome-ats/?country=KZ), [aggregators](https://bormaxi8080.github.io/awesome-ats/?type=aggregator), [Start.me collections](https://bormaxi8080.github.io/awesome-ats/?collection=start-me) or [OSINT and media](https://bormaxi8080.github.io/awesome-ats/?collection=osint-media). Copy the address to share a filter.
+- Explore [Russia](https://ats.osintech.dev/?country=RU) or [Russian-language resources across markets](https://ats.osintech.dev/?collection=russian-language).
+- Open [Kazakhstan](https://ats.osintech.dev/?country=KZ), [aggregators](https://ats.osintech.dev/?type=aggregator), [Start.me collections](https://ats.osintech.dev/?collection=start-me) or [OSINT and media](https://ats.osintech.dev/?collection=osint-media). Copy the address to share a filter.
 - Choose **Trace a listing** and paste a public hostname such as `jobs.ashbyhq.com`. The [host lookup](catalog/career-pages.md#identify-a-hosted-board) runs locally. Use the dedicated field to keep the input out of shared filters.
-- Expand [Workable](https://bormaxi8080.github.io/awesome-ats/?open=workable) and follow its connection to the candidate portal. Compare up to four entries, bookmark a shortlist on this device or export all filtered results as CSV, JSON or Markdown.
+- Expand [Workable](https://ats.osintech.dev/?open=workable) and follow its connection to the candidate portal. Compare up to four entries, bookmark a shortlist on this device or export all filtered results as CSV, JSON or Markdown.
 - Choose **Explore a country** to see the [coverage map](img/coverage.png). A market tag describes the catalogue entry. The hiring location, permitted residency and work authorization depend on each posting.
 
 ## Browse on GitHub
@@ -45,34 +45,34 @@ The directory covers **444 resources**, **62 individually tagged markets** and *
 
 ### Beyond Russia
 
-[Russian-language sources outside Russia](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad) cover 32 markets. Choose a country or search for an uppercase market code such as `KG`. Check the working language in each vacancy.
+[Russian-language sources outside Russia](https://ats.osintech.dev/?collection=russian-abroad) cover 32 markets. Choose a country or search for an uppercase market code such as `KG`. Check the working language in each vacancy.
 
 - Find boards in [Belarus and Moldova](catalog/regions.md#europe) or the [South Caucasus and Central Asia](catalog/regions.md#caucasus-and-central-asia).
-- [Compare aggregators](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=aggregator) and check the original employer listing.
-- [Browse agencies by market](catalog/sourcing.md#recruiting-agencies-outside-russia) or [filter the agency directory](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=recruiting-agency).
-- Explore [remote searches by market](https://bormaxi8080.github.io/awesome-ats/?collection=ru-remote-abroad) and [freelance marketplaces](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=freelance). The [remote directory](catalog/remote.md#remote-searches-outside-russia) links straight to filtered results.
-- Search [by city](https://bormaxi8080.github.io/awesome-ats/?collection=ru-cities-abroad) or jump to the [local vacancy pages](catalog/regions.md#city-searches-outside-russia). Try `Гродно` or `Bălți`.
-- Explore [specialist sources](https://bormaxi8080.github.io/awesome-ats/?collection=ru-specialties-abroad) or [open sector searches directly](catalog/specialties.md#sector-searches-outside-russia). Try `медицина`, `туризм` or `банки`.
-- Explore [22 markets beyond the CIS and Georgia](https://bormaxi8080.github.io/awesome-ats/?collection=ru-world) or [open the boards by country](catalog/regions.md#russian-language-searches). Search for `Белград`, `Дубай` or `Пхукет`. Russian navigation or a Russian post alone does not establish the working language.
-- Browse [local Telegram vacancy feeds](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=telegram-channel) or search by handle, for example `@tashjobs`.
-- Search [employer portals by country](https://bormaxi8080.github.io/awesome-ats/?collection=russian-abroad&type=employer-careers) or browse the [employer directory](catalog/career-pages.md#employer-portals-outside-russia).
-- Compare [internships and student placements](https://bormaxi8080.github.io/awesome-ats/?collection=ru-internships-abroad) and review [application routes](catalog/specialties.md#internships-outside-russia).
+- [Compare aggregators](https://ats.osintech.dev/?collection=russian-abroad&type=aggregator) and check the original employer listing.
+- [Browse agencies by market](catalog/sourcing.md#recruiting-agencies-outside-russia) or [filter the agency directory](https://ats.osintech.dev/?collection=russian-abroad&type=recruiting-agency).
+- Explore [remote searches by market](https://ats.osintech.dev/?collection=ru-remote-abroad) and [freelance marketplaces](https://ats.osintech.dev/?collection=russian-abroad&type=freelance). The [remote directory](catalog/remote.md#remote-searches-outside-russia) links straight to filtered results.
+- Search [by city](https://ats.osintech.dev/?collection=ru-cities-abroad) or jump to the [local vacancy pages](catalog/regions.md#city-searches-outside-russia). Try `Гродно` or `Bălți`.
+- Explore [specialist sources](https://ats.osintech.dev/?collection=ru-specialties-abroad) or [open sector searches directly](catalog/specialties.md#sector-searches-outside-russia). Try `медицина`, `туризм` or `банки`.
+- Explore [22 markets beyond the CIS and Georgia](https://ats.osintech.dev/?collection=ru-world) or [open the boards by country](catalog/regions.md#russian-language-searches). Search for `Белград`, `Дубай` or `Пхукет`. Russian navigation or a Russian post alone does not establish the working language.
+- Browse [local Telegram vacancy feeds](https://ats.osintech.dev/?collection=russian-abroad&type=telegram-channel) or search by handle, for example `@tashjobs`.
+- Search [employer portals by country](https://ats.osintech.dev/?collection=russian-abroad&type=employer-careers) or browse the [employer directory](catalog/career-pages.md#employer-portals-outside-russia).
+- Compare [internships and student placements](https://ats.osintech.dev/?collection=ru-internships-abroad) and review [application routes](catalog/specialties.md#internships-outside-russia).
 
 ### Russia and cross-border resources
 
-Browse [Telegram vacancy feeds](https://bormaxi8080.github.io/awesome-ats/?collection=telegram) or choose a [channel by profession](catalog/specialties.md#russian-language-telegram-channels). Search for a handle such as `@product_jobs`.
+Browse [Telegram vacancy feeds](https://ats.osintech.dev/?collection=telegram) or choose a [channel by profession](catalog/specialties.md#russian-language-telegram-channels). Search for a handle such as `@product_jobs`.
 
-Search [local job sources in Russia](https://bormaxi8080.github.io/awesome-ats/?collection=ru-regions) by city, for example `Тюмень` or `Tyumen`. See the [city directory](catalog/regions.md#local-job-sources-in-russia).
+Search [local job sources in Russia](https://ats.osintech.dev/?collection=ru-regions) by city, for example `Тюмень` or `Tyumen`. See the [city directory](catalog/regions.md#local-job-sources-in-russia).
 
-Find [remote openings](https://bormaxi8080.github.io/awesome-ats/?collection=russian-language&type=remote) or [freelance projects](https://bormaxi8080.github.io/awesome-ats/?collection=russian-language&type=freelance). See [remote search links for general boards](catalog/remote.md#russian-language-remote-jobs).
+Find [remote openings](https://ats.osintech.dev/?collection=russian-language&type=remote) or [freelance projects](https://ats.osintech.dev/?collection=russian-language&type=freelance). See [remote search links for general boards](catalog/remote.md#russian-language-remote-jobs).
 
-Start with [Russian job boards](catalog/regions.md#europe) or [aggregators covering Russia](https://bormaxi8080.github.io/awesome-ats/?country=RU&type=aggregator). For technology roles, compare [Хабр Карьера, GeekJob, getmatch and NEWHR](catalog/specialties.md#russian-language-technology-jobs). Look up the employer on [Хабр and Dream Job](catalog/research.md#research-an-employer).
+Start with [Russian job boards](catalog/regions.md#europe) or [aggregators covering Russia](https://ats.osintech.dev/?country=RU&type=aggregator). For technology roles, compare [Хабр Карьера, GeekJob, getmatch and NEWHR](catalog/specialties.md#russian-language-technology-jobs). Look up the employer on [Хабр and Dream Job](catalog/research.md#research-an-employer).
 
-Explore [direct employer listings in Russia](catalog/career-pages.md#russia) by industry or [filter the employer portals](https://bormaxi8080.github.io/awesome-ats/?country=RU&type=employer-careers).
+Explore [direct employer listings in Russia](catalog/career-pages.md#russia) by industry or [filter the employer portals](https://ats.osintech.dev/?country=RU&type=employer-careers).
 
-Compare [student programs in Russia](catalog/specialties.md#student-programs-in-russia) or filter [Russian-language internships and graduate roles](https://bormaxi8080.github.io/awesome-ats/?collection=graduates&lang=Russian).
+Compare [student programs in Russia](catalog/specialties.md#student-programs-in-russia) or filter [Russian-language internships and graduate roles](https://ats.osintech.dev/?collection=graduates&lang=Russian).
 
-Browse [recruiting agencies and their vacancy boards](catalog/sourcing.md#recruiting-agencies-in-russia) or filter [Russian-language agencies](https://bormaxi8080.github.io/awesome-ats/?collection=russian-language&type=recruiting-agency).
+Browse [recruiting agencies and their vacancy boards](catalog/sourcing.md#recruiting-agencies-in-russia) or filter [Russian-language agencies](https://ats.osintech.dev/?collection=russian-language&type=recruiting-agency).
 
 Hiring teams can compare [Russian-language ATS products](catalog/ats.md#russian-language-platforms) and [recruiting services](catalog/sourcing.md#recruiting-services-distribution-and-assessment).
 

@@ -16,7 +16,7 @@ class Local(SimpleHTTPRequestHandler):
 
 def check_branding(page, url):
     page.goto(url)
-    preview = "https://bormaxi8080.github.io/awesome-ats/assets/awesome-ats.png"
+    preview = "https://ats.osintech.dev/assets/awesome-ats.png"
     for selector in ('meta[property="og:image"]', 'meta[name="twitter:image"]'):
         assert page.locator(selector).get_attribute("content") == preview
     for rel, size in (("icon", 32), ("apple-touch-icon", 180)):
