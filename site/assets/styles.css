@@ -1181,3 +1181,18 @@ a.os-coffee:focus-visible { outline:3px solid currentColor; outline-offset:3px }
   .os-network[role] a {min-height:36px;padding:0 4px}
 }
 @media print { .os-network[role] {display:none} }
+
+/* Static directory and record pages use the catalog theme. */
+main.directory {padding:clamp(18px,5vw,64px);max-width:1180px;margin:auto;overflow-wrap:anywhere}
+main.directory nav {margin-bottom:32px}
+main.directory h1 {font-size:clamp(32px,5vw,56px);line-height:1.1;margin:0 0 16px}
+main.directory h2 {font-size:20px;margin:22px 0 8px}
+main.directory p {font-size:16px;line-height:1.55;margin:0 0 18px}
+main.directory a {color:var(--lime,var(--green));text-decoration:underline;text-underline-offset:3px}
+.directory .entries {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:24px}
+.directory article,.directory dl {background:var(--surface,var(--paper));border:1px solid var(--rule,var(--line));border-radius:16px;padding:20px}
+main.directory article h2 {margin-top:0}
+main.directory article p {margin:0;font-size:15px}
+main.directory dl {display:grid;grid-template-columns:minmax(90px,1fr) 3fr;gap:12px;margin:24px 0}
+main.directory dt {color:var(--sub,var(--dim))}
+main.directory dd {margin:0;font-weight:600}

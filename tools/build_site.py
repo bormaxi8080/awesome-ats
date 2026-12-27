@@ -4,6 +4,7 @@ from datetime import date
 from shutil import copyfile, copytree
 
 from build_catalog import build
+from directory import publish_directory
 from validate_data import ROOT, load, records
 
 
@@ -25,6 +26,7 @@ def publish(output, data):
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (output / "catalog.json").write_text(payload, encoding="utf-8")
     (output / "js/catalog.js").write_text("window.catalog = " + payload + ";\n", encoding="utf-8")
+    publish_directory(output, data)
     (output / ".nojekyll").touch()
 
 

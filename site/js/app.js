@@ -223,7 +223,7 @@
  <div class="related">${connection(r)}</div>
  <div class="meta">HTTP · ${observation ? observation + " · " + esc(data.observations.checked_at.slice(0, 10)) + " UTC" : "No recorded check"}</div>
  <div class="meta">${r.review ? esc(r.review.date + " · " + r.review.scope) : "Editorial review date unrecorded"}</div>
- <div class="related"><button data-compare="${r.id}" ${comparison.size === 4 && !comparison.has(r.id) ? "disabled" : ""}>${comparison.has(r.id) ? "Remove from comparison" : comparison.size === 4 ? "Comparison full" : "+ Compare"}</button>${link(repo + "catalog/" + r.section + ".md", "Read section")} <a href="?open=${r.id}">Permalink</a></div></div>`;
+ <div class="related"><button data-compare="${r.id}" ${comparison.size === 4 && !comparison.has(r.id) ? "disabled" : ""}>${comparison.has(r.id) ? "Remove from comparison" : comparison.size === 4 ? "Comparison full" : "+ Compare"}</button>${link(repo + "catalog/" + r.section + ".md", "Read section")} <a href="./resources/${r.id}/">Profile</a> <a href="?open=${r.id}">Permalink</a></div></div>`;
   }
   function item(r) {
     const open = state.open === r.id,
