@@ -27,3 +27,16 @@ class SiteTests(unittest.TestCase):
                 self.assertIn("./" + name, html)
                 self.assertTrue((out / name).is_file())
             self.assertFalse((out / "data").exists())
+
+    def test_market_filters_and_comparison_links(self):
+        with TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            data = records()
+            publish(out, data)
+            sitemap = (out / "sitemap.xml").read_text()
+            for code in {c for r in data["resources"] for c in r["markets"]}:
+                path = f"markets/{code.lower()}/"
+                self.assertIn(path, sitemap)
+                self.assertIn("?country=" + code, (out / path / "index.html").read_text())
+            comparison = (out / "compare/greenhouse-vs-lever/index.html").read_text()
+            self.assertIn("../../resources/mygreenhouse/", comparison)

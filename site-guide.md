@@ -55,3 +55,9 @@ On HTTP, copy the address bar to share filters such as `?country=KZ`, `?type=agg
 ## Map provenance
 
 The simplified geographic layer uses [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) public-domain cartography. Download the [1:110m admin 0 GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson) and run `python tools/map_paths.py path/to/ne_110m_admin_0_countries.geojson` to regenerate `site/assets/world.js`. The equirectangular layer omits Antarctica. Three small markets use point markers. Recheck missing geometries when adding a country.
+
+### Markets and comparisons
+
+[Markets](https://ats.osintech.dev/markets/) groups records by explicit market codes from the directory. Lowercase source codes represent regions. Empty markets produce no pages. A market tag does not determine eligibility. Each page opens the same filter in the live catalog.
+
+[Comparisons](https://ats.osintech.dev/compare/) use curated questions and stable resource IDs in `tools/directory.py`. Review the questions when changing records. Run `python tools/build_site.py` to refresh both sections and the sitemap.
