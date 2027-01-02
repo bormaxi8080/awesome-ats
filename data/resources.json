@@ -1110,6 +1110,24 @@
       "source": "pr-3"
     },
     {
+      "id": "openingsfirst",
+      "name": "OpeningsFirst",
+      "url": "https://openingsfirst.com/",
+      "summary": "Search employer career pages on the site or from ChatGPT and Claude. Job pages are public. Alerts and application drafts need an account, and most apply links need a paid membership.",
+      "type": "Aggregator",
+      "section": "search",
+      "markets": [
+        "US",
+        "IN"
+      ],
+      "languages": [],
+      "aliases": [],
+      "tags": [
+        "browse-without-login"
+      ],
+      "access": "freemium"
+    },
+    {
       "id": "indeed",
       "name": "Indeed",
       "url": "https://www.indeed.com/",
