@@ -38,6 +38,7 @@ Follow the source link and compare employer, city and posting date before counti
 | {{getwork}} | {{getwork:summary}} |
 | {{hiringcafe}} | {{hiringcafe:summary}} |
 | {{zeroghostjobs}} | Searches employer career pages and offers résumé-based matching and application drafts. Free and paid access. Review the privacy information before uploading a résumé. |
+| {{openingsfirst}} | {{openingsfirst:summary}} |
 
 ZeroGhostJobs was contributed in [PR 3]({{pr-3:url}}). Its advertised coverage and filtering accuracy have not been independently confirmed.
 ## Global job boards and networks

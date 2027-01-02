@@ -38,6 +38,7 @@ Follow the source link and compare employer, city and posting date before counti
 | [Getwork](https://www.getwork.com/) | US job search with links to company career sites. |
 | [HiringCafe](https://hiringcafe.com/) | Search company openings and filter by work setting, application process and location. |
 | [ZeroGhostJobs](https://zeroghostjobs.com/) | Searches employer career pages and offers résumé-based matching and application drafts. Free and paid access. Review the privacy information before uploading a résumé. |
+| [OpeningsFirst](https://openingsfirst.com/) | Search employer career pages on the site or from ChatGPT and Claude. Job pages are public. Alerts and application drafts need an account, and most apply links need a paid membership. |
 
 ZeroGhostJobs was contributed in [PR 3](https://github.com/bormaxi8080/awesome-ats/pull/3). Its advertised coverage and filtering accuracy have not been independently confirmed.
 ## Global job boards and networks
